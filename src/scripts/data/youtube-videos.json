@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-11-28T20:11:29.988906Z",
+  "generatedAt": "2026-11-29T20:37:23.875804Z",
   "count": 12,
   "items": [
+    {
+      "id": "VxRg0hmzmxk",
+      "title": "How to Plan All Your Content With One Social Media Scheduler",
+      "channelTitle": "Metricool",
+      "published": "2026-11-29T08:45:07Z",
+      "category": "Marketing",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VxRg0hmzmxk/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=VxRg0hmzmxk"
+    },
     {
       "id": "sPGzM3ktJVE",
       "title": "The wild world of tech in 2027...",
@@ -100,15 +109,6 @@
       "category": "Marketing",
       "thumbnailUrl": "https://i.ytimg.com/vi/bd5iCwPSfwM/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=bd5iCwPSfwM"
-    },
-    {
-      "id": "SOwUWPtXQ9I",
-      "title": "Jensen Huang just pulled out of Nvidia...",
-      "channelTitle": "Fireship",
-      "published": "2026-11-12T21:17:10Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/SOwUWPtXQ9I/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=SOwUWPtXQ9I"
     }
   ]
 }

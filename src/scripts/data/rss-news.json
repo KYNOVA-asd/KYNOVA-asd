@@ -1,26 +1,66 @@
 {
-  "generatedAt": "2026-11-29T20:37:23.312333Z",
+  "generatedAt": "2026-11-30T08:32:22.368965Z",
   "count": 12,
   "items": [
     {
+      "id": "e256cb49f35fe504",
+      "title": "Científicos desarrollan un microrobot que se mete en tu cuerpo para administrar el medicamento en el lugar exacto",
+      "summary": "Los medicamentos pueden alcanzar lugares en los que no son necesarios, lo que puede provocar efectos secundarios. Este es uno de los problemas de los nuevos medicamentos . Un equipo de la Escuela Politécnica Federal de Zúrich (ETH Zúrich) ha desarrollado una cápsula muy pequeña que se maneja con imanes para entregar…",
+      "link": "https://www.genbeta.com/internacional/cientificos-desarrollan-microrobot-que-se-mete-tu-cuerpo-para-administrar-medicamento-lugar-exacto",
+      "published": "2026-11-30T08:00:28Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/7917c2/microrobot/1024_2000.jpeg"
+    },
+    {
+      "id": "519891b67747da0a",
+      "title": "Cataluña acaba de soltar 52 almejas en un río tras diez años de laboratorio. Son sus particulares detectives de la contaminación",
+      "summary": "Hay animales cuya desaparición puede pasar completamente inadvertida para el ser humano, pero que esconden información valiosísima sobre el estado de la naturaleza. En Cataluña, un grupo de técnicos lleva más de una década trabajando para recuperar uno de ellos . Su supervivencia puede revelar mucho más de lo que…",
+      "link": "https://www.xataka.com/ecologia-y-naturaleza/cataluna-acaba-soltar-52-almejas-rio-diez-anos-laboratorio-sus-particulares-detectives-contaminacion",
+      "published": "2026-11-30T07:55:00Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/dcf2c0/cataluna_libera_52_nayades_criadas_durante_diez_anos_en_un_laboratorio_son_indicadores_de_la_calidad_del_agua_del_rio_fluvia_8207_1200/1024_2000.jpeg"
+    },
+    {
+      "id": "f1d35f122b1b73fb",
+      "title": "The best Cyber Monday deals you can already shop",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
+      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "published": "2026-11-29T22:21:43Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "512e6210ed674ab4",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-29T21:43:48Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "da90e15f94155c03",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
+      "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "published": "2026-11-29T21:01:01Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
       "id": "08658cab222f0a8c",
       "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving Day leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This […]",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]",
       "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
       "published": "2026-11-29T20:30:00Z",
       "source": "The Verge",
       "category": "Tecnología",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B7018.jpeg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "1707911d24e6cae0",
-      "title": "How to check and fix your PlayStation Network connectivity issues",
-      "summary": "When your PS5 can't get online, you can find out whether it's an issue with PSN or something on your end.",
-      "link": "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity",
-      "published": "2026-11-29T20:15:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/how-to-check-and-fix-your-playstation-network-connectivity-issues/l-intro-1795536537.jpg"
     },
     {
       "id": "48b45808ee9b13c5",
@@ -44,23 +84,13 @@
     },
     {
       "id": "940cfc54ff85da54",
-      "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
-      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60% off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, and why […]",
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]",
       "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
       "published": "2026-11-29T20:00:00Z",
       "source": "The Verge",
       "category": "Tecnología",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/qobuz-player-redesign.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "3679a14569f4555c",
-      "title": "Security camera vs. video doorbell: Which is the better fit for your home?",
-      "summary": "Security cameras and video doorbells have a lot of the same features. Which is best for your home depends on a few factors.",
-      "link": "https://www.engadget.com/2326616/security-camera-vs-video-doorbell-home-needs-comparison",
-      "published": "2026-11-29T20:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/security-camera-vs-video-doorbell-which-is-the-better-fit-for-your-home/l-intro-1795535401.jpg"
     },
     {
       "id": "117a0da82d3c2270",
@@ -73,54 +103,24 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "c6d1a4169485a41a",
-      "title": "Is the Mac mini a good pick for local AI?",
-      "summary": "It's not the best performer out there, but it offers pretty solid bang for the buck.",
-      "link": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai",
-      "published": "2026-11-29T19:45:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/l-intro-1795533843.jpg"
-    },
-    {
       "id": "32137813c6867804",
       "title": "En 1913, Argentina tuvo una idea de negocio: repartir semillas de gusanos de seda. Hoy sabemos por qué la industria nunca despegó",
       "summary": "Corría el año 1913 cuando en la provincia argentina de San Luis tuvieron una idea para generar ingresos extra a las familias rurales: criar gusanos de seda. Así que la Dirección General de Enseñanza Agrícola envió dos onzas de \"semillas\" de gusano (unos 57 gramos) desde Córdoba para que un agrónomo las repartiera por…",
       "link": "https://www.xataka.com/ecologia-y-naturaleza/1913-argentina-tuvo-idea-negocio-repartir-semillas-gusanos-seda-hoy-sabemos-que-industria-nunca-despego",
-      "published": "2026-11-29T19:30:22Z",
+      "published": "2026-11-29T19:30:00Z",
       "source": "Xataka",
       "category": "Tecnología",
       "imageUrl": "https://i.blogs.es/224968/jackie-best-xlvcgaxh9nk-unsplash/1024_2000.jpeg"
     },
     {
-      "id": "20c41fd12c4e9962",
-      "title": "Why you probably shouldn't use your old Apple AirPort Express",
-      "summary": "It's been almost a decade since Apple last sold one of these things.",
-      "link": "https://www.engadget.com/2326550/why-shouldnt-use-apple-airport-express",
-      "published": "2026-11-29T19:30:00Z",
-      "source": "Engadget",
+      "id": "a30e2c2fedebdfa7",
+      "title": "Es uno de los lugares más bonitos de España, pero también uno de los más aislados: hay que bajar más de 750 escalones para entrar",
+      "summary": "En 1863, los presos del antiguo presidio de Santoña construyeron una escalera de 763 peldaños para llegar a un faro situado prácticamente al nivel del mar. El resultado sigue ahí, en los acantilados del Monte Buciero, en Cantabria, aunque desde diciembre de 2025 está prohibido bajar hasta el Faro del Caballo . Los…",
+      "link": "https://www.genbeta.com/actualidad/uno-lugares-bonitos-espana-tambien-uno-aislados-hay-que-bajar-750-escalones-para-entrar",
+      "published": "2026-11-29T19:00:27Z",
+      "source": "Genbeta",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/why-you-probably-shouldnt-use-your-old-apple-airport-express/l-intro-1795532516.jpg"
-    },
-    {
-      "id": "bf4204a422586b35",
-      "title": "Starlink was reportedly used in Iran's drone attacks against the US",
-      "summary": "A report reveals two new instances of unauthorized Starlink usage for wartime purposes.",
-      "link": "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us",
-      "published": "2026-11-29T19:24:12Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/l-intro-1795983049.jpg"
-    },
-    {
-      "id": "8797bc961386b1c3",
-      "title": "Your Apple TV 4K may be making your movies look worse, but this setting helps",
-      "summary": "If movies just don't look right on your Apple TV 4K, don't worry; you're not imagining it. The streaming box's default settings aren't ideal for movies.",
-      "link": "https://www.engadget.com/2326245/apple-tv-4k-movies-look-worse-setting-fix",
-      "published": "2026-11-29T19:15:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/your-apple-tv-4k-may-be-making-your-movies-look-worse-but-this-setting-helps/l-intro-1795501462.jpg"
+      "imageUrl": "https://i.blogs.es/df6148/faro-espana/1024_2000.jpeg"
     }
   ]
 }

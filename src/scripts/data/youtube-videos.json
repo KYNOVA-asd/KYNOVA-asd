@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-11-29T20:37:23.875804Z",
+  "generatedAt": "2026-12-01T02:19:06.366539Z",
   "count": 12,
   "items": [
+    {
+      "id": "Me_NU5PI8Vk",
+      "title": "The biggest launch in gaming history has one major flaw...",
+      "channelTitle": "Fireship",
+      "published": "2026-11-30T20:34:51Z",
+      "category": "Dev",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Me_NU5PI8Vk/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=Me_NU5PI8Vk"
+    },
+    {
+      "id": "zYipxPDvufU",
+      "title": "Getting Your Creative Spark Back",
+      "channelTitle": "Metricool",
+      "published": "2026-11-30T17:56:19Z",
+      "category": "Marketing",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zYipxPDvufU/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=zYipxPDvufU"
+    },
     {
       "id": "VxRg0hmzmxk",
       "title": "How to Plan All Your Content With One Social Media Scheduler",
@@ -91,24 +109,6 @@
       "category": "Marketing",
       "thumbnailUrl": "https://i.ytimg.com/vi/YZZ9kOSko04/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=YZZ9kOSko04"
-    },
-    {
-      "id": "ytmawkPTP24",
-      "title": "Why Microsoft couldn’t fix its own servers for 36 hours...",
-      "channelTitle": "Fireship",
-      "published": "2026-11-16T20:18:59Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ytmawkPTP24/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=ytmawkPTP24"
-    },
-    {
-      "id": "bd5iCwPSfwM",
-      "title": "Notion Social Media Planner: Schedule a Month of Posts with Claude (Free Template)",
-      "channelTitle": "Metricool",
-      "published": "2026-11-15T08:45:16Z",
-      "category": "Marketing",
-      "thumbnailUrl": "https://i.ytimg.com/vi/bd5iCwPSfwM/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=bd5iCwPSfwM"
     }
   ]
 }

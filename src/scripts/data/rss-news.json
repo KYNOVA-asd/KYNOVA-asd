@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-02T02:46:15.298297Z",
+  "generatedAt": "2026-12-03T07:34:32.067518Z",
   "count": 12,
   "items": [
     {
-      "id": "2e657c079d03406d",
-      "title": "Waze vs Google Maps: Their reliability depends on where you are",
-      "summary": "Your location could matter as much as the app you choose. See how Google Maps and Waze differ so your next road trip goes a little more smoothly.",
-      "link": "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location",
-      "published": "2026-12-02T01:00:00Z",
+      "id": "58740457e8cbf604",
+      "title": "Audi ha reducido la producción en su nueva fábrica china. Todo apunta a pérdidas de unos 500 millones de euros",
+      "summary": "Una de las grandes dificultades a las que se enfrenta la industria del automóvil es que las decisiones que toma hoy condicionan su actividad durante muchos años. Entre el momento en el que un fabricante proyecta una nueva fábrica y aquel en el que los primeros coches salen de su línea de montaje, las preferencias de…",
+      "link": "https://www.xataka.com/movilidad/audi-ha-reducido-produccion-su-nueva-fabrica-china-todo-apunta-a-perdidas-unos-500-millones-euros",
+      "published": "2026-12-03T07:00:21Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/a06dd8/audi-fabrica-china-2/1024_2000.jpeg"
+    },
+    {
+      "id": "f6d39816f00b6aa3",
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship…",
+      "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "published": "2026-12-03T02:27:25Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "76e4445010606add",
+      "title": "California is suing Kalshi for, you guessed it, running 'an illegal sports gambling platform'",
+      "summary": "The golden state says Kalshi's prediction market is gambling by another name.",
+      "link": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform",
+      "published": "2026-12-02T23:28:42Z",
       "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/california-is-suing-kalshi-for-you-guessed-it-running-an-illegal-sports-gambling-platform/l-intro-1796253685.jpg"
+    },
+    {
+      "id": "170a6d4375049d1b",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The…",
+      "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "published": "2026-12-02T23:27:44Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "32997bbb3c7e5448",
+      "title": "The iPhone Duo might have more hinge issues",
+      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other…",
+      "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "published": "2026-12-02T23:04:30Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "94bf32db012eac3c",
+      "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+      "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]",
+      "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "published": "2026-12-02T22:02:39Z",
+      "source": "The Verge",
       "category": "Desarrollo",
-      "imageUrl": "https://www.engadget.com/img/gallery/waze-vs-google-maps-their-reliability-depends-on-where-you-are/l-intro-1795641291.jpg"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet-7412.png?quality=90&strip=all&crop=0,0,100,74.66384180791"
     },
     {
-      "id": "8a63a8765be3ff0f",
-      "title": "Here's what you should look for before buying a used Anker power station",
-      "summary": "Thinking about buying a used Anker power station? Check these important details before you hand over your cash so you don't end up with a dud.",
-      "link": "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station",
-      "published": "2026-12-02T00:30:00Z",
+      "id": "db79d85d5ef143bb",
+      "title": "Flock cuts over a quarter of its workforce after many cities ditch its contentious cameras",
+      "summary": "\"The past year has been the most challenging we've faced,\" Flock's leaders told employees.",
+      "link": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras",
+      "published": "2026-12-02T21:43:33Z",
       "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/heres-what-you-should-look-for-before-buying-a-used-anker-power-station/l-intro-1795639632.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/l-intro-1796247730.jpg"
     },
     {
-      "id": "cbbb27538e8de99f",
-      "title": "The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you",
-      "summary": "Wondering if your Fitbit or Apple Watch is giving you good sleep data? Here's how wearables compare with clinical sleep studies and when their numbers matter.",
-      "link": "https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study",
-      "published": "2026-12-02T00:00:00Z",
+      "id": "7f18b4ac022820b4",
+      "title": "Amazon will pay $20 million to settle California lawsuit over trash",
+      "summary": "The company was accused of improperly disposing of hazardous and medical waste.",
+      "link": "https://www.engadget.com/2334256/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash",
+      "published": "2026-12-02T21:29:51Z",
       "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you/l-intro-1795637185.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash/l-intro-1796246862.jpg"
     },
     {
-      "id": "aac6112a3d5eef37",
-      "title": "What is the purpose of the three dots on the back of your iPad?",
-      "summary": "Your iPad has a hidden feature in plain sight. Learn what the three dots on the back are for and why Apple keeps including them on new models.",
-      "link": "https://www.engadget.com/2329615/purpose-of-three-dots-on-back-ipad",
-      "published": "2026-12-01T23:30:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/what-is-the-purpose-of-the-three-dots-on-the-back-of-your-ipad/l-intro-1795633465.jpg"
-    },
-    {
-      "id": "a3bd98c5f84ea8f0",
-      "title": "China ha probado un arma en órbita y ha encendido las alarmas en EEUU, según Reuters",
-      "summary": "Cada vez que utilizamos el navegador del coche, consultamos una previsión meteorológica o nos conectamos a Internet desde un lugar remoto, podemos estar recurriendo a infraestructuras situadas a cientos o miles de kilómetros sobre nuestras cabezas. En las últimas décadas hemos convertido el espacio en una pieza…",
-      "link": "https://www.xataka.com/espacio/china-ha-probado-arma-orbita-ha-encendido-alarmas-eeuu-reuters",
-      "published": "2026-12-01T23:17:55Z",
+      "id": "ac5cc3f8ac815e78",
+      "title": "Europa ha comparado la conducción manual y automática de trenes. Ahora sabemos quién gana en ahorro energético",
+      "summary": "Dos trenes idénticos pueden recorrer la misma distancia, detenerse en las mismas estaciones y llegar a su destino a la hora prevista sin haber consumido necesariamente la misma cantidad de energía. Entre la salida y la llegada hay una sucesión de decisiones sobre cuándo acelerar, a qué velocidad circular y en qué…",
+      "link": "https://www.xataka.com/movilidad/europa-ha-comparado-conduccion-manual-automatica-trenes-ahora-sabemos-quien-gana-ahorro-energetico",
+      "published": "2026-12-02T21:00:22Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/6c75b4/espacio-militar-2/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/f7fc2b/ti_htr_412_012_empoli_20260926/1024_2000.jpeg"
     },
     {
-      "id": "d00fdb57d509cf00",
-      "title": "What the blinking white light means on your Apple TV 4K",
-      "summary": "A blinking white light on your Apple TV 4K can be harmless or a sign of trouble. Here's how to read it and what to try when your box stalls.",
-      "link": "https://www.engadget.com/2329614/apple-tv-4k-blinking-white-light-meaning",
-      "published": "2026-12-01T23:00:00Z",
+      "id": "7e95bc8e43d76f0f",
+      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+      "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly creative. Right now,…",
+      "link": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+      "published": "2026-12-02T21:00:00Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268504_Cricut_Joy_2_SVasani_0003.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "1256092be7a5cc8a",
+      "title": "New York wins court order blocking Kalshi for users under 21",
+      "summary": "The state's attorney general is pursuing a permanent injunction against the prediction market with a lawsuit filed in July.",
+      "link": "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21",
+      "published": "2026-12-02T20:38:48Z",
       "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/what-the-blinking-white-light-means-on-your-apple-tv-4k/l-intro-1795631886.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/new-york-wins-court-order-blocking-kalshi-for-users-under-21/l-intro-1796243856.jpg"
     },
     {
-      "id": "1329e1415c6ec7ed",
-      "title": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",
-      "summary": "Los robots que hace unos años nos sorprendían en las demostraciones tecnológicas han encontrado aplicaciones fuera de los laboratorios. Hoy tenemos máquinas capaces de recorrer instalaciones industriales, llegar a lugares de difícil acceso y transportar cargas sobre terrenos irregulares. Los fabricantes chinos han…",
-      "link": "https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
-      "published": "2026-12-01T22:13:45Z",
+      "id": "89434fde88d5b92f",
+      "title": "China acaba de transmitir datos a 125 GB por segundo mediante un láser: el objetivo está mucho más allá de la Tierra",
+      "summary": "Cuando pensamos en los avances que hemos conseguido en la observación de la Tierra desde el espacio, solemos fijarnos en los instrumentos que llevan los satélites a bordo. Hemos desarrollado sistemas capaces de estudiar la superficie de nuestro planeta, seguir la evolución de los fenómenos meteorológicos y obtener…",
+      "link": "https://www.xataka.com/espacio/china-acaba-transmitir-datos-a-125-gb-segundo-mediante-laser-objetivo-esta-mucho-alla-tierra",
+      "published": "2026-12-02T20:30:21Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/d6df6d/unitree1.png/1024_2000.jpeg"
-    },
-    {
-      "id": "4ec558ea463c9151",
-      "title": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
-      "summary": "Cuando hablamos de la carrera por la inteligencia artificial, buena parte de nuestra atención se centra en las empresas que desarrollan los modelos y en los servicios que llegan a nuestros dispositivos. Sin embargo, hacer posibles esos avances requiere una infraestructura física que necesita enormes cantidades de…",
-      "link": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
-      "published": "2026-12-01T21:32:20Z",
-      "source": "Xataka",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/fb1a8e/samsung-corea/1024_2000.jpeg"
-    },
-    {
-      "id": "0d22a0befa09f3ea",
-      "title": "Google's push for AI in schools sparks class action suit from parents",
-      "summary": "It's the latest protest against the company baking AI features into its search tools.",
-      "link": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents",
-      "published": "2026-12-01T21:25:31Z",
-      "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/googles-push-for-ai-in-schools-sparks-class-action-suit-from-parents/l-intro-1796160217.jpg"
-    },
-    {
-      "id": "d5c544f3070134c7",
-      "title": "3 unexpected devices you can run off a 10,000mAh power bank",
-      "summary": "Power banks can keep a lot of devices charged that you might not even think about at first, so it's wise to keep one handy.",
-      "link": "https://www.engadget.com/2329592/unexpected-devices-run-off-10000-mah-power-bank",
-      "published": "2026-12-01T21:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/4-unexpected-devices-you-can-run-off-a-10000mah-power-bank/l-intro-1795631945.jpg"
-    },
-    {
-      "id": "43998a87f1f80655",
-      "title": "Thunderbird ha puesto en marcha su propio servicio de correo electrónico. Y lo ha hecho para competir con Gmail",
-      "summary": "Hubo un tiempo en el que elegir una aplicación de correo electrónico era una decisión bastante independiente de la elección de nuestro proveedor. Podíamos tener una dirección de una compañía y gestionar nuestros mensajes desde un programa desarrollado por otra. Esa posibilidad sigue existiendo, pero servicios como…",
-      "link": "https://www.xataka.com/servicios/thunderbird-ha-puesto-marcha-su-propio-servicio-correo-electronico-ha-hecho-para-competir-gmail",
-      "published": "2026-12-01T20:00:22Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/4fc4e7/thundermail/1024_2000.jpeg"
-    },
-    {
-      "id": "db963fcad7fe36a9",
-      "title": "Hackers breached a Canadian government permit system",
-      "summary": "The Global Affairs Canada platform handles permissions for military goods and tech.",
-      "link": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system",
-      "published": "2026-12-01T19:53:51Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/hackers-breached-a-canadian-government-permit-system/l-intro-1796154795.jpg"
+      "imageUrl": "https://i.blogs.es/dde363/aircas2/1024_2000.jpeg"
     }
   ]
 }

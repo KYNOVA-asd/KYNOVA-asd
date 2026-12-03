@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-01T02:19:06.366539Z",
+  "generatedAt": "2026-12-03T07:34:32.857402Z",
   "count": 12,
   "items": [
+    {
+      "id": "_uakNjlJ718",
+      "title": "Did AI just crack the 49 year old math that secures the internet?",
+      "channelTitle": "Fireship",
+      "published": "2026-12-02T19:53:19Z",
+      "category": "Dev",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_uakNjlJ718/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=_uakNjlJ718"
+    },
+    {
+      "id": "EFxD40Jlh2k",
+      "title": "3 Social Media Trends That Will Shape Your 2027",
+      "channelTitle": "Metricool",
+      "published": "2026-12-02T08:00:06Z",
+      "category": "Marketing",
+      "thumbnailUrl": "https://i.ytimg.com/vi/EFxD40Jlh2k/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=EFxD40Jlh2k"
+    },
     {
       "id": "Me_NU5PI8Vk",
       "title": "The biggest launch in gaming history has one major flaw...",
@@ -91,24 +109,6 @@
       "category": "IA",
       "thumbnailUrl": "https://i.ytimg.com/vi/IxOHdMoS7LY/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=IxOHdMoS7LY"
-    },
-    {
-      "id": "Qxor6jpfSiU",
-      "title": "The only software that didn’t break this week...",
-      "channelTitle": "Fireship",
-      "published": "2026-11-19T17:40:33Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Qxor6jpfSiU/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=Qxor6jpfSiU"
-    },
-    {
-      "id": "YZZ9kOSko04",
-      "title": "How to edit images and videos in the Metricool planner",
-      "channelTitle": "Metricool",
-      "published": "2026-11-18T11:00:13Z",
-      "category": "Marketing",
-      "thumbnailUrl": "https://i.ytimg.com/vi/YZZ9kOSko04/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=YZZ9kOSko04"
     }
   ]
 }

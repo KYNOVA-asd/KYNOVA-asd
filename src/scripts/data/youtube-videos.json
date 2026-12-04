@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-03T07:34:32.857402Z",
+  "generatedAt": "2026-12-04T20:55:45.889707Z",
   "count": 12,
   "items": [
+    {
+      "id": "jB7dhzsucMs",
+      "title": "I tried Amazon's new open-weight model... can it beat China?",
+      "channelTitle": "Fireship",
+      "published": "2026-12-04T16:48:06Z",
+      "category": "Dev",
+      "thumbnailUrl": "https://i.ytimg.com/vi/jB7dhzsucMs/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=jB7dhzsucMs"
+    },
     {
       "id": "_uakNjlJ718",
       "title": "Did AI just crack the 49 year old math that secures the internet?",
@@ -100,15 +109,6 @@
       "category": "Dev",
       "thumbnailUrl": "https://i.ytimg.com/vi/rMaMe32qQkA/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=rMaMe32qQkA"
-    },
-    {
-      "id": "IxOHdMoS7LY",
-      "title": "ASTRA 6.2 vs FABLE 5.2 vs GEMINI 4 NEON ¿Cuál es EL MEJOR MODELO?",
-      "channelTitle": "Dot CSV Lab",
-      "published": "2026-11-19T18:34:44Z",
-      "category": "IA",
-      "thumbnailUrl": "https://i.ytimg.com/vi/IxOHdMoS7LY/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=IxOHdMoS7LY"
     }
   ]
 }

@@ -1,7 +1,87 @@
 {
-  "generatedAt": "2026-12-04T20:55:45.101849Z",
+  "generatedAt": "2026-12-05T07:55:22.655477Z",
   "count": 12,
   "items": [
+    {
+      "id": "084a653527327132",
+      "title": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
+      "summary": "Las cuentas de OpenAI siguen sin salir, y la empresa continúa quemando efectivo como si no hubiese un mañana. Va camino de los 45.000 millones de dólares solo en 2026, aproximadamente un 80 % por encima de lo que tenía previsto, según cuentan desde The Information. Qué está pasando . La cifra muestra lo costosa que…",
+      "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+      "published": "2026-12-05T07:00:25Z",
+      "source": "Xataka",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://i.blogs.es/9a65d5/openai/1024_2000.png"
+    },
+    {
+      "id": "346855f51d7160b4",
+      "title": "Hoy No Circula sabatino: qué autos pueden circular y cuáles descansan el 5 de diciembre",
+      "summary": "Este fin de semana se reactiva el dispositivo del Hoy No Circula sabatino, la política ambiental con la que la Secretaría de Medio Ambiente de la Ciudad de México ( SEDEMA ) limita el tránsito de ciertos vehículos para frenar la contaminación en el Valle de México.  Como cada sábado, quienes planeen conducir deberán…",
+      "link": "https://www.xataka.com/mexico/hoy-no-circula-sabatino-que-autos-pueden-circular-cuales-descansan-5-diciembre",
+      "published": "2026-12-05T04:00:20Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/cbf2f6/allen-boguslavsky-96qydqvlkfo-unsplash/1024_2000.jpeg"
+    },
+    {
+      "id": "55c69abb4fcba42d",
+      "title": "YouTube is cutting off AI music from subscription revenue",
+      "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
+      "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue",
+      "published": "2026-12-04T23:38:51Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/l-intro-1796426973.jpg"
+    },
+    {
+      "id": "c8b185903fcb4319",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service…",
+      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "published": "2026-12-04T23:32:35Z",
+      "source": "The Verge",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "17eb56105b51698a",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at…",
+      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "published": "2026-12-04T22:57:28Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "ee843bdf93a5e4a7",
+      "title": "Drugs aren’t good for everyone",
+      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
+      "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "published": "2026-12-04T22:57:14Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "6bc7bc9084af5267",
+      "title": "Paramount sued for allegedly failing to protect employees from a data breach",
+      "summary": "A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.",
+      "link": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach",
+      "published": "2026-12-04T22:16:37Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/l-intro-1796422454.jpg"
+    },
+    {
+      "id": "b0bcdf9d8c3045b2",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover…",
+      "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "published": "2026-12-04T21:42:36Z",
+      "source": "The Verge",
+      "category": "Marketing",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "id": "e60033108161668b",
       "title": "Bruselas acusa a Meta de no proteger a los usuarios de Facebook e Instagram frente a los anuncios fraudulentos",
@@ -41,86 +121,6 @@
       "source": "Genbeta",
       "category": "Tecnología",
       "imageUrl": "https://i.blogs.es/95420d/avion-comac-sobre-el-pueblo/1024_2000.png"
-    },
-    {
-      "id": "215836d68b712716",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The…",
-      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "published": "2026-12-04T18:45:03Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "1765823532f154e0",
-      "title": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan",
-      "summary": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
-      "link": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan",
-      "published": "2026-12-04T18:31:49Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/l-intro-1796408917.jpg"
-    },
-    {
-      "id": "47465ada3588db82",
-      "title": "La UE se prepara para vetar el gas ruso, pero antes ha disparado sus compras hasta los 10.200 millones",
-      "summary": "Desde la invasión de Ucrania en 2022, la Unión Europea intenta reducir su dependencia energética en general y de Rusia en particular. Pero no se le está dando del todo bien. Según un informe de la ONG Urgewald, en lo que llevamos de año, Europa ha gastado más de 10.000 millones de euros en gas ruso . Una cifra que,…",
-      "link": "https://www.xataka.com/energia/ue-se-prepara-para-vetar-gas-ruso-antes-ha-disparado-sus-compras-10-200-millones",
-      "published": "2026-12-04T18:30:26Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/7ed956/pexels-kuntum-kuro-701395675-18115096/1024_2000.jpeg"
-    },
-    {
-      "id": "1e6d83a77e7e5145",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]",
-      "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "published": "2026-12-04T17:53:03Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "745e7d1f1f10272b",
-      "title": "Han soltado nueve bisontes europeos en Guadalajara para combatir el cambio climático",
-      "summary": "A finales de enero, nueve bisontes europeos pisaron por primera vez los montes de El Recuenco, en pleno Alto Bajo en Guadalajara. La idea detrás de este movimiento era usar a estos herbívoros como cortafuegos vivos y aliados contra el cambio climático en una España cada vez más despoblada y vulnerable al fuego.   El…",
-      "link": "https://www.xataka.com/medicina-y-salud/han-soltado-nueve-bisontes-europeos-guadalajara-para-combatir-cambio-climatico",
-      "published": "2026-12-04T17:50:00Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/f493d8/bisonte/1024_2000.jpeg"
-    },
-    {
-      "id": "4806e489089fcabd",
-      "title": "US teens, and only teens, can now opt out of the Instagram algorithm",
-      "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
-      "link": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm",
-      "published": "2026-12-04T17:04:48Z",
-      "source": "Engadget",
-      "category": "Marketing",
-      "imageUrl": "https://www.engadget.com/img/gallery/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/l-intro-1796403829.jpg"
-    },
-    {
-      "id": "f0be7384769c214f",
-      "title": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
-      "summary": "Grabar una reunión, una entrevista o una clase universitaria es fácil, el problema llega después cuando hay que escuchar de nuevo el audio, extraer las ideas clave y pasarlas a limpio. Para automatizar esa parte sin depender de tener una app abierta en el móvil, un dispositivo que puede ayudarte es esta Comu Action…",
-      "link": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
-      "published": "2026-12-04T17:00:27Z",
-      "source": "Xataka",
-      "category": "Desarrollo",
-      "imageUrl": "https://i.blogs.es/0eb2cc/comu-action-pro-grabadora/1024_2000.jpeg"
-    },
-    {
-      "id": "e64f916a15be17dc",
-      "title": "Este walkie-talkie funciona por WiFi para que los niños hablen sin móvil ni tarjeta SIM",
-      "summary": "Durante la campaña navideña, el primer teléfono móvil suele colarse en muchas cartas de niños que aún no tienen edad para gestionar el acceso libre a internet o redes sociales. Entre un juguete tradicional sin utilidad real y un smartphone con control parental, empiezan a ganar terreno dispositivos intermedios…",
-      "link": "https://www.xataka.com/seleccion/este-walkie-talkie-funciona-wifi-ninos-hablen-movil-tarjeta-sim",
-      "published": "2026-12-04T16:46:19Z",
-      "source": "Xataka",
-      "category": "Marketing",
-      "imageUrl": "https://i.blogs.es/cca3cc/walkie-talkie-talkid/1024_2000.jpeg"
     }
   ]
 }

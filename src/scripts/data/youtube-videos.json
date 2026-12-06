@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-04T20:55:45.889707Z",
+  "generatedAt": "2026-12-06T20:37:00.484638Z",
   "count": 12,
   "items": [
+    {
+      "id": "nhYxDSS--fw",
+      "title": "How to schedule recurring posts with Metricool",
+      "channelTitle": "Metricool",
+      "published": "2026-12-06T11:00:14Z",
+      "category": "Marketing",
+      "thumbnailUrl": "https://i.ytimg.com/vi/nhYxDSS--fw/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=nhYxDSS--fw"
+    },
     {
       "id": "jB7dhzsucMs",
       "title": "I tried Amazon's new open-weight model... can it beat China?",
@@ -100,15 +109,6 @@
       "category": "Marketing",
       "thumbnailUrl": "https://i.ytimg.com/vi/BshJxCaAJwE/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=BshJxCaAJwE"
-    },
-    {
-      "id": "rMaMe32qQkA",
-      "title": "If you’ve deployed anything since 2015, I have bad news...",
-      "channelTitle": "Fireship",
-      "published": "2026-11-20T19:49:02Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/rMaMe32qQkA/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=rMaMe32qQkA"
     }
   ]
 }

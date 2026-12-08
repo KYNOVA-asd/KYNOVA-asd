@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-06T20:37:00.484638Z",
+  "generatedAt": "2026-12-08T02:09:12.750202Z",
   "count": 12,
   "items": [
+    {
+      "id": "ICptdNWO4S0",
+      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+      "channelTitle": "Fireship",
+      "published": "2026-12-07T20:21:17Z",
+      "category": "Dev",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ICptdNWO4S0/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=ICptdNWO4S0"
+    },
     {
       "id": "nhYxDSS--fw",
       "title": "How to schedule recurring posts with Metricool",
@@ -100,15 +109,6 @@
       "category": "Dev",
       "thumbnailUrl": "https://i.ytimg.com/vi/jP9yjEDlc4k/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=jP9yjEDlc4k"
-    },
-    {
-      "id": "BshJxCaAJwE",
-      "title": "Does Scheduling Instagram Posts Affect Your Engagement or Reach?",
-      "channelTitle": "Metricool",
-      "published": "2026-11-22T08:45:34Z",
-      "category": "Marketing",
-      "thumbnailUrl": "https://i.ytimg.com/vi/BshJxCaAJwE/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=BshJxCaAJwE"
     }
   ]
 }

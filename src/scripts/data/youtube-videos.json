@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-08T02:09:12.750202Z",
+  "generatedAt": "2026-12-09T11:33:20.108178Z",
   "count": 12,
   "items": [
+    {
+      "id": "cRoXaKbZNEc",
+      "title": "How to organize your social media content with tags",
+      "channelTitle": "Metricool",
+      "published": "2026-12-09T11:00:26Z",
+      "category": "Marketing",
+      "thumbnailUrl": "https://i.ytimg.com/vi/cRoXaKbZNEc/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=cRoXaKbZNEc"
+    },
+    {
+      "id": "FT89smwGmxU",
+      "title": "What Creators Miss in Brand Partnerships (And What Marketers Actually Want to See)",
+      "channelTitle": "Metricool",
+      "published": "2026-12-08T21:58:07Z",
+      "category": "Marketing",
+      "thumbnailUrl": "https://i.ytimg.com/vi/FT89smwGmxU/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=FT89smwGmxU"
+    },
     {
       "id": "ICptdNWO4S0",
       "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
@@ -91,24 +109,6 @@
       "category": "Dev",
       "thumbnailUrl": "https://i.ytimg.com/vi/Jatwf_XOncE/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=Jatwf_XOncE"
-    },
-    {
-      "id": "NABDvjO5fDw",
-      "title": "How to schedule threads on X, Threads and Bluesky in Metricool",
-      "channelTitle": "Metricool",
-      "published": "2026-11-25T11:00:13Z",
-      "category": "Marketing",
-      "thumbnailUrl": "https://i.ytimg.com/vi/NABDvjO5fDw/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=NABDvjO5fDw"
-    },
-    {
-      "id": "jP9yjEDlc4k",
-      "title": "Opus just lost to the last company you'd expect...",
-      "channelTitle": "Fireship",
-      "published": "2026-11-23T19:14:30Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/jP9yjEDlc4k/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=jP9yjEDlc4k"
     }
   ]
 }

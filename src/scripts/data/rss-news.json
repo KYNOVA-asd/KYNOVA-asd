@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-08T18:37:43.650758Z",
+  "generatedAt": "2026-12-09T11:33:19.235455Z",
   "count": 12,
   "items": [
     {
-      "id": "b53b59c523b29b57",
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across…",
-      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "published": "2026-12-08T18:21:20Z",
-      "source": "The Verge",
+      "id": "9188e2eb5820ae82",
+      "title": "Sócrates, filósofo griego: “Si consigues una buena pareja, serás feliz. Si consigues una mala, te convertirás en filósofo”",
+      "summary": "Esta broma juega con dos posibles finales. En el primero, hablan de la felicidad que podemos encontrar en el matrimonio. En el segundo, se trata de una vocación inesperada. La frase atribuida a Sócrates es la siguiente: “Si consigues una buena pareja, serás feliz. Si consigues una mala, te convertirás en filósofo” .…",
+      "link": "https://www.genbeta.com/protagonista/socrates-filosofo-griego-consigues-buena-pareja-seras-feliz-consigues-mala-te-convertiras-filosofo",
+      "published": "2026-12-09T11:30:59Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/9d86fe/socrates/1024_2000.jpeg"
+    },
+    {
+      "id": "90f3b6958d9abdbd",
+      "title": "GTA VI ya se puede jugar sin consola: algunas teles de Samsung ya lo permiten desde la app de Xbox",
+      "summary": "Si tienes ganas de jugar a GTA VI y no tienes una consola que lo pueda ejecutar, la buena noticia es que no la necesitas. Y es que algunas Smart TVs de Samsung ya ofrecen la posibilidad de jugar al título de Rockstar Games en la nube a través de Xbox Cloud Gaming. Lo único que se necesitaría es un mando y una…",
+      "link": "https://www.xataka.com/videojuegos/gta-vi-se-puede-jugar-consola-algunas-teles-samsung-permiten-app-xbox",
+      "published": "2026-12-09T11:20:33Z",
+      "source": "Xataka",
+      "category": "Desarrollo",
+      "imageUrl": "https://i.blogs.es/43ecb1/jason_duval_15/1024_2000.jpeg"
+    },
+    {
+      "id": "92e6d75cfd5d23e4",
+      "title": "\"Han prohibido las matemáticas\": Anthropic prohíbe usar Claude para investigar cómo romper el cifrado de internet",
+      "summary": "La ola de descubrimientos matemáticos que la semana pasada hizo tambalearse los cimientos de toda la criptografía de internet ya están teniendo sus primeras consecuencias. Anthropic ha actualizado la política de uso de Claude para que nadie lo use para desarrollar nuevos métodos que rompan la criptografía de uso…",
+      "link": "https://www.xataka.com/seguridad/han-prohibido-matematicas-anthropic-prohibe-usar-claude-para-investigar-como-romper-cifrado-internet",
+      "published": "2026-12-09T11:10:00Z",
+      "source": "Xataka",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://i.blogs.es/d2250e/matematicas/1024_2000.jpeg"
     },
     {
-      "id": "22f1087b519eaafd",
-      "title": "Lidl trae el 11 de diciembre la solución para iluminar caminos y jardines sin enchufes ni obras por menos de 10 euros",
-      "summary": "Iluminar el borde de un camino, una terraza o las jardineras del balcón suele implicar pasar cables por el exterior o depender de enchufes cercanos. Si quieres solventar la señalización de forma sencilla y sin instalaciones eléctricas, Lidl venderá en sus tiendas físicas, a partir del próximo viernes 11 de diciembre,…",
-      "link": "https://www.xataka.com/seleccion/lidl-trae-11-diciembre-solucion-para-iluminar-caminos-jardines-enchufes-obras-10-euros",
-      "published": "2026-12-08T18:16:17Z",
+      "id": "1c331f9b67dde50e",
+      "title": "Cambios en los sueldos de 2027: una posible derogación de la legislación laboral de Sánchez y subidas en ciertos sectores",
+      "summary": "Parece que haya pasado un mes, pero todavía no hacen ni diez días de las Elecciones Generales que dieron la ansiada victoria a la coalición entre derecha y ultraderecha española . Aunque todavía se habla de pucherazo en Ceuta y Melilla , Dos semanas antes (el 17 de noviembre), el Gobierno en funciones aprobaba la…",
+      "link": "https://www.xataka.com/empresas-y-economia/cambios-sueldos-2027-posible-derogacion-legislacion-laboral-sanchez-subidas-ciertos-sectores",
+      "published": "2026-12-09T11:07:00Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/0e2b3c/lidl-25-/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/c807f5/portadilla/1024_2000.jpeg"
     },
     {
-      "id": "7b4ba74783456a63",
-      "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
-      "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung […]",
-      "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-      "published": "2026-12-08T18:14:38Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&strip=all&crop=0,0,100,100"
+      "id": "42c525616f3b786c",
+      "title": "Los expertos lo tienen claro: \"No hay más calvicie que antes, pero ya no se asume la pérdida de cabello por la presión estética\"",
+      "summary": "Basta con asomarse a las redes sociales para tener la impresión de que vivimos en una epidemia de alopecia, puesto que las clínicas capilares se multiplican y los famosos hablan abiertamente de sus retoques. Pero no es que cada vez estemos más calvos, sino que parece que el mercado del trasplante capilar ha explotado…",
+      "link": "https://www.xataka.com/medicina-y-salud/expertos-tienen-claro-no-hay-calvicie-que-antes-no-se-asume-perdida-cabello-presion-estetica",
+      "published": "2026-12-09T11:01:59Z",
+      "source": "Xataka",
+      "category": "Marketing",
+      "imageUrl": "https://i.blogs.es/9d225c/calvo-hombre/1024_2000.jpeg"
     },
     {
-      "id": "380bdb953537fec6",
-      "title": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
-      "summary": "Hace 66 millones de años, un asteroide de unos diez kilómetros de diámetro impactó contra la península de Yucatán. En cuestión de semanas, una nube de polvo fino de roca pulverizada envolvió la Tierra, bloqueando la luz solar y deteniendo la fotosíntesis en todo el planeta, marcando el final del Cretácico y borrando…",
-      "link": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
-      "published": "2026-12-08T18:00:20Z",
+      "id": "10aa6adae0747620",
+      "title": "Ni su procesador, ni su pantalla. Lo mejor de este móvil es tanto su precio como su altavoz Bose para escuchar música",
+      "summary": "Tras un Black Friday en el que vimos varias ofertas en móviles, ahora que se acerca la Navidad también podemos encontrar algunos descuentos en modelos como el Poco F9 Pro , un smartphone fabricado por Xiaomi que ahora ha bajado hasta los 569,90 euros (antes 899,90 euros). Poco F9 Pro (12 GB, 256 GB) Hoy en Amazon —…",
+      "link": "https://www.xataka.com/seleccion/su-procesador-su-pantalla-mejor-este-movil-su-precio-como-su-altavoz-bose-para-escuchar-musica",
+      "published": "2026-12-09T11:00:52Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/cf6a60/tierraa/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/77042d/poco-f9-pro/1024_2000.jpeg"
     },
     {
-      "id": "0984068ac1884449",
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more,…",
-      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "published": "2026-12-08T18:00:00Z",
-      "source": "The Verge",
+      "id": "867c5b381e0fd167",
+      "title": "En su afán por rentabilizar el fútbol, Movistar ha tomado una decisión histórica: abrir la Champions a clientes de otro operador",
+      "summary": "Por primera vez en su historia, Movistar va a permitir a clientes de otros operadores ver todos los partidos de Champions (y no uno por jornada como hasta ahora) a través de la app de Movistar Plus. Pero el proceso es mucho más complejo que activar una suscripción mensual.  Serán los clientes de Movistar que tengan…",
+      "link": "https://www.xataka.com/telecomunicaciones/su-afan-rentabilizar-futbol-movistar-ha-tomado-decision-historica-abrir-champions-a-clientes-otro-operador",
+      "published": "2026-12-09T10:56:46Z",
+      "source": "Xataka",
+      "category": "Desarrollo",
+      "imageUrl": "https://i.blogs.es/818dd9/tarjeta-regalo-futbol/1024_2000.jpeg"
+    },
+    {
+      "id": "677b332e4d40f8c7",
+      "title": "Samsung acaba de anunciar la mayor compra de su historia. No es una empresa de chips ni de inteligencia artificial",
+      "summary": "La carrera por la inteligencia artificial no se libra exclusivamente en los laboratorios donde se entrenan los modelos ni en las fábricas donde se producen los semiconductores. También tiene lugar en una industria con décadas de experiencia en algo aparentemente tan cotidiano como controlar la temperatura . Y es que,…",
+      "link": "https://www.xataka.com/empresas-y-economia/samsung-acaba-anunciar-mayor-compra-su-historia-no-empresa-chips-inteligencia-artificial",
+      "published": "2026-12-09T10:44:20Z",
+      "source": "Xataka",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://i.blogs.es/bf00d9/samsung/1024_2000.jpeg"
     },
     {
-      "id": "5fb37b1938884fb1",
-      "title": "Here's what you can do when your Fitbit won't sync",
-      "summary": "Having trouble syncing your workout data from your Fitbit? Learn the most common causes of syncing issues and the steps that can get your tracker working again.",
-      "link": "https://www.engadget.com/2335587/what-do-fitbit-wont-sync",
-      "published": "2026-12-08T18:00:00Z",
-      "source": "Engadget",
+      "id": "673d6acb4b616a79",
+      "title": "Una noche de incertidumbre en torno a Mercurio: la ESA y JAXA separan hoy las dos naves de BepiColombo",
+      "summary": "En 2018, una nave europea y otra japonesa comenzaron un viaje unidas como siamesas para estudiar Mercurio como nadie lo ha hecho antes. El trayecto ha sido largo y no exento de dificultades, pero por fin la misión BepiColombo ha llegado a su destino. Lo hizo el pasado 21 de noviembre , cuando se introdujo…",
+      "link": "https://www.xataka.com/espacio/noche-incertidumbre-torno-a-mercurio-esa-jaxa-separan-hoy-dos-naves-bepicolombo",
+      "published": "2026-12-09T10:40:50Z",
+      "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/heres-what-you-can-do-when-your-fitbit-wont-sync/l-intro-1796168782.jpg"
+      "imageUrl": "https://i.blogs.es/2bd494/bepicolombo2/1024_2000.jpeg"
     },
     {
-      "id": "8cb1d97585b03b42",
-      "title": "NYT sues SpaceX over copyright infringement",
-      "summary": "The suit claims that Grok \"recites Times content verbatim.\"",
-      "link": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement",
-      "published": "2026-12-08T17:53:00Z",
-      "source": "Engadget",
+      "id": "d05a921e39c8e7c8",
+      "title": "Llega el viernes, 11 de diciembre, a Lidl este foco solar con sensor de movimiento por 5,99 euros",
+      "summary": "Iluminar una entrada, un camino de paso, la zona de la puerta de casa o incluso la terraza o balcón suele implicar tirar cableado hasta un enchufe cercano o dejar una luz encendida más tiempo del necesario. Para resolver este punto de apoyo exterior sin instalación eléctrica ni gasto fijo en la factura, Lidl…",
+      "link": "https://www.xataka.com/seleccion/llega-viernes-11-diciembre-a-lidl-este-foco-solar-sensor-movimiento-5-99-euros",
+      "published": "2026-12-09T10:30:55Z",
+      "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/nyt-sues-spacex-over-copyright-infringement/l-intro-1796752297.jpg"
+      "imageUrl": "https://i.blogs.es/3fe43f/lidl-3-/1024_2000.jpeg"
     },
     {
-      "id": "f6dd73ae96d4b374",
-      "title": "Why IBM stopped making its PCs (including the ThinkPad)",
-      "summary": "A story of control, copycats and the birth of an industry.",
-      "link": "https://www.engadget.com/2335589/why-ibm-stopped-making-pcs-thinkpads",
-      "published": "2026-12-08T17:45:00Z",
-      "source": "Engadget",
+      "id": "6911e3ba7d923c75",
+      "title": "Gijón ya multa con 200 euros a los dueños que pasean perros con una correa superior a dos metros",
+      "summary": "Gijón ya cuenta con una norma que dice cuánto puede medir una correa. Desde el 1 de diciembre, pasear a un perro con una de más de dos metros cuesta 200 euros . La Ordenanza de Protección y Bienestar Animal se aprobó en el Pleno del 14 de octubre, después de rechazar las ocho alegaciones presentadas, y entró en vigor…",
+      "link": "https://www.xataka.com/magnet/gijon-multa-200-euros-a-duenos-que-pasean-perros-correa-superior-a-dos-metros",
+      "published": "2026-12-09T10:20:53Z",
+      "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/why-ibm-stopped-making-its-pcs-including-the-thinkpad/l-intro-1796307694.jpg"
+      "imageUrl": "https://i.blogs.es/62047d/pexels-anatoleos-35722255/1024_2000.jpeg"
     },
     {
-      "id": "3edb7346ec34dba7",
-      "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
-      "summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125 million, according to Variety, and involves Cenat producing livestreamed events with an exclusive, one-week streaming…",
-      "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
-      "published": "2026-12-08T17:36:25Z",
-      "source": "The Verge",
+      "id": "17d65b7faf4bc973",
+      "title": "Anthropic actualiza las condiciones de uso de Claude y prohíbe utilizarlo para “vulnerar la criptografía de uso generalizado”",
+      "summary": "El horno no está para bollos en materia de ciberseguridad últimamente, y Anthropic tiene ahora nuevas normas sobre lo que se le puede pedir a Claude en este aspecto. Y es que desde el martes, la Política de Uso de la empresa prohíbe usar sus modelos para desarrollar formas nuevas o mejores de romper mecanismos de…",
+      "link": "https://www.xataka.com/seguridad/anthropic-actualiza-condiciones-uso-claude-prohibe-utilizarlo-para-vulnerar-criptografia-uso-generalizado",
+      "published": "2026-12-09T10:10:00Z",
+      "source": "Xataka",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2216626198.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "9d8fdeb387f81437",
-      "title": "Cae de precio el altavoz inteligente de Amazon con Alexa y pantalla para ver Netflix o Prime Video",
-      "summary": "Los Amazon Echo son dispositivos muy útiles para construir una red inteligente en casa. Hay muchos modelos, por lo que puede costar decantarse ante uno u otro. Pero si queremos uno de los más útiles, el Echo Show 8 es ideal por su pantalla. Además, ahora se encuentra de oferta por 109,99 euros . Echo Show 8 Hoy en…",
-      "link": "https://www.xataka.com/seleccion/cae-precio-altavoz-inteligente-amazon-alexa-pantalla-para-ver-netflix-prime-video",
-      "published": "2026-12-08T17:15:48Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/e8cf07/echo-show-8/1024_2000.jpeg"
-    },
-    {
-      "id": "5e172f0dfb680ff8",
-      "title": "Used parts can make for a great gaming PC if you know what you're doing",
-      "summary": "Current costs have made buying a new PC a frightening concept, but there may be a way to cobble together pre-owned hardware into a high-powered rig.",
-      "link": "https://www.engadget.com/2335580/used-parts-for-great-gaming-pc",
-      "published": "2026-12-08T17:15:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/used-parts-can-make-for-a-great-gaming-pc-if-you-know-what-youre-doing/l-intro-1796237971.jpg"
-    },
-    {
-      "id": "82b656d0ebcc9734",
-      "title": "Dos amigos buceaban en una cala de Alicante cuando encontraron algo que parecía calderilla. Eran monedas romanas de oro",
-      "summary": "Quién tuviera tanta suerte (no es como si te tocara el Gordo de la Navidad, pero la ilusión tiene que ser parecida): dos cuñados que veraneaban en Xàbia (Alicante) salieron en barco un agosto de 2021, echaron el ancla en la bahía del Portitxol y se pusieron a bucear en apnea, como llevaban haciendo toda la vida . …",
-      "link": "https://www.xataka.com/magnet/dos-amigos-buceaban-cala-alicante-cuando-encontraron-algo-que-parecia-calderilla-eran-monedas-romanas-oro",
-      "published": "2026-12-08T17:00:22Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/21491d/portitxol-xabia2/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/030e6b/original/1024_2000.jpeg"
     }
   ]
 }

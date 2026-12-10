@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-09T11:33:20.108178Z",
+  "generatedAt": "2026-12-10T03:11:55.415892Z",
   "count": 12,
   "items": [
+    {
+      "id": "UiZvk0CbId4",
+      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+      "channelTitle": "Fireship",
+      "published": "2026-12-09T22:22:11Z",
+      "category": "Dev",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UiZvk0CbId4/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=UiZvk0CbId4"
+    },
     {
       "id": "cRoXaKbZNEc",
       "title": "How to organize your social media content with tags",
@@ -100,15 +109,6 @@
       "category": "Dev",
       "thumbnailUrl": "https://i.ytimg.com/vi/sPGzM3ktJVE/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=sPGzM3ktJVE"
-    },
-    {
-      "id": "Jatwf_XOncE",
-      "title": "17 million lines of AI slop just cracked a 167-year-old math problem...",
-      "channelTitle": "Fireship",
-      "published": "2026-11-25T17:19:51Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Jatwf_XOncE/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=Jatwf_XOncE"
     }
   ]
 }

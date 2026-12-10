@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-09T11:33:19.235455Z",
+  "generatedAt": "2026-12-10T03:11:54.977194Z",
   "count": 12,
   "items": [
     {
-      "id": "9188e2eb5820ae82",
-      "title": "Sócrates, filósofo griego: “Si consigues una buena pareja, serás feliz. Si consigues una mala, te convertirás en filósofo”",
-      "summary": "Esta broma juega con dos posibles finales. En el primero, hablan de la felicidad que podemos encontrar en el matrimonio. En el segundo, se trata de una vocación inesperada. La frase atribuida a Sócrates es la siguiente: “Si consigues una buena pareja, serás feliz. Si consigues una mala, te convertirás en filósofo” .…",
-      "link": "https://www.genbeta.com/protagonista/socrates-filosofo-griego-consigues-buena-pareja-seras-feliz-consigues-mala-te-convertiras-filosofo",
-      "published": "2026-12-09T11:30:59Z",
-      "source": "Genbeta",
+      "id": "1198a2c92ea83475",
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Israel and the…",
+      "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "published": "2026-12-10T00:45:02Z",
+      "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/9d86fe/socrates/1024_2000.jpeg"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "90f3b6958d9abdbd",
-      "title": "GTA VI ya se puede jugar sin consola: algunas teles de Samsung ya lo permiten desde la app de Xbox",
-      "summary": "Si tienes ganas de jugar a GTA VI y no tienes una consola que lo pueda ejecutar, la buena noticia es que no la necesitas. Y es que algunas Smart TVs de Samsung ya ofrecen la posibilidad de jugar al título de Rockstar Games en la nube a través de Xbox Cloud Gaming. Lo único que se necesitaría es un mando y una…",
-      "link": "https://www.xataka.com/videojuegos/gta-vi-se-puede-jugar-consola-algunas-teles-samsung-permiten-app-xbox",
-      "published": "2026-12-09T11:20:33Z",
-      "source": "Xataka",
-      "category": "Desarrollo",
-      "imageUrl": "https://i.blogs.es/43ecb1/jason_duval_15/1024_2000.jpeg"
-    },
-    {
-      "id": "92e6d75cfd5d23e4",
-      "title": "\"Han prohibido las matemáticas\": Anthropic prohíbe usar Claude para investigar cómo romper el cifrado de internet",
-      "summary": "La ola de descubrimientos matemáticos que la semana pasada hizo tambalearse los cimientos de toda la criptografía de internet ya están teniendo sus primeras consecuencias. Anthropic ha actualizado la política de uso de Claude para que nadie lo use para desarrollar nuevos métodos que rompan la criptografía de uso…",
-      "link": "https://www.xataka.com/seguridad/han-prohibido-matematicas-anthropic-prohibe-usar-claude-para-investigar-como-romper-cifrado-internet",
-      "published": "2026-12-09T11:10:00Z",
-      "source": "Xataka",
+      "id": "ccbc913a2f36abe3",
+      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+      "summary": "It's the first Republican-led federal proposal to limit new data center builds.",
+      "link": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction",
+      "published": "2026-12-09T23:21:50Z",
+      "source": "Engadget",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/d2250e/matematicas/1024_2000.jpeg"
+      "imageUrl": "https://www.engadget.com/img/gallery/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/l-intro-1796857949.jpg"
     },
     {
-      "id": "1c331f9b67dde50e",
-      "title": "Cambios en los sueldos de 2027: una posible derogación de la legislación laboral de Sánchez y subidas en ciertos sectores",
-      "summary": "Parece que haya pasado un mes, pero todavía no hacen ni diez días de las Elecciones Generales que dieron la ansiada victoria a la coalición entre derecha y ultraderecha española . Aunque todavía se habla de pucherazo en Ceuta y Melilla , Dos semanas antes (el 17 de noviembre), el Gobierno en funciones aprobaba la…",
-      "link": "https://www.xataka.com/empresas-y-economia/cambios-sueldos-2027-posible-derogacion-legislacion-laboral-sanchez-subidas-ciertos-sectores",
-      "published": "2026-12-09T11:07:00Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/c807f5/portadilla/1024_2000.jpeg"
-    },
-    {
-      "id": "42c525616f3b786c",
-      "title": "Los expertos lo tienen claro: \"No hay más calvicie que antes, pero ya no se asume la pérdida de cabello por la presión estética\"",
-      "summary": "Basta con asomarse a las redes sociales para tener la impresión de que vivimos en una epidemia de alopecia, puesto que las clínicas capilares se multiplican y los famosos hablan abiertamente de sus retoques. Pero no es que cada vez estemos más calvos, sino que parece que el mercado del trasplante capilar ha explotado…",
-      "link": "https://www.xataka.com/medicina-y-salud/expertos-tienen-claro-no-hay-calvicie-que-antes-no-se-asume-perdida-cabello-presion-estetica",
-      "published": "2026-12-09T11:01:59Z",
-      "source": "Xataka",
-      "category": "Marketing",
-      "imageUrl": "https://i.blogs.es/9d225c/calvo-hombre/1024_2000.jpeg"
-    },
-    {
-      "id": "10aa6adae0747620",
-      "title": "Ni su procesador, ni su pantalla. Lo mejor de este móvil es tanto su precio como su altavoz Bose para escuchar música",
-      "summary": "Tras un Black Friday en el que vimos varias ofertas en móviles, ahora que se acerca la Navidad también podemos encontrar algunos descuentos en modelos como el Poco F9 Pro , un smartphone fabricado por Xiaomi que ahora ha bajado hasta los 569,90 euros (antes 899,90 euros). Poco F9 Pro (12 GB, 256 GB) Hoy en Amazon —…",
-      "link": "https://www.xataka.com/seleccion/su-procesador-su-pantalla-mejor-este-movil-su-precio-como-su-altavoz-bose-para-escuchar-musica",
-      "published": "2026-12-09T11:00:52Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/77042d/poco-f9-pro/1024_2000.jpeg"
-    },
-    {
-      "id": "867c5b381e0fd167",
-      "title": "En su afán por rentabilizar el fútbol, Movistar ha tomado una decisión histórica: abrir la Champions a clientes de otro operador",
-      "summary": "Por primera vez en su historia, Movistar va a permitir a clientes de otros operadores ver todos los partidos de Champions (y no uno por jornada como hasta ahora) a través de la app de Movistar Plus. Pero el proceso es mucho más complejo que activar una suscripción mensual.  Serán los clientes de Movistar que tengan…",
-      "link": "https://www.xataka.com/telecomunicaciones/su-afan-rentabilizar-futbol-movistar-ha-tomado-decision-historica-abrir-champions-a-clientes-otro-operador",
-      "published": "2026-12-09T10:56:46Z",
-      "source": "Xataka",
-      "category": "Desarrollo",
-      "imageUrl": "https://i.blogs.es/818dd9/tarjeta-regalo-futbol/1024_2000.jpeg"
-    },
-    {
-      "id": "677b332e4d40f8c7",
-      "title": "Samsung acaba de anunciar la mayor compra de su historia. No es una empresa de chips ni de inteligencia artificial",
-      "summary": "La carrera por la inteligencia artificial no se libra exclusivamente en los laboratorios donde se entrenan los modelos ni en las fábricas donde se producen los semiconductores. También tiene lugar en una industria con décadas de experiencia en algo aparentemente tan cotidiano como controlar la temperatura . Y es que,…",
-      "link": "https://www.xataka.com/empresas-y-economia/samsung-acaba-anunciar-mayor-compra-su-historia-no-empresa-chips-inteligencia-artificial",
-      "published": "2026-12-09T10:44:20Z",
-      "source": "Xataka",
+      "id": "55fc62274a1356a0",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published": "2026-12-09T23:19:04Z",
+      "source": "The Verge",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/bf00d9/samsung/1024_2000.jpeg"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "673d6acb4b616a79",
-      "title": "Una noche de incertidumbre en torno a Mercurio: la ESA y JAXA separan hoy las dos naves de BepiColombo",
-      "summary": "En 2018, una nave europea y otra japonesa comenzaron un viaje unidas como siamesas para estudiar Mercurio como nadie lo ha hecho antes. El trayecto ha sido largo y no exento de dificultades, pero por fin la misión BepiColombo ha llegado a su destino. Lo hizo el pasado 21 de noviembre , cuando se introdujo…",
-      "link": "https://www.xataka.com/espacio/noche-incertidumbre-torno-a-mercurio-esa-jaxa-separan-hoy-dos-naves-bepicolombo",
-      "published": "2026-12-09T10:40:50Z",
+      "id": "441e184b8df8807c",
+      "title": "Europa lleva años intentando limitar el poder de las big tech. Amazon y Microsoft se han hecho con las llaves de su nube",
+      "summary": "Podemos utilizar decenas de servicios digitales a lo largo del día, ofrecidos por empresas de distintos tamaños, países y sectores, sin que necesariamente exista una gran diversidad en la infraestructura que los sostiene. Una entidad bancaria y una plataforma de streaming pueden recurrir al mismo proveedor para…",
+      "link": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
+      "published": "2026-12-09T23:02:00Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/2bd494/bepicolombo2/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/ba33c4/microsoft/1024_2000.jpeg"
     },
     {
-      "id": "d05a921e39c8e7c8",
-      "title": "Llega el viernes, 11 de diciembre, a Lidl este foco solar con sensor de movimiento por 5,99 euros",
-      "summary": "Iluminar una entrada, un camino de paso, la zona de la puerta de casa o incluso la terraza o balcón suele implicar tirar cableado hasta un enchufe cercano o dejar una luz encendida más tiempo del necesario. Para resolver este punto de apoyo exterior sin instalación eléctrica ni gasto fijo en la factura, Lidl…",
-      "link": "https://www.xataka.com/seleccion/llega-viernes-11-diciembre-a-lidl-este-foco-solar-sensor-movimiento-5-99-euros",
-      "published": "2026-12-09T10:30:55Z",
-      "source": "Xataka",
+      "id": "2839332ab3015d5b",
+      "title": "Apple takes its $2 billion EU fine to court",
+      "summary": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
+      "link": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court",
+      "published": "2026-12-09T22:30:07Z",
+      "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/3fe43f/lidl-3-/1024_2000.jpeg"
+      "imageUrl": "https://www.engadget.com/img/gallery/apple-takes-its-2-billion-eu-fine-to-court/l-intro-1796855210.jpg"
     },
     {
-      "id": "6911e3ba7d923c75",
-      "title": "Gijón ya multa con 200 euros a los dueños que pasean perros con una correa superior a dos metros",
-      "summary": "Gijón ya cuenta con una norma que dice cuánto puede medir una correa. Desde el 1 de diciembre, pasear a un perro con una de más de dos metros cuesta 200 euros . La Ordenanza de Protección y Bienestar Animal se aprobó en el Pleno del 14 de octubre, después de rechazar las ocho alegaciones presentadas, y entró en vigor…",
-      "link": "https://www.xataka.com/magnet/gijon-multa-200-euros-a-duenos-que-pasean-perros-correa-superior-a-dos-metros",
-      "published": "2026-12-09T10:20:53Z",
-      "source": "Xataka",
+      "id": "c944ff05a74c6f4b",
+      "title": "Dune: Part Three ends the trilogy in breathtaking form",
+      "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is captivating about…",
+      "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+      "published": "2026-12-09T22:00:00Z",
+      "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/62047d/pexels-anatoleos-35722255/1024_2000.jpeg"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rev-1-DUN3-FP-0447_High_Res_JPEG.jpeg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "17d65b7faf4bc973",
-      "title": "Anthropic actualiza las condiciones de uso de Claude y prohíbe utilizarlo para “vulnerar la criptografía de uso generalizado”",
-      "summary": "El horno no está para bollos en materia de ciberseguridad últimamente, y Anthropic tiene ahora nuevas normas sobre lo que se le puede pedir a Claude en este aspecto. Y es que desde el martes, la Política de Uso de la empresa prohíbe usar sus modelos para desarrollar formas nuevas o mejores de romper mecanismos de…",
-      "link": "https://www.xataka.com/seguridad/anthropic-actualiza-condiciones-uso-claude-prohibe-utilizarlo-para-vulnerar-criptografia-uso-generalizado",
-      "published": "2026-12-09T10:10:00Z",
-      "source": "Xataka",
+      "id": "2df85e1c87627c7b",
+      "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+      "summary": "The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.",
+      "link": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp",
+      "published": "2026-12-09T21:08:46Z",
+      "source": "Engadget",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/030e6b/original/1024_2000.jpeg"
+      "imageUrl": "https://www.engadget.com/img/gallery/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/l-intro-1796850456.jpg"
+    },
+    {
+      "id": "485fd5a32eea9957",
+      "title": "Europa se ha asomado esta semana a un \"apagón\". La pregunta es si debemos culpar a las nucleares o a las renovables",
+      "summary": "A principios de esta semana, el desajuste entre la demanda eléctrica prevista y la caída en la generación renovable debido a la niebla desató el pánico eléctrico en los mercados europeos, como indica El Economista : primero en los de Francia, luego en los de Alemania y, posteriormente, en parte del resto del…",
+      "link": "https://www.xataka.com/energia/crisis-electrica-europea-7-diciembre-fallaron-nucleares-francesas-quedo-al-descubierto-vulnerabilidad-sistema-energetico-aleman",
+      "published": "2026-12-09T21:00:54Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/436330/jakub-zerdzicki-qdyl3-tk_ts-unsplash/1024_2000.jpeg"
+    },
+    {
+      "id": "dbc7803a362370d6",
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang…",
+      "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "published": "2026-12-09T21:00:00Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK466_ELECTION_2024_CVirginia_F.webp?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "a6484d8a1f4c9b7c",
+      "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
+      "summary": "In one exchange, the chatbot generated a story chronicling the aftermath of a mall shooting.",
+      "link": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella",
+      "published": "2026-12-09T20:51:33Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/l-intro-1796849440.jpg"
+    },
+    {
+      "id": "508b4d65dc568ac7",
+      "title": "The Verge’s 2026 gift guide for dads",
+      "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this […]",
+      "link": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "published": "2026-12-09T20:30:00Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_CVirginia_DADS.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "fbfa40e7afef6af3",
+      "title": "Polymarket is mounting a First Amendment defense against a ban in Utah",
+      "summary": "The prediction market platform argues it is actually a publisher.",
+      "link": "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah",
+      "published": "2026-12-09T20:25:59Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/l-intro-1796847893.jpg"
     }
   ]
 }

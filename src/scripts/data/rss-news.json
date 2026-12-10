@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-10T03:11:54.977194Z",
+  "generatedAt": "2026-12-10T22:54:49.979405Z",
   "count": 12,
   "items": [
     {
-      "id": "1198a2c92ea83475",
-      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
-      "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Israel and the…",
-      "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
-      "published": "2026-12-10T00:45:02Z",
+      "id": "ef4518cc6582bef2",
+      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in […]",
+      "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "published": "2026-12-10T22:01:48Z",
       "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/odyssey_boat.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "ccbc913a2f36abe3",
-      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
-      "summary": "It's the first Republican-led federal proposal to limit new data center builds.",
-      "link": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction",
-      "published": "2026-12-09T23:21:50Z",
-      "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/l-intro-1796857949.jpg"
-    },
-    {
-      "id": "55fc62274a1356a0",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "published": "2026-12-09T23:19:04Z",
+      "id": "9d5126d864ba81b8",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based…",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "published": "2026-12-10T21:59:56Z",
       "source": "The Verge",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "441e184b8df8807c",
-      "title": "Europa lleva años intentando limitar el poder de las big tech. Amazon y Microsoft se han hecho con las llaves de su nube",
-      "summary": "Podemos utilizar decenas de servicios digitales a lo largo del día, ofrecidos por empresas de distintos tamaños, países y sectores, sin que necesariamente exista una gran diversidad en la infraestructura que los sostiene. Una entidad bancaria y una plataforma de streaming pueden recurrir al mismo proveedor para…",
-      "link": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
-      "published": "2026-12-09T23:02:00Z",
+      "id": "0a8596349611c779",
+      "title": "The PlayStation 5 is back in stock, likely for a very limited time",
+      "summary": "Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued hype surrounding Grand Theft Auto VI, a game that delivered beyond players’ wildest expectations. Well, today there’s good news as a PS5…",
+      "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+      "published": "2026-12-10T21:57:50Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "129b71e98b9ead44",
+      "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+      "summary": "The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.",
+      "link": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china",
+      "published": "2026-12-10T21:52:47Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/l-intro-1796939373.jpg"
+    },
+    {
+      "id": "b9382a098cc3bf6a",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers,…",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "published": "2026-12-10T21:28:16Z",
+      "source": "The Verge",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "80a87351d2a41e66",
+      "title": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
+      "summary": "A developer created a social media app for the teeny console.",
+      "link": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds",
+      "published": "2026-12-10T21:23:25Z",
+      "source": "Engadget",
+      "category": "Desarrollo",
+      "imageUrl": "https://www.engadget.com/img/gallery/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/l-intro-1796937505.jpg"
+    },
+    {
+      "id": "ce3ebefa0da6e271",
+      "title": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
+      "summary": "Hay pocos problemas informáticos tan frustrantes como los que tienen que ver con nuestra conexión a Internet . Podemos tener un ordenador que, en apariencia, funciona perfectamente, una red WiFi con buena cobertura y, aun así, encontrarnos con que una página web no termina de cargar. A veces basta con reiniciar el…",
+      "link": "https://www.xataka.com/aplicaciones/linus-torvalds-llevaba-anos-sufriendo-cortes-wifi-su-portatil-ha-arreglado-tocando-linea-codigo",
+      "published": "2026-12-10T21:01:20Z",
       "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/ba33c4/microsoft/1024_2000.jpeg"
+      "category": "Desarrollo",
+      "imageUrl": "https://i.blogs.es/5f7ede/linux-torvalds/1024_2000.jpeg"
     },
     {
-      "id": "2839332ab3015d5b",
-      "title": "Apple takes its $2 billion EU fine to court",
-      "summary": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
-      "link": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court",
-      "published": "2026-12-09T22:30:07Z",
+      "id": "d672c5c0a28fdf39",
+      "title": "Android's Quick Share can automatically back up photos to Windows PCs",
+      "summary": "Tired of cloud storage limits or hunting for a USB cable? Quick Share can automatically back up Android photos to your Windows PC, but what about Samsung?",
+      "link": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows",
+      "published": "2026-12-10T21:00:00Z",
       "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/apple-takes-its-2-billion-eu-fine-to-court/l-intro-1796855210.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/androids-quick-share-can-automatically-back-up-photos-to-windows-pcs/l-intro-1796899422.jpg"
     },
     {
-      "id": "c944ff05a74c6f4b",
-      "title": "Dune: Part Three ends the trilogy in breathtaking form",
-      "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is captivating about…",
-      "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
-      "published": "2026-12-09T22:00:00Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rev-1-DUN3-FP-0447_High_Res_JPEG.jpeg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "2df85e1c87627c7b",
-      "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
-      "summary": "The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.",
-      "link": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp",
-      "published": "2026-12-09T21:08:46Z",
+      "id": "36852517a0fb233b",
+      "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
+      "summary": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
+      "link": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments",
+      "published": "2026-12-10T20:04:46Z",
       "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/l-intro-1796850456.jpg"
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/l-intro-1796932893.jpg"
     },
     {
-      "id": "485fd5a32eea9957",
-      "title": "Europa se ha asomado esta semana a un \"apagón\". La pregunta es si debemos culpar a las nucleares o a las renovables",
-      "summary": "A principios de esta semana, el desajuste entre la demanda eléctrica prevista y la caída en la generación renovable debido a la niebla desató el pánico eléctrico en los mercados europeos, como indica El Economista : primero en los de Francia, luego en los de Alemania y, posteriormente, en parte del resto del…",
-      "link": "https://www.xataka.com/energia/crisis-electrica-europea-7-diciembre-fallaron-nucleares-francesas-quedo-al-descubierto-vulnerabilidad-sistema-energetico-aleman",
-      "published": "2026-12-09T21:00:54Z",
+      "id": "51b9c635a7a114b4",
+      "title": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
+      "summary": "Durante años, aprender a programar ha sido una de las grandes recomendaciones para quienes buscaban abrirse camino en el mundo de la tecnología. Y tenía todo el sentido: cada vez más empresas necesitaban desarrollar software y contar con profesionales preparados para hacerlo . Ahora, con la llegada de herramientas de…",
+      "link": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
+      "published": "2026-12-10T20:01:23Z",
       "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/436330/jakub-zerdzicki-qdyl3-tk_ts-unsplash/1024_2000.jpeg"
+      "category": "Desarrollo",
+      "imageUrl": "https://i.blogs.es/7906e2/diseno-chips-1/1024_2000.jpeg"
     },
     {
-      "id": "dbc7803a362370d6",
-      "title": "Just how shady is Trump’s Nvidia stock?",
-      "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang…",
-      "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
-      "published": "2026-12-09T21:00:00Z",
+      "id": "7d3e87263e4025f6",
+      "title": "The FCC has failed to whack DJI’s latest mole",
+      "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
+      "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "published": "2026-12-10T20:00:01Z",
       "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK466_ELECTION_2024_CVirginia_F.webp?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/xtra-muse-2-pro.webp?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "a6484d8a1f4c9b7c",
-      "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
-      "summary": "In one exchange, the chatbot generated a story chronicling the aftermath of a mall shooting.",
-      "link": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella",
-      "published": "2026-12-09T20:51:33Z",
+      "id": "497175d55a7d1dad",
+      "title": "Adobe announces integration with Meta's Muse AI agent",
+      "summary": "It's the latest place you can integrate Photoshop and the like into your AI workflows.",
+      "link": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent",
+      "published": "2026-12-10T19:45:22Z",
       "source": "Engadget",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/l-intro-1796849440.jpg"
-    },
-    {
-      "id": "508b4d65dc568ac7",
-      "title": "The Verge’s 2026 gift guide for dads",
-      "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this […]",
-      "link": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
-      "published": "2026-12-09T20:30:00Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_CVirginia_DADS.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "fbfa40e7afef6af3",
-      "title": "Polymarket is mounting a First Amendment defense against a ban in Utah",
-      "summary": "The prediction market platform argues it is actually a publisher.",
-      "link": "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah",
-      "published": "2026-12-09T20:25:59Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/l-intro-1796847893.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/l-intro-1796931867.jpg"
     }
   ]
 }

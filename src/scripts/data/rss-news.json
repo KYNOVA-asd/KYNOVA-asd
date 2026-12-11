@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-10T22:54:49.979405Z",
+  "generatedAt": "2026-12-11T15:15:03.232472Z",
   "count": 12,
   "items": [
     {
-      "id": "ef4518cc6582bef2",
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in […]",
-      "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "published": "2026-12-10T22:01:48Z",
+      "id": "dc3f47e2ec758430",
+      "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
+      "summary": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. Originally $69.99, but recently knocked down to $49.99 during Black Friday, another $15 off that sale price is a nice holiday deal. The price will go…",
+      "link": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
+      "published": "2026-12-11T15:03:52Z",
       "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/odyssey_boat.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/10652b392b136411f6fd67ba07c681d6669b7b44-scaled-1.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "9d5126d864ba81b8",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based…",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "published": "2026-12-10T21:59:56Z",
-      "source": "The Verge",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "0a8596349611c779",
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time",
-      "summary": "Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued hype surrounding Grand Theft Auto VI, a game that delivered beyond players’ wildest expectations. Well, today there’s good news as a PS5…",
-      "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "published": "2026-12-10T21:57:50Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "129b71e98b9ead44",
-      "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
-      "summary": "The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.",
-      "link": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china",
-      "published": "2026-12-10T21:52:47Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/l-intro-1796939373.jpg"
-    },
-    {
-      "id": "b9382a098cc3bf6a",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers,…",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "published": "2026-12-10T21:28:16Z",
-      "source": "The Verge",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "80a87351d2a41e66",
-      "title": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
-      "summary": "A developer created a social media app for the teeny console.",
-      "link": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds",
-      "published": "2026-12-10T21:23:25Z",
-      "source": "Engadget",
-      "category": "Desarrollo",
-      "imageUrl": "https://www.engadget.com/img/gallery/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/l-intro-1796937505.jpg"
-    },
-    {
-      "id": "ce3ebefa0da6e271",
-      "title": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
-      "summary": "Hay pocos problemas informáticos tan frustrantes como los que tienen que ver con nuestra conexión a Internet . Podemos tener un ordenador que, en apariencia, funciona perfectamente, una red WiFi con buena cobertura y, aun así, encontrarnos con que una página web no termina de cargar. A veces basta con reiniciar el…",
-      "link": "https://www.xataka.com/aplicaciones/linus-torvalds-llevaba-anos-sufriendo-cortes-wifi-su-portatil-ha-arreglado-tocando-linea-codigo",
-      "published": "2026-12-10T21:01:20Z",
+      "id": "c77f88be4db5adba",
+      "title": "Castilla y León ha encontrado la solución al problema del lobo: matar 2.000 ejemplares y esperar que funcione",
+      "summary": "Cada gobierno suele estrenarse con una ley estrella como quien inaugura un pantano. El de Castilla y León, al que Vox volvió en junio tras el pacto con el PP que invistió a Mañueco , ha encontrado su primer gran asunto y tiene cuatro patas. Vox se quedó con tres consejerías, entre ellas la de Agricultura, Ganadería,…",
+      "link": "https://www.xataka.com/magnet/plan-para-abatir-cerca-2-000-ejemplares-cuatro-anos-enfrenta-a-castilla-leon-organizaciones-agrarias-cientificos-colectivos-ecologistas",
+      "published": "2026-12-11T15:01:25Z",
       "source": "Xataka",
-      "category": "Desarrollo",
-      "imageUrl": "https://i.blogs.es/5f7ede/linux-torvalds/1024_2000.jpeg"
-    },
-    {
-      "id": "d672c5c0a28fdf39",
-      "title": "Android's Quick Share can automatically back up photos to Windows PCs",
-      "summary": "Tired of cloud storage limits or hunting for a USB cable? Quick Share can automatically back up Android photos to your Windows PC, but what about Samsung?",
-      "link": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows",
-      "published": "2026-12-10T21:00:00Z",
-      "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/androids-quick-share-can-automatically-back-up-photos-to-windows-pcs/l-intro-1796899422.jpg"
+      "imageUrl": "https://i.blogs.es/f40902/pexels-enginakyurt-11922263/1024_2000.jpeg"
     },
     {
-      "id": "36852517a0fb233b",
-      "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
-      "summary": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
-      "link": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments",
-      "published": "2026-12-10T20:04:46Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/l-intro-1796932893.jpg"
+      "id": "2192d886286342d2",
+      "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
+      "summary": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs. Then the other day, I turned the solar sensor that Metal Gear Solid creator Hideo Kojima shipped in his Boktai vampire hunting games into a solar-powered analog button for my PC. […]",
+      "link": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+      "published": "2026-12-11T15:00:00Z",
+      "source": "The Verge",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DJI_20260327180743_0236_D.webp?quality=90&strip=all&crop=12.4,0,74.8,96.44582662298"
     },
     {
-      "id": "51b9c635a7a114b4",
-      "title": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
-      "summary": "Durante años, aprender a programar ha sido una de las grandes recomendaciones para quienes buscaban abrirse camino en el mundo de la tecnología. Y tenía todo el sentido: cada vez más empresas necesitaban desarrollar software y contar con profesionales preparados para hacerlo . Ahora, con la llegada de herramientas de…",
-      "link": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
-      "published": "2026-12-10T20:01:23Z",
-      "source": "Xataka",
-      "category": "Desarrollo",
-      "imageUrl": "https://i.blogs.es/7906e2/diseno-chips-1/1024_2000.jpeg"
-    },
-    {
-      "id": "7d3e87263e4025f6",
-      "title": "The FCC has failed to whack DJI’s latest mole",
-      "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
-      "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-      "published": "2026-12-10T20:00:01Z",
+      "id": "b3cba180a81f7dd0",
+      "title": "The minimalist phones are starting to figure it out",
+      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "published": "2026-12-11T15:00:00Z",
       "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/xtra-muse-2-pro.webp?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "497175d55a7d1dad",
-      "title": "Adobe announces integration with Meta's Muse AI agent",
-      "summary": "It's the latest place you can integrate Photoshop and the like into your AI workflows.",
-      "link": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent",
-      "published": "2026-12-10T19:45:22Z",
-      "source": "Engadget",
+      "id": "03e06e0b7597e044",
+      "title": "Android Auto’s big redesign is starting to roll out",
+      "summary": "The big Android Auto redesign that Google first teased in May is finally starting to roll out. Several users on Reddit, who say they're enrolled in the Android Auto beta, spotted the new design taking over their car's infotainment system, featuring Google's Material 3 Expressive design, full-screen navigation, and a…",
+      "link": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
+      "published": "2026-12-11T14:52:05Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/android-auto-redesign.jpeg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "4f702e0f18ba146d",
+      "title": "\"Un proveedor de nube no puede revender lo que no posee\": el radical plan de Huang para que los chips de Nvidia no acaben en China",
+      "summary": "Nvidia se ha convertido en la principal proveedora de chips para entrenar y ejecutar la IA en los centros de datos. El problema es que, una vez vendidos, la empresa pierde todo el control sobre su destino final y, tal y como se ha descubierto , algunos de esos chips han terminado en centros de datos en China pese a…",
+      "link": "https://www.xataka.com/empresas-y-economia/nvidia-no-quiere-vender-chips-para-ia-quiere-pasar-vender-palas-a-ser-casero-ia",
+      "published": "2026-12-11T14:31:21Z",
+      "source": "Xataka",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/l-intro-1796931867.jpg"
+      "imageUrl": "https://i.blogs.es/6fb3e8/nvidia-quiere-ser-el-casero-de-la-ia/1024_2000.jpeg"
+    },
+    {
+      "id": "5f0d84ab7675cd7c",
+      "title": "Marlon Brando, en los años 70, sobre Estados Unidos: “Cuando escucho que este país defiende la libertad, los derechos y la justicia para todos, simplemente esto no es cierto si…",
+      "summary": "Cuando Dick Cavett le preguntó a Marlon Brando qué era lo que le había llevado a interesarse por los derechos de pesca de los pueblos indígenas, el actor contestó que todo había comenzado al leer un libro . En la transcripción de la entrevista de ese día, 12 de junio de 1973, explicaba que en los libros de texto…",
+      "link": "https://www.genbeta.com/celebrities/marlon-brando-anos-70-estados-unidos-cuando-escucho-que-este-pais-defiende-libertad-derechos-justicia-para-todos-simplemente-esto-no-cierto-no-eres-blanco",
+      "published": "2026-12-11T14:31:21Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/0317e5/marlon-brando/1024_2000.jpeg"
+    },
+    {
+      "id": "3a6042b5fe151d62",
+      "title": "7 of the best tech gifts that deserve a spot under the tree",
+      "summary": "Here's the best tech under $500 we tested this year.",
+      "link": "https://www.engadget.com/2343253/best-tech-gifts-deserve-spot-under-christmas-tree",
+      "published": "2026-12-11T14:23:29Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/7-of-the-best-tech-gifts-that-deserve-a-spot-under-the-tree/l-intro-1796998990.jpg"
+    },
+    {
+      "id": "6db1fd22354ed591",
+      "title": "Madrid Foro Urbano Internacional 2026: el 14 y el 15 de diciembre os esperamos en el COAM para pensar las ciudades del futuro",
+      "summary": "Madrid es un monstruo de apetito insaciable.  La región sumará en torno a un millón de habitantes en los próximos 15 años , y el ritmo al que se construye vivienda va por detrás de los 40.000 hogares nuevos que harían falta cada año. Cómo absorber ese crecimiento sin que la ciudad deje de ser un lugar habitable es la…",
+      "link": "https://www.xataka.com/xataka/madrid-foro-urbano-internacional-2026-14-15-diciembre-os-esperamos-coam-para-pensar-ciudades-futuro",
+      "published": "2026-12-11T14:01:22Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/9b7996/angela-baldellou3_coam_madridforourbanointernacional_foto_blondloyal/1024_2000.jpeg"
+    },
+    {
+      "id": "b62ff25ddf42694f",
+      "title": "Everything looks like GTA VI now",
+      "summary": "Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in real-world traffic because you can't zip around like in the game. Maybe you're more aware of the police that seem to be lurking around every corner. Or maybe you find yourself parked outside of a […]",
+      "link": "https://www.theverge.com/entertainment/1054067/gta-6-real-world",
+      "published": "2026-12-11T14:00:00Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a261d1144e0-screenshotUrl.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "0d2875e9033edb61",
+      "title": "Llega hoy a Lidl este difusor de aromas con luz cálida y sonidos de la naturaleza por 14,99 euros",
+      "summary": "Los difusores ultrasónicos son una alternativa limpia y silenciosa para ambientar el salón o el dormitorio sin recurrir a velas encendidas ni a ambientadores de aerosol. Hoy, ha llegado al bazar de Lidl este difusor de aromas Livarno por 14,99 euros , un modelo compacto que combina vapor frío con iluminación…",
+      "link": "https://www.xataka.com/seleccion/llega-hoy-a-lidl-este-difusor-aromas-luz-calida-sonidos-naturaleza-14-99-euros",
+      "published": "2026-12-11T13:45:28Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/6029b8/lidl-3-/1024_2000.jpeg"
+    },
+    {
+      "id": "bb291fbefae5303b",
+      "title": "Boox Palma 3 review: A snappy smartphone-sized ereader with Android versatility",
+      "summary": "The Palma 3 offers the ease of e-paper reading and the versatility of Android, all in the size of a smartphone.",
+      "link": "https://www.engadget.com/2343173/boox-palma-3-review",
+      "published": "2026-12-11T13:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/boox-palma-3-review-a-snappy-smartphone-sized-ereader-with-android-versatility/l-intro-1796994691.jpg"
     }
   ]
 }

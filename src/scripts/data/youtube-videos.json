@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-10T03:11:55.415892Z",
+  "generatedAt": "2026-12-12T09:40:48.394059Z",
   "count": 12,
   "items": [
+    {
+      "id": "JQ9DVTD6fGw",
+      "title": "The company that guards your secrets just lost its own...",
+      "channelTitle": "Fireship",
+      "published": "2026-12-11T18:08:20Z",
+      "category": "Dev",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=JQ9DVTD6fGw"
+    },
     {
       "id": "UiZvk0CbId4",
       "title": "Anthropic's mathematician is hiding his work from OpenAI...",
@@ -100,15 +109,6 @@
       "category": "Marketing",
       "thumbnailUrl": "https://i.ytimg.com/vi/VxRg0hmzmxk/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=VxRg0hmzmxk"
-    },
-    {
-      "id": "sPGzM3ktJVE",
-      "title": "The wild world of tech in 2027...",
-      "channelTitle": "Fireship",
-      "published": "2026-11-27T16:08:25Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/sPGzM3ktJVE/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=sPGzM3ktJVE"
     }
   ]
 }

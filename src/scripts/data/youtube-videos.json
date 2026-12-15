@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-13T21:46:29.493832Z",
+  "generatedAt": "2026-12-15T14:00:03.489491Z",
   "count": 12,
   "items": [
+    {
+      "id": "kQf7sUyjQ_o",
+      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "channelTitle": "Fireship",
+      "published": "2026-12-14T17:44:23Z",
+      "category": "Dev",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=kQf7sUyjQ_o"
+    },
     {
       "id": "TY2BL7nIZmU",
       "title": "How to post to multiple networks and edit each one in Metricool",
@@ -100,15 +109,6 @@
       "category": "Dev",
       "thumbnailUrl": "https://i.ytimg.com/vi/Me_NU5PI8Vk/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=Me_NU5PI8Vk"
-    },
-    {
-      "id": "zYipxPDvufU",
-      "title": "Getting Your Creative Spark Back",
-      "channelTitle": "Metricool",
-      "published": "2026-11-30T17:56:19Z",
-      "category": "Marketing",
-      "thumbnailUrl": "https://i.ytimg.com/vi/zYipxPDvufU/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=zYipxPDvufU"
     }
   ]
 }

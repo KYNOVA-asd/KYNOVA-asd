@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-15T14:00:03.489491Z",
+  "generatedAt": "2026-12-16T08:38:41.567512Z",
   "count": 12,
   "items": [
+    {
+      "id": "bdr2ttnrrq8",
+      "title": "¡IMPRESIONANTE SKYDIVE y GPT ASTRA 6.3! OpenAI vuelve a la carga",
+      "channelTitle": "Dot CSV Lab",
+      "published": "2026-12-15T18:37:52Z",
+      "category": "IA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bdr2ttnrrq8/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=bdr2ttnrrq8"
+    },
     {
       "id": "kQf7sUyjQ_o",
       "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
@@ -100,15 +109,6 @@
       "category": "Marketing",
       "thumbnailUrl": "https://i.ytimg.com/vi/EFxD40Jlh2k/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=EFxD40Jlh2k"
-    },
-    {
-      "id": "Me_NU5PI8Vk",
-      "title": "The biggest launch in gaming history has one major flaw...",
-      "channelTitle": "Fireship",
-      "published": "2026-11-30T20:34:51Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Me_NU5PI8Vk/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=Me_NU5PI8Vk"
     }
   ]
 }

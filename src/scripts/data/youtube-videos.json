@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-16T08:38:41.567512Z",
+  "generatedAt": "2026-12-16T21:08:32.279783Z",
   "count": 12,
   "items": [
+    {
+      "id": "0Mijuf5GwHI",
+      "title": "How to Create a Social Media Audit with AI (Notion + Metricool)",
+      "channelTitle": "Metricool",
+      "published": "2026-12-16T12:30:38Z",
+      "category": "Marketing",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0Mijuf5GwHI/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=0Mijuf5GwHI"
+    },
     {
       "id": "bdr2ttnrrq8",
       "title": "¡IMPRESIONANTE SKYDIVE y GPT ASTRA 6.3! OpenAI vuelve a la carga",
@@ -100,15 +109,6 @@
       "category": "Dev",
       "thumbnailUrl": "https://i.ytimg.com/vi/_uakNjlJ718/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=_uakNjlJ718"
-    },
-    {
-      "id": "EFxD40Jlh2k",
-      "title": "3 Social Media Trends That Will Shape Your 2027",
-      "channelTitle": "Metricool",
-      "published": "2026-12-02T08:00:06Z",
-      "category": "Marketing",
-      "thumbnailUrl": "https://i.ytimg.com/vi/EFxD40Jlh2k/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=EFxD40Jlh2k"
     }
   ]
 }

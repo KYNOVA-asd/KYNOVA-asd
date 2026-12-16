@@ -216,7 +216,7 @@ export const renderPortfolio = ({ contact, projects, services, reviews }) => {
     if (category === "all") {
       galleryKicker.textContent = "Portafolio KYNOVA";
       galleryTitle.textContent = "Nuestros Proyectos";
-      galleryDescription.textContent = "Cuatro proyectos seleccionados para conocer nuestro trabajo.";
+      galleryDescription.textContent = "Proyectos seleccionados para conocer nuestro trabajo.";
       return;
     }
 
@@ -226,6 +226,7 @@ export const renderPortfolio = ({ contact, projects, services, reviews }) => {
   };
 
   const featuredProjects = [
+    projects.find((project) => project.id === "abogados-cancun"),
     projects.find((project) => project.title.startsWith("Lunéa Intimates")),
     projects.find((project) => project.id === "zazil-events"),
     projects.find((project) => project.id === "sisal-studio"),
@@ -255,7 +256,7 @@ export const renderPortfolio = ({ contact, projects, services, reviews }) => {
       document.querySelectorAll("[data-home-category]").forEach((item) => {
         item.classList.toggle("is-active", !wasActive && item === button);
       });
-      renderGallery(wasActive ? featuredProjects : matches.slice(0, 4), wasActive ? "all" : category);
+      renderGallery(wasActive ? featuredProjects : matches, wasActive ? "all" : category);
       select("#proyectos")?.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   });

@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-17T13:15:46.982768Z",
+  "generatedAt": "2026-12-17T22:09:38.596561Z",
   "count": 12,
   "items": [
     {
-      "id": "1cf7b9a7516f7be5",
-      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-      "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead…",
-      "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-      "published": "2026-12-17T13:07:21Z",
+      "id": "638de0d7619431d1",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab…",
+      "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "published": "2026-12-17T22:00:03Z",
       "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "68b7c2c3ca94680e",
-      "title": "María Ventura, española viviendo en Islandia: \"Aquí un día de trabajo dura doce horas. A cambio, tengo muchos días libres\"",
-      "summary": "María Ventura se marchó de Mallorca con la intención de pasar unos meses en Islandia. Allí comenzó a trabajar en una pizzería situada en un pequeño pueblo del sur del país, una experiencia que, según contó en septiembre a través de sus redes sociales y recogió La Razón , acabó convirtiéndose en su nueva vida. Una de…",
-      "link": "https://www.genbeta.com/actualidad/maria-ventura-espanola-viviendo-islandia-aqui-dia-trabajo-dura-doce-horas-a-cambio-tengo-muchos-dias-libres",
-      "published": "2026-12-17T13:02:03Z",
-      "source": "Genbeta",
-      "category": "Marketing",
-      "imageUrl": "https://i.blogs.es/aa6f5e/espanola-islandia/1024_2000.jpeg"
-    },
-    {
-      "id": "6530a8abc9b34cb5",
-      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-      "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized […]",
-      "link": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-      "published": "2026-12-17T13:00:00Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/govee-xmas-lights-render.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "4f4f527e29a872b5",
-      "title": "Honor Magic9 Pro Max review: A powerful flagship phone that looks a little too familiar",
-      "summary": "Honor's latest flagship is a compelling device in its own right, it doesn't need to pretend to be an iPhone.",
-      "link": "https://www.engadget.com/2347863/honor-magic9-pro-max-review",
-      "published": "2026-12-17T13:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/honor-magic9-pro-max-review-a-quality-device-dressed-up-in-fakery/l-intro-1797431008.jpg"
-    },
-    {
-      "id": "0ddcf1305cc26d54",
-      "title": "What to expect at CES 2027",
-      "summary": "Expect to see more AI hardware, huge TVs and a few robots in Las Vegas.",
-      "link": "https://www.engadget.com/2348055/what-to-expect-at-ces-2027",
-      "published": "2026-12-17T13:00:00Z",
-      "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/what-to-expect-at-ces-2027/l-intro-1797437960.jpg"
-    },
-    {
-      "id": "804b62b668fae804",
-      "title": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
-      "summary": "Puede que ayer vieses por redes sociales un experimento de lo más inquietante: la idea de que un modelo de IA, GPT 6.3 Astra, puede sacarnos el código de desbloqueo de nuestro smartphone solo mirando el movimiento de nuestros dedos. La viralidad de la prueba que recogimos en Xataka , planteaba un escenario propio de…",
-      "link": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
-      "published": "2026-12-17T12:55:33Z",
-      "source": "Xataka",
-      "category": "Marketing",
-      "imageUrl": "https://i.blogs.es/3c8b68/iphone-codigo-desbloqueo/1024_2000.jpeg"
-    },
-    {
-      "id": "29a001fae86b44c9",
-      "title": "Las devoluciones del Black Friday llegan a Amazon con portátiles, auriculares y consolas rebajados",
-      "summary": "Como todos los años, Black Friday es uno de los mayores momentos de consumo. Y, unos días o semanas después de esto, empiezan las devoluciones. Dependiendo de la tienda, estas pueden acabar en un outlet o en un apartado concreto. En el caso de Amazon, esta sección se llama Amazon Segunda Mano y en ella podemos…",
-      "link": "https://www.xataka.com/seleccion/devoluciones-black-friday-llegan-a-amazon-portatiles-auriculares-consolas-rebajados",
-      "published": "2026-12-17T12:51:58Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/73acf4/airpods-monitor-asus-proart-portada/1024_2000.jpeg"
-    },
-    {
-      "id": "fb9fc43b27d4c5b0",
-      "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
-      "summary": "The EU has fined TikTok $2 billion for its addictive design.",
-      "link": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design",
-      "published": "2026-12-17T12:45:19Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/l-intro-1797511429.jpg"
-    },
-    {
-      "id": "257007228e4e28d0",
-      "title": "La Comisión Europea multa a TikTok con 1.910 millones de euros por el diseño adictivo de su app",
-      "summary": "La Comisión Europea ha multado este jueves a TikTok con 1.910 millones de euros por no haber tenido en cuenta, según la comisión , “el impacto perjudicial de su diseño adictivo”, en especial sobre los menores de edad y adultos vulnerables. Es la sanción más alta impuesta hasta ahora bajo la Ley de Servicios Digitales…",
-      "link": "https://www.xataka.com/empresas-y-economia/comision-europea-multa-a-tiktok-1-910-millones-euros-diseno-adictivo-su-app",
-      "published": "2026-12-17T12:38:11Z",
-      "source": "Xataka",
       "category": "Desarrollo",
-      "imageUrl": "https://i.blogs.es/e7e436/solen-feyissa-yaw9mfg9qfq-unsplash/1024_2000.jpeg"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "6e87cb1320d0c766",
-      "title": "VPN provider Windscribe is moving out of Canada after surveillance law passes",
-      "summary": "Windscribe, a no-logs VPN provider, is not willing to risk the Canadian government forcing it to collect user metadata.",
-      "link": "https://www.engadget.com/2349007/vpn-provider-windscribe-is-moving-out-of-canada-after-surveillance-law-passes",
-      "published": "2026-12-17T12:34:21Z",
+      "id": "67e19ec4d6aafe2d",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle…",
+      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "published": "2026-12-17T21:56:23Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "561f0ce88a436fec",
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
+      "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "published": "2026-12-17T21:00:00Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "597bb7ac1549d078",
+      "title": "Here are Apple's 2026 top free iPhone apps in the US",
+      "summary": "Another year, another list from Apple covering the US' top free iPhone apps. This year, it's a mix of familiar names and some surprising new entries.",
+      "link": "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026",
+      "published": "2026-12-17T21:00:00Z",
       "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/vpn-provider-windscribe-is-moving-out-of-canada-after-a-surveillance-law-passes/l-intro-1797510788.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/here-are-apples-2026-top-free-iphone-apps-in-the-us/l-intro-1797488765.jpg"
     },
     {
-      "id": "62457bfa89ceaa7b",
-      "title": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
-      "summary": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces: estos elementos visuales añaden variedad a los escritorios, utilidad y un toque personal . Y si encima pueden hacerse de…",
-      "link": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
-      "published": "2026-12-17T12:31:59Z",
+      "id": "e882a3b55f64a57e",
+      "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
+      "summary": "During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.",
+      "link": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia",
+      "published": "2026-12-17T20:49:56Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/l-intro-1797540129.jpg"
+    },
+    {
+      "id": "262aad13d0886779",
+      "title": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
+      "summary": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch AI recogidos en el informe AI Index 2026 de la Universidad de Stanford . Estados Unidos registró 59 modelos destacados…",
+      "link": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+      "published": "2026-12-17T20:32:00Z",
       "source": "Xataka",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/794141/widgets-claude-portada-2/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/986db7/nemochonks/1024_2000.jpeg"
     },
     {
-      "id": "3606256b78ca74f0",
-      "title": "Aldi nos permite montar un cine en casa con este proyector que llega a sus tiendas el día 23, por menos de 50 euros",
-      "summary": "Montar una sesión de cine en casa en pantalla grande suele asociarse a televisores de muchas pulgadas o proyectores que se van fácilmente a los cientos de euros. Sin embargo, para quienes buscan una solución económica y ocasional para el dormitorio, una terraza cubierta o una escapada, Aldi lanza el próximo 23 de…",
-      "link": "https://www.xataka.com/seleccion/aldi-nos-permite-montar-cine-casa-este-proyector-que-llega-a-sus-tiendas-dia-23-50-euros",
-      "published": "2026-12-17T12:16:00Z",
+      "id": "3f1449d14538fe99",
+      "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+      "summary": "The company chased EV hype for 12 years with few results.",
+      "link": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai",
+      "published": "2026-12-17T20:17:58Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/l-intro-1797538584.jpg"
+    },
+    {
+      "id": "10b5460ef58a222e",
+      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and…",
+      "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+      "published": "2026-12-17T20:15:00Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "bdaa062a01d9e4c3",
+      "title": "España acaba de dar tres años más a sus plantas de biomasa: la transición energética también necesita tiempo para llegar a la red",
+      "summary": "Construir una planta de energía renovable no solo es instalar maquinaria en un terreno y empezar a producir electricidad. También hacen falta otras cuestiones como conseguir los permisos, disponer de acceso a la red eléctrica y garantizar el suministro de combustible. Y esto no siempre depende del promotor. Por eso,…",
+      "link": "https://www.xataka.com/energia/espana-acaba-dar-tres-anos-a-sus-plantas-biomasa-transicion-energetica-tambien-necesita-tiempo-para-llegar-a-red",
+      "published": "2026-12-17T20:00:59Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/5bc906/aldi011/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/75b381/wolfgang-weiser-23brp1we8n0-unsplash/1024_2000.jpeg"
+    },
+    {
+      "id": "51428014c3641108",
+      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
+      "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+      "published": "2026-12-17T19:15:00Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "4fdcf8f4f702c4ef",
+      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+      "summary": "Chat with Claude in more languages or quickly dictate text in this update.",
+      "link": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot",
+      "published": "2026-12-17T19:05:41Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/l-intro-1797534305.jpg"
+    },
+    {
+      "id": "0d32bdb661ef1b4e",
+      "title": "Maribel, pensionista: \"Los que hemos trabajado 42 años somos pensionistas porque nos lo hemos pagado, no es porque ahora lleguen y nos den una paguita\"",
+      "summary": "En diciembre de 2024, el programa de televisión ‘laSexta Xplica’ abordó las declaraciones de algunos influencers que consideraban que las pensiones públicas suponían una carga para los trabajadores. Entre los invitados al programa se encontraba Maribel Mesón, una pensionista que había dedicado 42 años de su vida a…",
+      "link": "https://www.genbeta.com/pensiones/maribel-pensionista-que-hemos-trabajado-42-anos-somos-pensionistas-porque-nos-hemos-pagado-no-porque-ahora-lleguen-nos-den-paguita",
+      "published": "2026-12-17T19:01:57Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/6710a2/pensionista/1024_2000.jpeg"
     }
   ]
 }

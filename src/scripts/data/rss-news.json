@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-12-16T21:08:31.865242Z",
+  "generatedAt": "2026-12-17T05:58:42.553951Z",
   "count": 12,
   "items": [
+    {
+      "id": "dd134258a9e9f140",
+      "title": "US Senate approves ban on cars made by Chinese automakers",
+      "summary": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
+      "link": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers",
+      "published": "2026-12-17T03:41:54Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg"
+    },
+    {
+      "id": "62873862dff14350",
+      "title": "The Justice Department was targeted in an AI-powered cyberattack",
+      "summary": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'",
+      "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack",
+      "published": "2026-12-17T01:39:32Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg"
+    },
+    {
+      "id": "5293ec28b050c0db",
+      "title": "Muse can now create and edit longer videos",
+      "summary": "The AI agent's image generation tools have also gotten an upgrade.",
+      "link": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos",
+      "published": "2026-12-17T00:09:42Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg"
+    },
+    {
+      "id": "7a534d4251dd73a3",
+      "title": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
+      "summary": "Desde hace más de tres años, un pequeño empresario de Kansas mantiene una disputa legal con Airbnb por una marca comercial. A un lado están los abogados de una de las plataformas de alojamiento más conocidas del mundo y, al otro, un hombre que, según cuenta él mismo, no tiene experiencia jurídica y se representa sin…",
+      "link": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex",
+      "published": "2026-12-16T22:54:27Z",
+      "source": "Xataka",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://i.blogs.es/fa3748/airbnb_logo_over_gradient/1024_2000.jpeg"
+    },
+    {
+      "id": "32f4eb5951087bae",
+      "title": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
+      "summary": "Una de las cosas más interesantes de la investigación científica es que resolver un problema no siempre es el final del camino. Comprender por qué funciona una solución puede abrir nuevas líneas de investigación y proporcionar herramientas para abordar otros problemas . Hasta ahora, la tecnología nos ha ayudado…",
+      "link": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
+      "published": "2026-12-16T22:39:35Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/043036/jack-clark2.jpeg/1024_2000.jpeg"
+    },
+    {
+      "id": "4ec4654b069b549d",
+      "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+      "summary": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
+      "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity",
+      "published": "2026-12-16T21:43:25Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg"
+    },
     {
       "id": "90c45ae2363bfb3d",
       "title": "The risks of giving ChatGPT access to your computer",
@@ -40,7 +100,7 @@
       "published": "2026-12-16T20:30:00Z",
       "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "0c8696af6c680815",
@@ -61,66 +121,6 @@
       "source": "The Verge",
       "category": "Desarrollo",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "4b7341043811fb77",
-      "title": "La conducción autónoma de Tesla en Europa es un brindis al sol",
-      "summary": "La Unión Europea ha aprobado el FSD ( Full Self Driving ) de Tesla. Ahora se llama Tesla Assisted Driving porque el sistema requiere de la supervisión de un humano por lo que eso de que el coche se conduce sigue siendo una suposición demasiado optimista.  La aprobación llega después de una intensa campaña en redes…",
-      "link": "https://www.xataka.com/opinion/conduccion-autonoma-tesla-europa-brindis-al-sol",
-      "published": "2026-12-16T20:01:58Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/1b5794/xataka-opinion-fsd-tesla-no-vale-para-nada/1024_2000.jpeg"
-    },
-    {
-      "id": "a9c0d67e5b55c7fa",
-      "title": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
-      "summary": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. En una semana marcada por los c iberataques a Redsys y a la plataforma de pagos de Indra , Aena y SEUR han confirmado que también han sufrido incidentes de seguridad . El gestor aeroportuario investiga un acceso no autorizado y…",
-      "link": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
-      "published": "2026-12-16T19:49:00Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/03c26c/seur-portada-2/1024_2000.jpeg"
-    },
-    {
-      "id": "4b8cd3e546b26449",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take…",
-      "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "published": "2026-12-16T19:45:40Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351"
-    },
-    {
-      "id": "96878178795716d4",
-      "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
-      "summary": "That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.",
-      "link": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on",
-      "published": "2026-12-16T19:33:04Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg"
-    },
-    {
-      "id": "79c871f15d0929eb",
-      "title": "Mejores ultrabooks (2026). Cuál comprar y 8 portátiles ligeros recomendados",
-      "summary": "Los ordenadores portátiles se han vuelto una herramienta indispensable para muchísima gente en los últimos años. En el caso de trabajar fuera de la oficina, son dispositivos necesarios para poder realizar nuestras tareas desde cualquier lugar. Si bien es cierto que podemos encontrar portátiles con una gran relación…",
-      "link": "https://www.xataka.com/seleccion/mejores-ultrabooks",
-      "published": "2026-12-16T19:16:01Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/bf481d/ultrabook-con-windows-sobre-un-escritorio/1024_2000.jpeg"
-    },
-    {
-      "id": "a3dfb2fd44b033ec",
-      "title": "\"Cuando nos vean por la calle, por favor pasen de largo\": Encarna, con discapacidad visual, reivindica el respeto a los perros guía",
-      "summary": "“Busca, cruza, busca la acera”. Estas son algunas de las órdenes que Encarna Rodríguez ha tenido que incorporar a su vocabulario desde que Quark llegó a su vida. Esta vecina de Roses, en Girona, llevaba más de cinco años esperando un perro guía y ahora está aprendiendo a moverse con él por las mismas calles que hasta…",
-      "link": "https://www.genbeta.com/actualidad/cuando-nos-vean-calle-favor-pasen-largo-encarna-discapacidad-visual-reivindica-respeto-a-perros-guia",
-      "published": "2026-12-16T19:01:56Z",
-      "source": "Genbeta",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/332485/perro-guia/1024_2000.jpeg"
     }
   ]
 }

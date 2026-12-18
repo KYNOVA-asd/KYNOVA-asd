@@ -1,7 +1,77 @@
 {
-  "generatedAt": "2026-12-17T22:09:38.596561Z",
+  "generatedAt": "2026-12-18T05:29:34.167555Z",
   "count": 12,
   "items": [
+    {
+      "id": "9f85da13e9371d8e",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published": "2026-12-18T02:01:55Z",
+      "source": "The Verge",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "98e36d9006898ae4",
+      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+      "summary": "Parents told the company in 2023 they were worried about the effect AI could have on their kids.",
+      "link": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+      "published": "2026-12-18T00:09:49Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/l-intro-1797552368.jpg"
+    },
+    {
+      "id": "91969b34ea7fca89",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications…",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "published": "2026-12-17T23:52:44Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "34e215484257392c",
+      "title": "Scout Motors will manufacture an Audi vehicle in the US",
+      "summary": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
+      "link": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us",
+      "published": "2026-12-17T23:25:27Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg"
+    },
+    {
+      "id": "12dee5560a34cf2c",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its…",
+      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "published": "2026-12-17T23:05:35Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "ddd84a515280649b",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+      "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "published": "2026-12-17T23:04:20Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "83b4cfd594c0e107",
+      "title": "NYC passes bill limiting Amazon's control over delivery drivers",
+      "summary": "The company says the new law will raise prices and force it to serve customers from outside the city.",
+      "link": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers",
+      "published": "2026-12-17T22:15:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/l-intro-1797450950.jpg"
+    },
     {
       "id": "638de0d7619431d1",
       "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
@@ -51,76 +121,6 @@
       "source": "Engadget",
       "category": "Tecnología",
       "imageUrl": "https://www.engadget.com/img/gallery/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/l-intro-1797540129.jpg"
-    },
-    {
-      "id": "262aad13d0886779",
-      "title": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
-      "summary": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch AI recogidos en el informe AI Index 2026 de la Universidad de Stanford . Estados Unidos registró 59 modelos destacados…",
-      "link": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
-      "published": "2026-12-17T20:32:00Z",
-      "source": "Xataka",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/986db7/nemochonks/1024_2000.jpeg"
-    },
-    {
-      "id": "3f1449d14538fe99",
-      "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
-      "summary": "The company chased EV hype for 12 years with few results.",
-      "link": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai",
-      "published": "2026-12-17T20:17:58Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/l-intro-1797538584.jpg"
-    },
-    {
-      "id": "10b5460ef58a222e",
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and…",
-      "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "published": "2026-12-17T20:15:00Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "bdaa062a01d9e4c3",
-      "title": "España acaba de dar tres años más a sus plantas de biomasa: la transición energética también necesita tiempo para llegar a la red",
-      "summary": "Construir una planta de energía renovable no solo es instalar maquinaria en un terreno y empezar a producir electricidad. También hacen falta otras cuestiones como conseguir los permisos, disponer de acceso a la red eléctrica y garantizar el suministro de combustible. Y esto no siempre depende del promotor. Por eso,…",
-      "link": "https://www.xataka.com/energia/espana-acaba-dar-tres-anos-a-sus-plantas-biomasa-transicion-energetica-tambien-necesita-tiempo-para-llegar-a-red",
-      "published": "2026-12-17T20:00:59Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/75b381/wolfgang-weiser-23brp1we8n0-unsplash/1024_2000.jpeg"
-    },
-    {
-      "id": "51428014c3641108",
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
-      "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-      "published": "2026-12-17T19:15:00Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "4fdcf8f4f702c4ef",
-      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
-      "summary": "Chat with Claude in more languages or quickly dictate text in this update.",
-      "link": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot",
-      "published": "2026-12-17T19:05:41Z",
-      "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/l-intro-1797534305.jpg"
-    },
-    {
-      "id": "0d32bdb661ef1b4e",
-      "title": "Maribel, pensionista: \"Los que hemos trabajado 42 años somos pensionistas porque nos lo hemos pagado, no es porque ahora lleguen y nos den una paguita\"",
-      "summary": "En diciembre de 2024, el programa de televisión ‘laSexta Xplica’ abordó las declaraciones de algunos influencers que consideraban que las pensiones públicas suponían una carga para los trabajadores. Entre los invitados al programa se encontraba Maribel Mesón, una pensionista que había dedicado 42 años de su vida a…",
-      "link": "https://www.genbeta.com/pensiones/maribel-pensionista-que-hemos-trabajado-42-anos-somos-pensionistas-porque-nos-hemos-pagado-no-porque-ahora-lleguen-nos-den-paguita",
-      "published": "2026-12-17T19:01:57Z",
-      "source": "Genbeta",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/6710a2/pensionista/1024_2000.jpeg"
     }
   ]
 }

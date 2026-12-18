@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-18T12:53:34.600246Z",
+  "generatedAt": "2026-12-18T22:04:28.577314Z",
   "count": 12,
   "items": [
     {
-      "id": "4f38a10336f0c519",
-      "title": "Orange se ha empeñado en acelerar la llegada del 6G a España. El primer paso lo ha dado en Sevilla",
-      "summary": "Un paso más hacia el futuro 6G . Orange ha logrado superar en una prueba los 6 Gbps de velocidad agregada en la banda de 6 GHz , que será clave para el desarrollo de la próxima generación de redes móviles (igual que la banda de 3,5 GHz lo ha sido para el despliegue del 5G). Y esa prueba se ha hecho en Sevilla. Una…",
-      "link": "https://www.xataka.com/telecomunicaciones/orange-se-ha-empenado-acelerar-llegada-6g-a-espana-primer-paso-ha-dado-sevilla",
-      "published": "2026-12-18T12:31:16Z",
+      "id": "3d3461ef7d40dd2b",
+      "title": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google un sustituto que apunta directamente a Claude Opus 5.5",
+      "summary": "Si hemos seguido de cerca la evolución de la inteligencia artificial en los últimos meses, seguramente nos habremos encontrado con un problema: resulta cada vez más difícil estar al día con los modelos que tenemos a nuestra disposición. Las compañías no solo están desarrollando nuevas generaciones, sino también…",
+      "link": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
+      "published": "2026-12-18T21:28:00Z",
       "source": "Xataka",
-      "category": "Desarrollo",
-      "imageUrl": "https://i.blogs.es/6b7ad5/prueba-la-cartuja-orange/1024_2000.jpeg"
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://i.blogs.es/5db6be/geminihelium/1024_2000.png"
     },
     {
-      "id": "322348308c8358d8",
-      "title": "La autopista AP-9 es un pozo sin fondo de peajes. Abel Caballero cree que la UE ha puesto en bandeja suprimirlos",
-      "summary": "Subirte a tu coche en Vigo y conducir poco más de 150 kilómetros hasta A Coruña cuesta 21,4 euros . Esa cifra no es una estimación de lo que te gastarás entre gasolina, desgaste del vehículo o peajes. No. Es solo lo que tendrás que abonar a Audasa , la concesionaria de la AP-9, por utilizar la autopista que vertebra…",
-      "link": "https://www.xataka.com/magnet/autopista-ap-9-pozo-fondo-peajes-abel-caballero-cree-que-ue-ha-puesto-bandeja-suprimirlos",
-      "published": "2026-12-18T12:01:12Z",
+      "id": "c7d9f9c01d01b58d",
+      "title": "Why you shouldn't trust every CAPTCHA you see",
+      "summary": "It can be easy to fall into some CAPTCHA scams. Here's how to spot them.",
+      "link": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha",
+      "published": "2026-12-18T21:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/why-you-shouldnt-trust-every-captcha-you-see/l-intro-1797248994.jpg"
+    },
+    {
+      "id": "9dacb746358be1bc",
+      "title": "7 tech gifts for mom that are anything but boring",
+      "summary": "She really doesn't need another candle.",
+      "link": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring",
+      "published": "2026-12-18T20:45:02Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/6-tech-gifts-for-mom-that-are-anything-but-boring/l-intro-1797279024.jpg"
+    },
+    {
+      "id": "7ce44c3c402ddeb8",
+      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
+      "summary": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.",
+      "link": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review",
+      "published": "2026-12-18T20:30:00Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/anker-soundcore-liberty-5-pro-and-pro-max-review-clear-calls-and-useful-ai-note-taking/l-intro-1797624160.jpg"
+    },
+    {
+      "id": "5f7733139be9f8ce",
+      "title": "SpaceX will attempt a Starship double catch again this weekend",
+      "summary": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
+      "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend",
+      "published": "2026-12-18T20:16:46Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg"
+    },
+    {
+      "id": "6c235b81218693bd",
+      "title": "Fabricar cemento genera grandes cantidades de CO₂, así que unos investigadores han hallado la manera de reciclar el endurecido",
+      "summary": "Investigadores de la Universidad Rice, Texas, han desarrollado un método que regenera cemento ya endurecido aprovechando el calor generado por una corriente eléctrica durante unos 60 segundos. Según sus ensayos, publicados en la revista Energy & Environmental Science , el mortero fabricado con ese material alcanza…",
+      "link": "https://www.xataka.com/materiales/fabricar-cemento-genera-grandes-cantidades-co2-unos-investigadores-han-probado-forma-reciclar-usado-calentarlo-a-1-800-c",
+      "published": "2026-12-18T20:03:11Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/69ee53/circunvalacion_ap-9_-teis-/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/07eaa3/cemento/1024_2000.jpeg"
     },
     {
-      "id": "9cb4bfe0fd0ce6de",
-      "title": "Multas de hasta 10.000 euros si no devuelve una acera de la calle que convirtió en terraza de su casa en Vigo",
-      "summary": "En marzo de 2019, los vecinos de la rúa do Xuncal, en el barrio vigués de Navia, podían caminar por la acera que discurría junto a una de las viviendas de la calle. En noviembre de ese mismo año, un cerramiento de aluminio de diez metros de longitud y 1,2 metros de altura había incorporado aquel espacio a la terraza…",
-      "link": "https://www.genbeta.com/actualidad/multas-10-000-euros-no-devuelve-acera-calle-que-convirtio-terraza-su-casa-vigo",
-      "published": "2026-12-18T12:01:12Z",
+      "id": "bb202245179d72de",
+      "title": "Last-minute tech gifts that will still arrive in time for Christmas",
+      "summary": "Forgot a present or two? Getting nervous? Christmas Eve approaching? Thankfully, digital gift cards can be sent really fast.",
+      "link": "https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery",
+      "published": "2026-12-18T19:09:19Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/last-minute-tech-gifts-that-will-still-arrive-in-time-for-christmas/l-intro-1797413088.jpg"
+    },
+    {
+      "id": "667e456de529f290",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
+      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "published": "2026-12-18T19:01:12Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "7625536fa887e144",
+      "title": "Pilar Rubio, 48 años, sobre su infancia en un pueblo de Madrid: «Es el mejor sitio para crecer, se podía jugar en la calle. A mis hijos los criaré en las afueras»",
+      "summary": "Mucho antes de convertirse en una de las reporteras más conocidas de la televisión española, Pilar Rubio jugaba a dar clase en casa. Sentaba a su hermano en un pupitre y ella hacía de profesora. Por aquel entonces vivía con sus padres y sus dos hermanos en Torrejón de Ardoz, el municipio madrileño en el que residió…",
+      "link": "https://www.genbeta.com/actualidad/pilar-rubio-48-anos-su-infancia-pueblo-madrid-mejor-sitio-para-crecer-se-podia-jugar-calle-a-mis-hijos-criare-afueras",
+      "published": "2026-12-18T19:01:09Z",
       "source": "Genbeta",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/857197/casa-acera/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/42df1a/pilar-rubio/1024_2000.jpeg"
     },
     {
-      "id": "5d71f4713a843de6",
-      "title": "In 2026, we asked what TVs were really doing with our data",
-      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems […]",
-      "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "published": "2026-12-18T12:00:00Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "bcc1a47681d267ba",
-      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relative novice in the…",
-      "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "published": "2026-12-18T12:00:00Z",
-      "source": "The Verge",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "06c460a997b4fa7b",
-      "title": "TP-Link changed its name to Arqorem in the US",
-      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US…",
-      "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-      "published": "2026-12-18T11:55:56Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "b6821f6f4b28cc57",
-      "title": "Un ucraniano acaba de resolver uno de los grandes problemas de las guerras en el frente: cómo disparar sin asomar la cabeza por las esquinas",
-      "summary": "En una guerra donde buena parte de los combates se desarrolla entre trincheras , edificios y posiciones fortificadas, asomarse por una esquina puede significar la diferencia entre vivir y morir. Un veterano de guerra ucraniano ha desarrollado un dispositivo que apunta a resolver ese problema sin necesidad de fabricar…",
-      "link": "https://www.xataka.com/magnet/ucraniano-acaba-resolver-uno-grandes-problemas-guerras-frente-como-disparar-asomar-cabeza-esquinas",
-      "published": "2026-12-18T11:54:51Z",
+      "id": "5d1c615a0201b53f",
+      "title": "China consigue mantener un plasma a 10 millones de grados durante más de cinco horas: la fusión nuclear acaba de superar otra barrera",
+      "summary": "Quizá hoy estemos un poco más cerca de desarrollar futuras centrales de fusión nuclear. En China, acaban de sumar un nuevo hito, gracias al reactor experimental HH70, desarrollado por la compañía privada Energy Singularity . Este dispositivo ha sido capaz de resolver, al menos durante un tiempo, uno de los…",
+      "link": "https://www.xataka.com/energia/china-consigue-mantener-plasma-a-10-millones-grados-durante-cinco-horas-fusion-nuclear-acaba-superar-otra-barrera",
+      "published": "2026-12-18T19:01:08Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/ffd145/retrato-tactico-entre-arboles-y-neumaticos/1024_2000.png"
+      "imageUrl": "https://i.blogs.es/05aee2/captura-de-pantalla-2026-12-18-a-las-13.35.23/1024_2000.png"
     },
     {
-      "id": "e6b24b12bc2c58fd",
-      "title": "El teclado se ha convertido en lo más lento de trabajar con IA. Anthropic tiene una solución: no lo uses",
-      "summary": "Anthropic ha añadido a Claude Quick Write (aunque solo para escritorio). Se trata de un dictado en beta que funciona en cualquier aplicación: mantienes pulsado el Comando derecho en Mac, o el Control derecho en Windows y Linux, hablas, y el texto aparece donde esté el cursor, ya limpio de muletillas y…",
-      "link": "https://www.xataka.com/robotica-e-ia/teclado-se-ha-convertido-lento-trabajar-ia-anthropic-tiene-solucion-no-uses",
-      "published": "2026-12-18T11:49:00Z",
-      "source": "Xataka",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/d51c36/magnific/1024_2000.jpeg"
-    },
-    {
-      "id": "16ffb0d391ab122a",
-      "title": "Cada día, 150 camiones llegan a Gibraltar para levantar una macrourbanización de lujo. España ha dicho basta",
-      "summary": "Hoy por hoy, Gibraltar cuenta con unos 40.867 habitantes en sus 6,8 kilómetros cuadrados. Cuando se acaba el suelo, construye sobre el mar, como Amsterdam . Esta semana la Junta de Andalucía ha dicho que basta ya y le ha pedido al Gobierno que lo detenga. Cada día, unos 150 camiones cruzan desde España para saciar…",
-      "link": "https://www.xataka.com/magnet/cada-dia-150-camiones-llegan-a-gibraltar-piedra-malaga-para-levantar-macrourbanizacion-lujo-espana-ha-dicho-basta",
-      "published": "2026-12-18T11:45:00Z",
+      "id": "32500e308e174324",
+      "title": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
+      "summary": "Cuando hablamos de proteger nuestros datos en Internet , solemos poner el foco en lo que podemos hacer nosotros mismos. Utilizar contraseñas robustas, evitar reutilizarlas, activar la autenticación en dos factores y aprender a identificar los intentos de estafa son hábitos que nos ayudan a reducir los riesgos. El…",
+      "link": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
+      "published": "2026-12-18T18:59:00Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/a22916/hassans/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/359258/renfe/1024_2000.jpeg"
     },
     {
-      "id": "21cc8ca4c7c815ce",
-      "title": "Siete años después, la Nvidia Shield TV 2 da señales de vida. Y el hype se entiende en un mercado sin apenas TV Box decentes",
-      "summary": "Han bastado unas líneas de código para despertar a una de las comunidades más fieles . Siete años después de que Nvidia lanzase el último rediseño de su TV Box —si podemos catalogarla como tal— en octubre de 2019 con el Tegra X1+ como reclamo, han aparecido las primeras pruebas de un sucesor. El repositorio de…",
-      "link": "https://www.xataka.com/televisores/siete-anos-despues-nvidia-shield-tv-2-da-senales-vida-hype-se-entiende-mercado-apenas-tv-box-decentes",
-      "published": "2026-12-18T11:41:10Z",
-      "source": "Xataka",
+      "id": "e6a362ec0b16045a",
+      "title": "There's a Nintendo Direct about the Zelda movie scheduled for December 22",
+      "summary": "Are we finally getting a trailer?",
+      "link": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et",
+      "published": "2026-12-18T18:14:42Z",
+      "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/81f0c9/nvidia-shield-tv-1-/1024_2000.jpeg"
-    },
-    {
-      "id": "8a888a65b1443915",
-      "title": "La Guardia Civil ha detenido a cuatro personas con una tonelada de cobre en la A-2: España tiene un grave problema",
-      "summary": "El pasado 9 de diciembre, una patrulla de la Guardia Civil vio un coche con la parte trasera hundida en el kilómetro 118 de la A-2, en Guadalajara. Dentro viajaban cuatro personas de entre 18 y 31 años con 973 kilos de cable de cobre sin funda aislante, guantes, linternas y ocho cúteres.  Casi una tonelada entre…",
-      "link": "https://www.xataka.com/magnet/nueva-detencion-tonelada-cobre-a-2-deja-claro-que-robar-este-metal-sale-cada-vez-a-cuenta",
-      "published": "2026-12-18T11:31:11Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/e797a7/slack-imgs/1024_2000.jpeg"
-    },
-    {
-      "id": "65f795487beef35d",
-      "title": "Recetas de Ozempic por 25 euros y un formulario fácil de falsear: el agujero de la telemedicina que investiga Sanidad",
-      "summary": "La telemedicina llegó a nuestro día a día con la promesa de tener consultas más ágiles y sobre todo sin moverse de cara al poder hablar con un médico a través de videollamada. Pero estas facilidades, junto a la fiebre por los fármacos para adelgazar ha hecho que surjan plataformas para poder conseguir recetas de…",
-      "link": "https://www.xataka.com/medicina-y-salud/recetas-ozempic-25-euros-formulario-facil-falsear-agujero-telemedicina-que-investiga-sanidad",
-      "published": "2026-12-18T11:26:07Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/629202/ozempiicc/1024_2000.jpeg"
+      "imageUrl": "https://www.engadget.com/img/gallery/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/l-intro-1797617579.jpg"
     }
   ]
 }

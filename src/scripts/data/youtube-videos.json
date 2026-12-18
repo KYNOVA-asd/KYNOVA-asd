@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-17T13:15:48.220577Z",
+  "generatedAt": "2026-12-18T22:04:29.137036Z",
   "count": 12,
   "items": [
+    {
+      "id": "I0wufgGa6VI",
+      "title": "Computers have 11 years left to learn how to count...",
+      "channelTitle": "Fireship",
+      "published": "2026-12-18T17:06:49Z",
+      "category": "Dev",
+      "thumbnailUrl": "https://i.ytimg.com/vi/I0wufgGa6VI/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=I0wufgGa6VI"
+    },
+    {
+      "id": "W10qHWmxKA0",
+      "title": "Update de mi GTA Las Palmas",
+      "channelTitle": "Dot CSV Lab",
+      "published": "2026-12-18T15:15:15Z",
+      "category": "IA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/W10qHWmxKA0/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=W10qHWmxKA0"
+    },
     {
       "id": "zYipxPDvufU",
       "title": "Getting Your Creative Spark Back",
@@ -91,24 +109,6 @@
       "category": "Marketing",
       "thumbnailUrl": "https://i.ytimg.com/vi/FT89smwGmxU/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=FT89smwGmxU"
-    },
-    {
-      "id": "ICptdNWO4S0",
-      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
-      "channelTitle": "Fireship",
-      "published": "2026-12-07T20:21:17Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ICptdNWO4S0/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=ICptdNWO4S0"
-    },
-    {
-      "id": "nhYxDSS--fw",
-      "title": "How to schedule recurring posts with Metricool",
-      "channelTitle": "Metricool",
-      "published": "2026-12-06T11:00:14Z",
-      "category": "Marketing",
-      "thumbnailUrl": "https://i.ytimg.com/vi/nhYxDSS--fw/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=nhYxDSS--fw"
     }
   ]
 }

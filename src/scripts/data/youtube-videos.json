@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:20:38.382064Z",
+  "generatedAt": "2026-12-19T12:19:46.832078Z",
   "count": 12,
   "items": [
     {
@@ -10,6 +10,15 @@
       "category": "Dev",
       "thumbnailUrl": "https://i.ytimg.com/vi/I0wufgGa6VI/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=I0wufgGa6VI"
+    },
+    {
+      "id": "W10qHWmxKA0",
+      "title": "Update de mi GTA Las Palmas",
+      "channelTitle": "Dot CSV Lab",
+      "published": "2026-12-18T15:15:15Z",
+      "category": "IA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/W10qHWmxKA0/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=W10qHWmxKA0"
     },
     {
       "id": "zYipxPDvufU",
@@ -37,6 +46,15 @@
       "category": "Marketing",
       "thumbnailUrl": "https://i.ytimg.com/vi/0Mijuf5GwHI/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=0Mijuf5GwHI"
+    },
+    {
+      "id": "bdr2ttnrrq8",
+      "title": "¡IMPRESIONANTE SKYDIVE y GPT ASTRA 6.3! OpenAI vuelve a la carga",
+      "channelTitle": "Dot CSV Lab",
+      "published": "2026-12-15T18:37:52Z",
+      "category": "IA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bdr2ttnrrq8/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=bdr2ttnrrq8"
     },
     {
       "id": "kQf7sUyjQ_o",
@@ -91,24 +109,6 @@
       "category": "Marketing",
       "thumbnailUrl": "https://i.ytimg.com/vi/FT89smwGmxU/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=FT89smwGmxU"
-    },
-    {
-      "id": "ICptdNWO4S0",
-      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
-      "channelTitle": "Fireship",
-      "published": "2026-12-07T20:21:17Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ICptdNWO4S0/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=ICptdNWO4S0"
-    },
-    {
-      "id": "nhYxDSS--fw",
-      "title": "How to schedule recurring posts with Metricool",
-      "channelTitle": "Metricool",
-      "published": "2026-12-06T11:00:14Z",
-      "category": "Marketing",
-      "thumbnailUrl": "https://i.ytimg.com/vi/nhYxDSS--fw/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=nhYxDSS--fw"
     }
   ]
 }

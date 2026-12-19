@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-19T05:20:37.962546Z",
+  "generatedAt": "2026-12-19T12:19:46.478430Z",
   "count": 12,
   "items": [
     {
-      "id": "17a342e24c60f88c",
-      "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
-      "summary": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",
-      "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
-      "published": "2026-12-19T02:24:49Z",
-      "source": "Engadget",
-      "category": "Marketing",
-      "imageUrl": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg"
-    },
-    {
-      "id": "1169268bea83ed9d",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important…",
-      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "published": "2026-12-18T23:47:42Z",
-      "source": "The Verge",
-      "category": "Desarrollo",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "45e5f696c9f65c7c",
-      "title": "6 tech gifts for the dad who has everything",
-      "summary": "If you can't get Dad something new, at least give him an upgrade.",
-      "link": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything",
-      "published": "2026-12-18T23:36:58Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/6-tech-gifts-for-the-dad-who-has-everything/l-intro-1797449293.jpg"
-    },
-    {
-      "id": "a6e5a764e5dc6f4a",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "published": "2026-12-18T23:04:08Z",
-      "source": "The Verge",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "01d4d917a8f7c791",
-      "title": "GLS y Chollometro han confirmado brechas de datos en plena campaña navideña. Un caramelo para los ciberdelincuentes",
-      "summary": "Este viernes 18 de diciembre, a las 20:01, uno de nosotros recibió un mensaje en su iPhone que advertía de un incidente de seguridad que afectaba a sus datos personales. La comunicación incluía un enlace para ampliar la información, pero, después de varias semanas hablando de brechas de seguridad y suplantaciones de…",
-      "link": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes",
-      "published": "2026-12-18T23:00:00Z",
+      "id": "64c34a5233de5a51",
+      "title": "Todo el metro de Valencia pasa inevitablemente por el centro: su solución es una línea circular para 2050",
+      "summary": "La Generalitat Valenciana quiere que ir en metro de un barrio a otro de Valencia deje de exigir pasar por el centro. Para ello ha presentado una línea circular de 17 kilómetros como pieza principal del ‘Plan de Expansión de Metrovalencia 2030-2050’. El plan cuenta con un presupuesto estimado de 9.000 millones de…",
+      "link": "https://www.xataka.com/movilidad/valencia-tiene-problema-su-metro-todo-pasa-centro-su-solucion-linea-circular-para-2050",
+      "published": "2026-12-19T12:01:09Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/0d8334/gls/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/2dd774/unidad-l10-nuevodiseno/1024_2000.jpeg"
     },
     {
-      "id": "36e3cbe3349cc006",
-      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "summary": "There's no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings.",
-      "link": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection",
-      "published": "2026-12-18T22:49:55Z",
-      "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/fender-changes-its-online-stores-instructions-for-ai-agents-after-accusations-of-prompt-injection/l-intro-1797633667.jpg"
-    },
-    {
-      "id": "459b9f1e320ff2ad",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals…",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "published": "2026-12-18T22:37:33Z",
-      "source": "The Verge",
+      "id": "0f142246e778cd11",
+      "title": "Un propietario quiere usar el ascensor de su comunidad, pero la junta se niega a darle la llave: la Ley de Propiedad Horizontal resuelve la discusión",
+      "summary": "En septiembre de 2008, una comunidad de propietarios de Las Palmas de Gran Canaria aprobó por unanimidad que el nuevo ascensor del edificio tuviera una parada más. En la primera planta había una consulta médica a la que hasta entonces solo se podía acceder por las escaleras. Para facilitar el acceso a los pacientes…",
+      "link": "https://www.genbeta.com/actualidad/propietario-quiere-usar-ascensor-su-comunidad-junta-se-niega-a-darle-llave-ley-propiedad-horizontal-resuelve-discusion",
+      "published": "2026-12-19T12:01:09Z",
+      "source": "Genbeta",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://i.blogs.es/7f1f4f/ascensor-edificio/1024_2000.jpeg"
     },
     {
-      "id": "3d3461ef7d40dd2b",
-      "title": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google un sustituto que apunta directamente a Claude Opus 5.5",
-      "summary": "Si hemos seguido de cerca la evolución de la inteligencia artificial en los últimos meses, seguramente nos habremos encontrado con un problema: resulta cada vez más difícil estar al día con los modelos que tenemos a nuestra disposición. Las compañías no solo están desarrollando nuevas generaciones, sino también…",
-      "link": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
-      "published": "2026-12-18T21:28:00Z",
+      "id": "a0778ab163e6a162",
+      "title": "El pueblo de Aragón de 271 habitantes donde el Gordo de Navidad tocó a todos menos a un vecino",
+      "summary": "Con un décimo, la probabilidad de que te toque el Gordo es de 1 entre 100.000. En Sodeto, un pueblo de Los Monegros (Huesca) con 181 habitantes , tocó en casi todas las casas a la vez. Fue el 22 de diciembre de 2011. Cada participación de 6 euros generó un retorno de 100.000. Las que vendió la asociación de vecinas…",
+      "link": "https://www.xataka.com/magnet/pueblo-aragon-271-habitantes-donde-gordo-navidad-toco-a-todos-a-vecino",
+      "published": "2026-12-19T11:31:07Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/518a2d/captura-de-pantalla-2026-12-16-a-las-12.34.38/1024_2000.jpeg"
+    },
+    {
+      "id": "c79dd40cdc457448",
+      "title": "Joan, fontanero con 18 años de experiencia: \"Diga lo que diga la normativa no te voy a forrar las tuberías en una reforma\"",
+      "summary": "Llamas a un fontanero para reformar el baño, te cambia las tuberías de esa estancia y, cuando las deja metidas en la pared lo hace sin ningún forro aislante alrededor. Y lo hace a propósito. Es lo que defiende Joan Pascual, fontanero con 18 años de experiencia, en un vídeo de YouTube donde explica por qué no aísla…",
+      "link": "https://www.genbeta.com/hogar/joan-fontanero-18-anos-experiencia-diga-que-diga-normativa-no-te-voy-a-forrar-tuberias-reforma",
+      "published": "2026-12-19T11:01:11Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/7d4196/fontanero/1024_2000.jpeg"
+    },
+    {
+      "id": "2c1c0ba26037f36a",
+      "title": "España vive una oleada de ciberataques, así que un desarrollador ha hecho un registro público para seguirlos todos",
+      "summary": "Estos días me he visto a mí misma reproduciendo una frase clásica de mi madre: \"no gano para disgustos\". Y es que entre el ciberataque a Redsys , el de la Agencia Tributaria y el de Booking , los hackers deben saber ya hasta qué he desayunado hoy. Desgraciadamente, nos está pasando a todo el mundo y en todas partes y…",
+      "link": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
+      "published": "2026-12-19T11:00:00Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg"
+    },
+    {
+      "id": "ada2d2bd2c47f15f",
+      "title": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa",
+      "summary": "Aunque solemos asociar internet a las redes inalámbricas, torres de telefonía y satélites, lo cierto es que el 98% del tráfico mundial de datos viaja bajo el océano a través de cables de fibra ópticas submarinos. En ese despliegue, Andalucía y Cataluña concentran buena parte de las conexiones que enlazan nuestra…",
+      "link": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
+      "published": "2026-12-19T10:31:10Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/81dd87/cable-submarino-medusa/1024_2000.jpeg"
+    },
+    {
+      "id": "2b43e76d127b0c6d",
+      "title": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
+      "summary": "The US Army Special Forces master sergeant was personally involved in the operation to raid the home of former Venezuelan leader Nicolás Maduro.",
+      "link": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud",
+      "published": "2026-12-19T10:10:37Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/us-soldier-who-won-400000-on-polymarket-from-maduro-bet-convicted-of-wire-fraud/l-intro-1797674760.jpg"
+    },
+    {
+      "id": "4fa26bc1f2e3b8b1",
+      "title": "Daniel Guzmán, actor y director de cine: \"Estoy endeudado a nivel económico y emocional. Todos estamos más endeudados de lo que creemos\"",
+      "summary": "Cuatro años de trabajo para que una película pueda durar apenas una semana en los cines. Es uno de los motivos por los que Daniel Guzmán se plantea si merece la pena seguir dedicándose al cine como lo ha hecho hasta ahora. Entre A cambio de nada , Canallas y La deuda , el actor y director calcula que ha invertido 17…",
+      "link": "https://www.genbeta.com/actualidad/daniel-guzman-actor-director-cine-estoy-endeudado-a-nivel-economico-emocional-todos-estamos-endeudados-que-creemos",
+      "published": "2026-12-19T10:01:11Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/1df2b5/daniel-guzman/1024_2000.jpeg"
+    },
+    {
+      "id": "53d97b8d1a1f8ced",
+      "title": "Con la IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
+      "summary": "Jack Dorsey, cofundador de Twitter y hoy al frente de Block, anunció en febrero que reducía su plantilla de más de 10.000 personas a menos de 6.000 empleados. Según su ensayo , como la IA puede repartir de forma más eficiente la información entre los distintos equipos, \"no hay necesidad de una capa permanente de…",
+      "link": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
+      "published": "2026-12-19T10:00:00Z",
       "source": "Xataka",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/5db6be/geminihelium/1024_2000.png"
+      "imageUrl": "https://i.blogs.es/e10cc7/gemini_generated_image_be123f40fb28e883/1024_2000.jpeg"
     },
     {
-      "id": "c7d9f9c01d01b58d",
-      "title": "Why you shouldn't trust every CAPTCHA you see",
-      "summary": "It can be easy to fall into some CAPTCHA scams. Here's how to spot them.",
-      "link": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha",
-      "published": "2026-12-18T21:00:00Z",
-      "source": "Engadget",
+      "id": "9247025da0c2acd8",
+      "title": "La bestial subida de los precios en la cesta de la compra tras la pandemia, en un mapa",
+      "summary": "No son imaginaciones tuyas: llenar el carrito de la compra hoy es más caro que hace unos años. De hecho, la comida cuesta hoy de media casi un 40% más en la Europa que antes de la pandemia. Pero detrás de ese valor promedio hay una enorme variación en los países del continente. Y ojo porque podría ser peor: los…",
+      "link": "https://www.xataka.com/magnet/bestial-subida-precios-cesta-compra-pandemia-mapa",
+      "published": "2026-12-19T09:01:09Z",
+      "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/why-you-shouldnt-trust-every-captcha-you-see/l-intro-1797248994.jpg"
+      "imageUrl": "https://i.blogs.es/5f8737/mapa-europeo-de-variacion-porcentual/1024_2000.jpeg"
     },
     {
-      "id": "9dacb746358be1bc",
-      "title": "7 tech gifts for mom that are anything but boring",
-      "summary": "She really doesn't need another candle.",
-      "link": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring",
-      "published": "2026-12-18T20:45:02Z",
-      "source": "Engadget",
+      "id": "bcce3a432a49d397",
+      "title": "Ana Belén, 75 años, sobre su patrimonio y el de Víctor Manuel: «Tenemos cuentas separadas. Él cobra derechos de autor de más de 600 canciones»",
+      "summary": "En 1990, Isabel Pantoja y José Coronado protagonizaron Yo soy esa , una película con la que Víctor Manuel ganó bastante dinero como productor cinematográfico. Animado por aquel éxito, volvió a contar con la tonadillera para rodar El día que nací yo , que llegó a los cines al año siguiente y no obtuvo los mismos…",
+      "link": "https://www.genbeta.com/actualidad/ana-belen-75-anos-su-patrimonio-victor-manuel-tenemos-cuentas-separadas-cobra-derechos-autor-600-canciones",
+      "published": "2026-12-19T09:01:09Z",
+      "source": "Genbeta",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/6-tech-gifts-for-mom-that-are-anything-but-boring/l-intro-1797279024.jpg"
+      "imageUrl": "https://i.blogs.es/1e0443/ana-belen/1024_2000.jpeg"
     },
     {
-      "id": "7ce44c3c402ddeb8",
-      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
-      "summary": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.",
-      "link": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review",
-      "published": "2026-12-18T20:30:00Z",
-      "source": "Engadget",
+      "id": "36a97e2a17166961",
+      "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+      "summary": "Neel Nanda, que durante tres años dirigió el equipo de interpretabilidad de Google DeepMind, abandona el barco. Ha anunciado su dimisión en un hilo de Twitter con una frase lapidaria: \"No creo que el campo vaya por buen camino para resolver a tiempo los problemas de seguridad o interpretabilidad de la IA\". En su…",
+      "link": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+      "published": "2026-12-19T08:25:16Z",
+      "source": "Xataka",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/anker-soundcore-liberty-5-pro-and-pro-max-review-clear-calls-and-useful-ai-note-taking/l-intro-1797624160.jpg"
-    },
-    {
-      "id": "5f7733139be9f8ce",
-      "title": "SpaceX will attempt a Starship double catch again this weekend",
-      "summary": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
-      "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend",
-      "published": "2026-12-18T20:16:46Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg"
+      "imageUrl": "https://i.blogs.es/bddc66/retrato-editorial-de-hombre-con-sudadera-floral/1024_2000.jpeg"
     }
   ]
 }

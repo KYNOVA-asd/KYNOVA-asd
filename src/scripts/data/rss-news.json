@@ -1,7 +1,77 @@
 {
-  "generatedAt": "2026-12-18T22:04:28.577314Z",
+  "generatedAt": "2026-12-19T05:20:37.962546Z",
   "count": 12,
   "items": [
+    {
+      "id": "17a342e24c60f88c",
+      "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+      "summary": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",
+      "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram",
+      "published": "2026-12-19T02:24:49Z",
+      "source": "Engadget",
+      "category": "Marketing",
+      "imageUrl": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg"
+    },
+    {
+      "id": "1169268bea83ed9d",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important…",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "published": "2026-12-18T23:47:42Z",
+      "source": "The Verge",
+      "category": "Desarrollo",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "45e5f696c9f65c7c",
+      "title": "6 tech gifts for the dad who has everything",
+      "summary": "If you can't get Dad something new, at least give him an upgrade.",
+      "link": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything",
+      "published": "2026-12-18T23:36:58Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/6-tech-gifts-for-the-dad-who-has-everything/l-intro-1797449293.jpg"
+    },
+    {
+      "id": "a6e5a764e5dc6f4a",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published": "2026-12-18T23:04:08Z",
+      "source": "The Verge",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "01d4d917a8f7c791",
+      "title": "GLS y Chollometro han confirmado brechas de datos en plena campaña navideña. Un caramelo para los ciberdelincuentes",
+      "summary": "Este viernes 18 de diciembre, a las 20:01, uno de nosotros recibió un mensaje en su iPhone que advertía de un incidente de seguridad que afectaba a sus datos personales. La comunicación incluía un enlace para ampliar la información, pero, después de varias semanas hablando de brechas de seguridad y suplantaciones de…",
+      "link": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes",
+      "published": "2026-12-18T23:00:00Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/0d8334/gls/1024_2000.jpeg"
+    },
+    {
+      "id": "36e3cbe3349cc006",
+      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+      "summary": "There's no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings.",
+      "link": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection",
+      "published": "2026-12-18T22:49:55Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/fender-changes-its-online-stores-instructions-for-ai-agents-after-accusations-of-prompt-injection/l-intro-1797633667.jpg"
+    },
+    {
+      "id": "459b9f1e320ff2ad",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals…",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "published": "2026-12-18T22:37:33Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "id": "3d3461ef7d40dd2b",
       "title": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google un sustituto que apunta directamente a Claude Opus 5.5",
@@ -51,76 +121,6 @@
       "source": "Engadget",
       "category": "Tecnología",
       "imageUrl": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg"
-    },
-    {
-      "id": "6c235b81218693bd",
-      "title": "Fabricar cemento genera grandes cantidades de CO₂, así que unos investigadores han hallado la manera de reciclar el endurecido",
-      "summary": "Investigadores de la Universidad Rice, Texas, han desarrollado un método que regenera cemento ya endurecido aprovechando el calor generado por una corriente eléctrica durante unos 60 segundos. Según sus ensayos, publicados en la revista Energy & Environmental Science , el mortero fabricado con ese material alcanza…",
-      "link": "https://www.xataka.com/materiales/fabricar-cemento-genera-grandes-cantidades-co2-unos-investigadores-han-probado-forma-reciclar-usado-calentarlo-a-1-800-c",
-      "published": "2026-12-18T20:03:11Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/07eaa3/cemento/1024_2000.jpeg"
-    },
-    {
-      "id": "bb202245179d72de",
-      "title": "Last-minute tech gifts that will still arrive in time for Christmas",
-      "summary": "Forgot a present or two? Getting nervous? Christmas Eve approaching? Thankfully, digital gift cards can be sent really fast.",
-      "link": "https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery",
-      "published": "2026-12-18T19:09:19Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/last-minute-tech-gifts-that-will-still-arrive-in-time-for-christmas/l-intro-1797413088.jpg"
-    },
-    {
-      "id": "667e456de529f290",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
-      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "published": "2026-12-18T19:01:12Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "7625536fa887e144",
-      "title": "Pilar Rubio, 48 años, sobre su infancia en un pueblo de Madrid: «Es el mejor sitio para crecer, se podía jugar en la calle. A mis hijos los criaré en las afueras»",
-      "summary": "Mucho antes de convertirse en una de las reporteras más conocidas de la televisión española, Pilar Rubio jugaba a dar clase en casa. Sentaba a su hermano en un pupitre y ella hacía de profesora. Por aquel entonces vivía con sus padres y sus dos hermanos en Torrejón de Ardoz, el municipio madrileño en el que residió…",
-      "link": "https://www.genbeta.com/actualidad/pilar-rubio-48-anos-su-infancia-pueblo-madrid-mejor-sitio-para-crecer-se-podia-jugar-calle-a-mis-hijos-criare-afueras",
-      "published": "2026-12-18T19:01:09Z",
-      "source": "Genbeta",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/42df1a/pilar-rubio/1024_2000.jpeg"
-    },
-    {
-      "id": "5d1c615a0201b53f",
-      "title": "China consigue mantener un plasma a 10 millones de grados durante más de cinco horas: la fusión nuclear acaba de superar otra barrera",
-      "summary": "Quizá hoy estemos un poco más cerca de desarrollar futuras centrales de fusión nuclear. En China, acaban de sumar un nuevo hito, gracias al reactor experimental HH70, desarrollado por la compañía privada Energy Singularity . Este dispositivo ha sido capaz de resolver, al menos durante un tiempo, uno de los…",
-      "link": "https://www.xataka.com/energia/china-consigue-mantener-plasma-a-10-millones-grados-durante-cinco-horas-fusion-nuclear-acaba-superar-otra-barrera",
-      "published": "2026-12-18T19:01:08Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/05aee2/captura-de-pantalla-2026-12-18-a-las-13.35.23/1024_2000.png"
-    },
-    {
-      "id": "32500e308e174324",
-      "title": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
-      "summary": "Cuando hablamos de proteger nuestros datos en Internet , solemos poner el foco en lo que podemos hacer nosotros mismos. Utilizar contraseñas robustas, evitar reutilizarlas, activar la autenticación en dos factores y aprender a identificar los intentos de estafa son hábitos que nos ayudan a reducir los riesgos. El…",
-      "link": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
-      "published": "2026-12-18T18:59:00Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/359258/renfe/1024_2000.jpeg"
-    },
-    {
-      "id": "e6a362ec0b16045a",
-      "title": "There's a Nintendo Direct about the Zelda movie scheduled for December 22",
-      "summary": "Are we finally getting a trailer?",
-      "link": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et",
-      "published": "2026-12-18T18:14:42Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/l-intro-1797617579.jpg"
     }
   ]
 }

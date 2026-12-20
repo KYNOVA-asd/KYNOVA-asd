@@ -1,7 +1,107 @@
 {
-  "generatedAt": "2026-12-19T21:25:12.351139Z",
+  "generatedAt": "2026-12-20T05:10:12.171167Z",
   "count": 12,
   "items": [
+    {
+      "id": "56b6ea639ddded0c",
+      "title": "What do the different lines mean on Google Maps?",
+      "summary": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
+      "link": "https://www.engadget.com/2345348/google-maps-different-lines-meaning",
+      "published": "2026-12-20T01:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg"
+    },
+    {
+      "id": "03fab0849fffa3c8",
+      "title": "What does it mean when your Roku player has a red light?",
+      "summary": "Figure out how to get your streamer running like new.",
+      "link": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning",
+      "published": "2026-12-20T01:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/what-does-it-mean-when-your-roku-player-has-a-red-light/l-intro-1796849431.jpg"
+    },
+    {
+      "id": "35d7d130adbfef32",
+      "title": "These Chromebooks will stop getting updates in 2027",
+      "summary": "You can keep using your Chromebook, but there are some things to consider as updates end.",
+      "link": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027",
+      "published": "2026-12-20T00:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/these-chromebooks-will-stop-getting-updates-in-2027/l-intro-1796920574.jpg"
+    },
+    {
+      "id": "0fd9528bdaf51bb4",
+      "title": "9 things you should never do with lithium-ion batteries",
+      "summary": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.",
+      "link": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do",
+      "published": "2026-12-20T00:15:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/10-things-you-should-never-do-with-lithium-ion-batteries/l-intro-1796838265.jpg"
+    },
+    {
+      "id": "17747acc8d0a9f98",
+      "title": "You can turn your old DVD player into a media center using Raspberry Pi",
+      "summary": "Who's up for a good DIY project?",
+      "link": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi",
+      "published": "2026-12-20T00:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/you-can-turn-your-old-dvd-player-into-a-media-center-using-raspberry-pi/l-intro-1796927462.jpg"
+    },
+    {
+      "id": "f91086b3c5b589bb",
+      "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+      "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
+      "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is",
+      "published": "2026-12-19T23:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/how-big-is-teslas-supercharger-network-and-can-any-ev-use-it/l-intro-1796916459.jpg"
+    },
+    {
+      "id": "bf30b7dd446572ab",
+      "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+      "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
+      "link": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing",
+      "published": "2026-12-19T23:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/the-keyboard-settings-you-should-be-using-on-your-apple-tv-4k-for-faster-typing/l-intro-1796919305.jpg"
+    },
+    {
+      "id": "b9d833c05aff2a3c",
+      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+      "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
+      "link": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery",
+      "published": "2026-12-19T22:30:00Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg"
+    },
+    {
+      "id": "e0b0cfac861f75f4",
+      "title": "What's the difference between a power strip and a surge protector?",
+      "summary": "Both power strips and surge protectors let you plug more things into an outlet, but only one protects from surges - no prizes for guessing which one it is.",
+      "link": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences",
+      "published": "2026-12-19T22:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/whats-the-difference-between-a-power-strip-and-a-surge-protector/l-intro-1796845671.jpg"
+    },
+    {
+      "id": "6495d589e17de62b",
+      "title": "Everything on your PS5 you can (and can't) store on a USB external drive",
+      "summary": "Games are bigger than ever, which means extra space for your PS5 is almost an inevitability. There's a limitation as to what you can play externally, though.",
+      "link": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive",
+      "published": "2026-12-19T21:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/everything-on-your-ps5-you-can-and-cant-store-on-a-usb-external-drive/l-intro-1796847254.jpg"
+    },
     {
       "id": "20a41a3915e9ba6d",
       "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
@@ -21,106 +121,6 @@
       "source": "Engadget",
       "category": "Desarrollo",
       "imageUrl": "https://www.engadget.com/img/gallery/you-can-mass-delete-all-of-your-icloud-emails-in-only-a-few-clicks/l-intro-1796852551.jpg"
-    },
-    {
-      "id": "7445ce328c553e4d",
-      "title": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
-      "summary": "Que levante la mano quien lleve encima un décimo de lotería. La Lotería de Navidad prevé batir su récord de ventas este 2026: 205 series de 100.000 números, que equivalen a 205 millones de décimos, a 20 euros cada uno, y una emisión máxima de 4.100 millones de euros. La previsión es vender unos 183 millones de…",
-      "link": "https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad",
-      "published": "2026-12-19T20:01:10Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/4c6d2c/billete/1024_2000.jpeg"
-    },
-    {
-      "id": "ff20b9851ceecc4e",
-      "title": "You can measure your yard with Google Maps - here's how",
-      "summary": "If you need to get an idea of the dimensions of a plot of land, Google Maps and Google Earth can get you reasonable estimates.",
-      "link": "https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps",
-      "published": "2026-12-19T20:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/you-can-measure-your-yard-with-google-maps-heres-how/l-intro-1797265741.jpg"
-    },
-    {
-      "id": "d9dfa395a53b1dc4",
-      "title": "What to do if your MacBook cursor keeps moving on its own",
-      "summary": "A cursor moving on its own can be creepy. Thankfully, it's probably not a ghost taking over your MacBook. Here are some places and settings to check.",
-      "link": "https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own",
-      "published": "2026-12-19T19:45:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/what-to-do-if-your-macbook-cursor-keeps-moving-on-its-own/l-intro-1797013271.jpg"
-    },
-    {
-      "id": "c30c30bb3ade5023",
-      "title": "You can build a working 3D printer almost entirely from Lego bricks",
-      "summary": "University student Adam Turaj built a working 3D printer for under $200, using just $30 of Lego bricks for the frame. See how to build your own.",
-      "link": "https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project",
-      "published": "2026-12-19T19:30:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/you-can-build-a-working-3d-printer-with-30-of-lego/l-intro-1797015703.jpg"
-    },
-    {
-      "id": "d70822116a7341c4",
-      "title": "6 Windows security settings you should check immediately",
-      "summary": "A quick security tune-up will make sure your system is protected against threats like hacking, malware and prying eyes.",
-      "link": "https://www.engadget.com/2345276/windows-security-settings-you-should-check",
-      "published": "2026-12-19T19:15:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/6-windows-security-settings-you-should-check-immediately/l-intro-1796843011.jpg"
-    },
-    {
-      "id": "af5dbf00cd06df8e",
-      "title": "Decimos odiar los villancicos, pero Mariah Carey supera los 100 millones de oyentes cada diciembre: la ciencia explica esta contradicción",
-      "summary": "Conforme pasa la noche de Halloween, los vídeos donde vemos a Mariah Carey descongelándose comienzan a circular por las redes, y a los pocos días ya estamos escuchando por todos lados villancicos, incluso viendo las luces de las grandes ciudades con los espectáculos que se están popularizando. Y aunque pensamos que…",
-      "link": "https://www.xataka.com/medicina-y-salud/decimos-que-odiamos-villancicos-ciencia-explica-que-seguimos-dandole-al-play-cada-diciembre",
-      "published": "2026-12-19T19:01:08Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/dd8642/navidad/1024_2000.jpeg"
-    },
-    {
-      "id": "d56612ed67b571a4",
-      "title": "Emilio Monagas, fontanero: \"Para desatascar un fregadero en casa hay que usar el típico chupón y cinta americana\"",
-      "summary": "Si tenemos un fregadero de dos cubetas y queremos desatascarlo con una ventosa, es importante que nos fijemos también en la pila que tenemos al lado. De poco sirve colocar el desatascador sobre uno de los sumideros si parte de la presión que generamos se pierde por el otro. De ahí que el fontanero Emilio Monagas…",
-      "link": "https://www.genbeta.com/actualidad/emilio-monagas-fontanero-para-desatascar-fregadero-casa-hay-que-usar-tipico-chupon-cinta-americana",
-      "published": "2026-12-19T19:01:08Z",
-      "source": "Genbeta",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/579192/fontanero/1024_2000.jpeg"
-    },
-    {
-      "id": "2da12ff99e579ea6",
-      "title": "Why you should never buy a video doorbell without two-factor authentication",
-      "summary": "It's a must for protecting your sensitive footage.",
-      "link": "https://www.engadget.com/2345271/why-never-buy-video-doorbell-without-two-factor-authentication",
-      "published": "2026-12-19T19:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/why-you-should-never-buy-a-video-doorbell-without-two-factor-authentication/l-intro-1796839625.jpg"
-    },
-    {
-      "id": "605b0c1469e16adb",
-      "title": "These Android apps can stop video playback when you accidentally fall asleep",
-      "summary": "Drifted off mid-video and woke up to a dead battery? See how Android apps like SleepGuard and StillAsleep pause playback when you fall asleep.",
-      "link": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep",
-      "published": "2026-12-19T18:45:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/these-android-apps-can-stop-video-playback-when-you-accidentally-fall-asleep/l-intro-1796922481.jpg"
-    },
-    {
-      "id": "1ed02559cd4f6848",
-      "title": "Es uno de los videojuegos más importantes de todos los tiempos, y es imposible de jugar hoy por culpa de un laberinto de licencias",
-      "summary": "El videojuego que fijó las reglas de la estrategia en tiempo real lleva el nombre de una de las franquicias más rentables del momento (con 'Dune: Parte tres' llegando a los cines este 18 de diciembre). Esa es la auténtica razón de que sea literalmente inencontrable: no puedes comprarlo en ninguna tienda. 'Dune II',…",
-      "link": "https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias",
-      "published": "2026-12-19T18:31:09Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/c66caf/dune2/1024_2000.jpeg"
     }
   ]
 }

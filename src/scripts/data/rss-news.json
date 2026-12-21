@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-21T05:47:36.372556Z",
+  "generatedAt": "2026-12-21T15:34:32.217013Z",
   "count": 12,
   "items": [
     {
-      "id": "07e44abd1b4fe77c",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "published": "2026-12-21T02:03:04Z",
+      "id": "c9ea10ac2aefcd92",
+      "title": "Francia cobrará 1,07 euros por pasajero en el aeropuerto de París-Charles de Gaulle para pagar su nuevo tren exprés",
+      "summary": "Volar desde o hacia el aeropuerto París-Charles de Gaulle costará un poco más a partir del 1 de abril de 2027. Francia cobrará 1,07 euros por cada pasajero que embarque o desembarque allí para costear el CDG Express, el tren directo que unirá el aeropuerto con el centro de París. El importe lo fija una orden…",
+      "link": "https://www.xataka.com/movilidad/francia-cobrara-1-07-euros-pasajero-aeropuerto-paris-charles-gaulle-para-pagar-su-nuevo-tren-expres",
+      "published": "2026-12-21T15:31:13Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/431a8b/large_cdg_terminal2_e_hall_k_plan_351d0f4634/1024_2000.jpeg"
+    },
+    {
+      "id": "5cb29640b0f898aa",
+      "title": "Silvia Severino, psicóloga: “Mantener contacto con una persona con la que tienes un vínculo emocional intermitente es como emborracharse para calmar el dolor emocional”",
+      "summary": "Un sencillo “Hola, ¿qué tal?” a una expareja o a alguien que entra y sale de nuestra vida puede activar situaciones conocidas. Para Silvia Severino, psicóloga , este alivio que nos da volver a comunicarnos con esta persona puede ser menor que el malestar posterior. En este vídeo , explica que, en un vínculo emocional…",
+      "link": "https://www.genbeta.com/protagonista/silvia-severino-psicologa-mantener-contacto-persona-que-tienes-vinculo-emocional-intermitente-como-emborracharse-para-calmar-dolor-emocional",
+      "published": "2026-12-21T15:01:13Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/2d674d/silvia-severino-psicologa/1024_2000.jpeg"
+    },
+    {
+      "id": "50cb8b93fdd07ac4",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay…",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "published": "2026-12-21T15:00:00Z",
       "source": "The Verge",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "501262fdfb90dbd1",
-      "title": "5 important Microsoft 365 security settings you should set up",
-      "summary": "Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.",
-      "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up",
-      "published": "2026-12-21T01:30:00Z",
+      "id": "21d811930e5ea7b1",
+      "title": "Suecia fuma tan poco que ha desplomado sus casos de cáncer de pulmón al mínimo. La clave es tramposa: el snus",
+      "summary": "\" Grattis Sverige \" (\"Enhorabuena, Suecia\"). Con esas palabras, Swedish Match, filial de Philip Morris, felicitó al país entero el 16 de diciembre. No es para menos: la proporción de fumadores diarios acababa de bajar del 5 %. No por nada, Suecia es el país de la Unión Europea donde menos mata el cáncer de pulmón:…",
+      "link": "https://www.xataka.com/medicina-y-salud/suecia-fuma-poco-que-ha-desplomado-sus-casos-cancer-pulmon-al-minimo-clave-tramposa-snus",
+      "published": "2026-12-21T14:57:10Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/cdfb17/width_1600/1024_2000.png"
+    },
+    {
+      "id": "8739af885dbdc9c5",
+      "title": "El 24 de diciembre vence el plazo que dio Europa para la cartera de identidad digital: la de España sigue en beta",
+      "summary": "Este jueves 24 de diciembre vence el plazo para que cada Estado de la Unión Europea ponga a disposición de sus ciudadanos al menos una cartera europea de identidad digital (EUDI Wallet). Es una aplicación móvil con la que se podrá acreditar la identidad, guardar documentos oficiales y firmar electrónicamente en…",
+      "link": "https://www.xataka.com/legislacion-y-derechos/24-diciembre-vence-plazo-que-dio-europa-para-cartera-identidad-digital-espana-sigue-beta",
+      "published": "2026-12-21T14:50:56Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/72f6b9/dni/1024_2000.jpeg"
+    },
+    {
+      "id": "448842227b27da3d",
+      "title": "En 2026 guardé mis auriculares Bluetooth en el cajón, encontré una alternativa que se adapta mejor a lo que pido",
+      "summary": "Siempre he usado auriculares Bluetooth para mi móvil, casi como un acto reflejo o inercia. Y es que, nos han conquistado por su facilidad de uso: los saco de su estuche, se emparejan solos y me olvido de los cables. No obstante, tras pasar por muchos de varias marcas, gamas y formatos — los 'Clip' me encantan— me di…",
+      "link": "https://www.xataka.com/auriculares/2026-guarde-mis-auriculares-bluetooth-cajon-encontre-alternativa-que-se-adapta-mejor-a-que-pido",
+      "published": "2026-12-21T14:48:19Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/4ce1b5/musica-hifi-smartphone-1-/1024_2000.jpeg"
+    },
+    {
+      "id": "db56ff79b2d233c1",
+      "title": "The cost of flat-screen TVs in 1998 vs. 2026",
+      "summary": "Television technology has come a long way since the '90s, even as prices have plummeted. Here's how much a flat-screen would cost you in 1998.",
+      "link": "https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost",
+      "published": "2026-12-21T14:45:00Z",
       "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/the-cost-of-flat-screen-tvs-in-1998-vs-2026/l-intro-1797019338.jpg"
     },
     {
-      "id": "9e2ab054c14cdc02",
-      "title": "This website sells Apple products you can't buy from Apple itself",
-      "summary": "AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.",
-      "link": "https://www.engadget.com/2345214/apple-unsold-products",
-      "published": "2026-12-21T01:00:00Z",
+      "id": "a1b71a945ed02d7f",
+      "title": "Antonio Piñeiro, Jefe de la Armada: “Que nadie piense que vamos a estar combatiendo en la mar la inmigración ilegal; si encontramos un cayuco, nuestra misión es salvar a la gente”",
+      "summary": "En pleno debate sobre el papel que deberían desempeñar las Fuerzas Armadas españolas en el control de la inmigración irregular, el máximo responsable de la Armada dejó una advertencia especialmente contundente en 2025. Antonio Piñeiro Sánchez , almirante jefe de Estado Mayor de la Armada (AJEMA), recordó que ,…",
+      "link": "https://www.xataka.com/magnet/antonio-pineiro-jefe-armada-que-nadie-piense-que-vamos-a-estar-combatiendo-mar-inmigracion-ilegal-encontramos-cayuco-nuestra-mision-salvar-a-gente",
+      "published": "2026-12-21T14:21:58Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/313943/lancha_l-614/1024_2000.jpeg"
+    },
+    {
+      "id": "f56fc2ac62585096",
+      "title": "Can 'always-on' USB ports drain your laptop's battery?",
+      "summary": "Many laptops have USB ports that are always delivering power, even when your machine is asleep. Here's how to stop them from draining your PC's battery.",
+      "link": "https://www.engadget.com/2345590/can-always-on-usb-ports-drain-laptop-battery",
+      "published": "2026-12-21T14:15:00Z",
       "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/can-always-on-usb-ports-drain-your-laptops-battery/l-intro-1797020738.jpg"
     },
     {
-      "id": "079eebdce5f9de45",
-      "title": "How you can give your old Apple Watch a new purpose around your home",
-      "summary": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.",
-      "link": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home",
-      "published": "2026-12-21T00:30:00Z",
-      "source": "Engadget",
+      "id": "620e38b6f67c0ed3",
+      "title": "Se ha descubierto un fallo de seguridad en el router HGU de Movistar y O2",
+      "summary": "Hace unas semanas, se descubrió una vulnerabilidad importante en un chip WiFi de Broadcom presente, entre otros equipos, en algunos modelos del router HGU de Movistar y O2. Ahora, un investigador ha detectado otro fallo en otro modelo de ese mismo router (el MitraStar GPT-2741GNAC) que permite a un atacante tomar el…",
+      "link": "https://www.xataka.com/telecomunicaciones/se-ha-descubierto-fallo-seguridad-router-hgu-movistar-o2",
+      "published": "2026-12-21T14:14:01Z",
+      "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/how-you-can-give-your-old-apple-watch-a-new-purpose-around-your-home/l-intro-1796841349.jpg"
+      "imageUrl": "https://i.blogs.es/914cab/router-hgu-o2/1024_2000.jpeg"
     },
     {
-      "id": "0dbf56a4db0cb956",
-      "title": "8 popular '90s gadgets you can still experience today",
-      "summary": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.",
-      "link": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today",
-      "published": "2026-12-21T00:15:00Z",
-      "source": "Engadget",
+      "id": "e40272bfde6dca0a",
+      "title": "Los vecinos y expertos se oponen a retirar la madera quemada en Peñas de Riglos sin tener un control",
+      "summary": "Cuando un gran incendio forestal se consigue apagar, comienza una segunda batalla que sin duda es mucho más silenciosa, como es la de decidir qué hacer con los miles de troncos calcinados que quedan en pie. En las Peñas de Riglos en Huesca, ese dilema ha generado bastante polémica tras la decisión del Gobierno de…",
+      "link": "https://www.xataka.com/ecologia-y-naturaleza/vecinos-expertos-se-oponen-a-retirar-madera-quemada-penas-riglos-tener-control",
+      "published": "2026-12-21T14:07:58Z",
+      "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/8-popular-90s-gadgets-you-can-still-experience-today/l-intro-1797271722.jpg"
+      "imageUrl": "https://i.blogs.es/390f29/bosque-quemado-/1024_2000.jpeg"
     },
     {
-      "id": "43ef012903f90f64",
-      "title": "How to back up your Android phone files to a USB flash drive",
-      "summary": "Here's where to find your photos, videos and downloads.",
-      "link": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive",
-      "published": "2026-12-21T00:00:00Z",
-      "source": "Engadget",
+      "id": "bd331f98ff9be884",
+      "title": "En 2005 Karlos Arguiñano y sus amigos compraron una ladera en el País Vasco: 20 años después es la cuna del vino",
+      "summary": "Durante años, Karlos Arguiñano y cuatro amigos de Zarautz quedaron los viernes para cenar. El cocinero tenía unas cuantas vides en su caserío y llevaba las uvas a una bodega cercana para hacer vino. Lo preparaba para consumo propio, hasta que una cosecha especialmente buena les hizo plantearse la posibilidad de…",
+      "link": "https://www.genbeta.com/actualidad/2005-karlos-arguinano-sus-amigos-compraron-ladera-pais-vasco-20-anos-despues-cuna-vino",
+      "published": "2026-12-21T14:01:19Z",
+      "source": "Genbeta",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg"
-    },
-    {
-      "id": "6ccee15420838274",
-      "title": "Which automakers are planning to use CarPlay Ultra?",
-      "summary": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
-      "link": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra",
-      "published": "2026-12-20T23:30:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg"
-    },
-    {
-      "id": "524bb7f561fb28f3",
-      "title": "Why Windows updates take so long (and how to make the next one faster)",
-      "summary": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.",
-      "link": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster",
-      "published": "2026-12-20T23:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/why-windows-updates-take-so-long-and-how-to-make-the-next-one-faster/l-intro-1797011491.jpg"
-    },
-    {
-      "id": "9e384bf9f701af1b",
-      "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
-      "summary": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
-      "link": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth",
-      "published": "2026-12-20T22:30:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg"
-    },
-    {
-      "id": "2d7094a2661135d0",
-      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
-      "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
-      "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos",
-      "published": "2026-12-20T22:00:00Z",
-      "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg"
-    },
-    {
-      "id": "14b4d3d54f5f7af7",
-      "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
-      "summary": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
-      "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service",
-      "published": "2026-12-20T21:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg"
-    },
-    {
-      "id": "00cb4a4f1229ea91",
-      "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
-      "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
-      "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list",
-      "published": "2026-12-20T20:30:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg"
+      "imageUrl": "https://i.blogs.es/be02df/karlos-arguinano/1024_2000.jpeg"
     }
   ]
 }

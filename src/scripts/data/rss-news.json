@@ -1,7 +1,107 @@
 {
-  "generatedAt": "2026-12-20T21:40:19.864023Z",
+  "generatedAt": "2026-12-21T05:47:36.372556Z",
   "count": 12,
   "items": [
+    {
+      "id": "07e44abd1b4fe77c",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "published": "2026-12-21T02:03:04Z",
+      "source": "The Verge",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "501262fdfb90dbd1",
+      "title": "5 important Microsoft 365 security settings you should set up",
+      "summary": "Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.",
+      "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up",
+      "published": "2026-12-21T01:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg"
+    },
+    {
+      "id": "9e2ab054c14cdc02",
+      "title": "This website sells Apple products you can't buy from Apple itself",
+      "summary": "AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.",
+      "link": "https://www.engadget.com/2345214/apple-unsold-products",
+      "published": "2026-12-21T01:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg"
+    },
+    {
+      "id": "079eebdce5f9de45",
+      "title": "How you can give your old Apple Watch a new purpose around your home",
+      "summary": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.",
+      "link": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home",
+      "published": "2026-12-21T00:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/how-you-can-give-your-old-apple-watch-a-new-purpose-around-your-home/l-intro-1796841349.jpg"
+    },
+    {
+      "id": "0dbf56a4db0cb956",
+      "title": "8 popular '90s gadgets you can still experience today",
+      "summary": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.",
+      "link": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today",
+      "published": "2026-12-21T00:15:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/8-popular-90s-gadgets-you-can-still-experience-today/l-intro-1797271722.jpg"
+    },
+    {
+      "id": "43ef012903f90f64",
+      "title": "How to back up your Android phone files to a USB flash drive",
+      "summary": "Here's where to find your photos, videos and downloads.",
+      "link": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive",
+      "published": "2026-12-21T00:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg"
+    },
+    {
+      "id": "6ccee15420838274",
+      "title": "Which automakers are planning to use CarPlay Ultra?",
+      "summary": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
+      "link": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra",
+      "published": "2026-12-20T23:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg"
+    },
+    {
+      "id": "524bb7f561fb28f3",
+      "title": "Why Windows updates take so long (and how to make the next one faster)",
+      "summary": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.",
+      "link": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster",
+      "published": "2026-12-20T23:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/why-windows-updates-take-so-long-and-how-to-make-the-next-one-faster/l-intro-1797011491.jpg"
+    },
+    {
+      "id": "9e384bf9f701af1b",
+      "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "summary": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
+      "link": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth",
+      "published": "2026-12-20T22:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg"
+    },
+    {
+      "id": "2d7094a2661135d0",
+      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+      "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
+      "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos",
+      "published": "2026-12-20T22:00:00Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg"
+    },
     {
       "id": "14b4d3d54f5f7af7",
       "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
@@ -21,106 +121,6 @@
       "source": "Engadget",
       "category": "Tecnología",
       "imageUrl": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg"
-    },
-    {
-      "id": "c454a001ee74f108",
-      "title": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
-      "summary": "En las últimas semanas hemos conocido varios incidentes de seguridad que han afectado a empresas que operan en España, entre ellas la plataforma de pagos Redsys . Quizás hayas recibido algún correo electrónico en el que una compañía te informa de que tus datos personales han quedado expuestos. Y aquí hay algo que…",
-      "link": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
-      "published": "2026-12-20T20:01:12Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/f69058/tramites/1024_2000.jpeg"
-    },
-    {
-      "id": "ac937e2bdf8fb4c3",
-      "title": "5 signs you need to replace your home security camera",
-      "summary": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.",
-      "link": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera",
-      "published": "2026-12-20T20:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg"
-    },
-    {
-      "id": "8f8fea99a72ee9a3",
-      "title": "5 underrated Xbox Series X features you'll want to use",
-      "summary": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.",
-      "link": "https://www.engadget.com/2345346/underrated-xbox-series-x-features",
-      "published": "2026-12-20T19:45:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg"
-    },
-    {
-      "id": "148db2469409cc1c",
-      "title": "3 cool AI features you can try on your Apple Watch",
-      "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
-      "link": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch",
-      "published": "2026-12-20T19:30:00Z",
-      "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/3-cool-ai-features-you-can-try-on-your-apple-watch/l-intro-1796926298.jpg"
-    },
-    {
-      "id": "985298859d267a94",
-      "title": "Before you replace your Wi-Fi router, do this first",
-      "summary": "Don't replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.",
-      "link": "https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first",
-      "published": "2026-12-20T19:15:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/before-you-replace-your-wi-fi-router-do-this-first/l-intro-1796921997.jpg"
-    },
-    {
-      "id": "fb03558a256cdd10",
-      "title": "Despertarse de golpe con un calambre en el gemelo es un clásico. La ciencia tiene malas noticias si tomas magnesio para evitarlo",
-      "summary": "Es algo bastante común que, cuando se está durmiendo durante la noche, de repente despertarse por un gran tirón en el gemelo. Un dolor que muchos recuerdan claramente a la mañana siguiente, puesto que es punzante e incapacitante, que nos obliga a incorporarnos para buscar alguna postura donde se alivie. Y al día…",
-      "link": "https://www.xataka.com/medicina-y-salud/despertarse-golpe-calambre-gemelo-clasico-ciencia-tiene-malas-noticias-tomas-magnesio-para-evitarlo",
-      "published": "2026-12-20T19:01:13Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/39d016/dolor-pierna/1024_2000.jpeg"
-    },
-    {
-      "id": "5d8811065cbbc238",
-      "title": "Elle Fanning se compromete con Gus Wenner: la niña prodigio de la actuación se casa con el heredero de ‘Rolling Stone’",
-      "summary": "Cuando Elle Fanning debutó en el cine en 2001, lo hizo interpretando una versión más pequeña del personaje de su hermana Dakota en ‘Yo soy Sam’. Apenas tenía tres años. Desde entonces ha trabajado con directores como Sofia Coppola y J. J. Abrams, ha protagonizado películas como ‘Maléfica’ y ha conseguido su primera…",
-      "link": "https://www.genbeta.com/actualidad/elle-fanning-se-compromete-gus-wenner-nina-prodigio-actuacion-se-casa-heredero-rolling-stone",
-      "published": "2026-12-20T19:01:13Z",
-      "source": "Genbeta",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/cbc63e/elle-fanning/1024_2000.jpeg"
-    },
-    {
-      "id": "e608ded7000bf6e8",
-      "title": "How to hide your notification previews on Mac",
-      "summary": "If you're sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.",
-      "link": "https://www.engadget.com/2345364/hide-notification-previews-on-mac",
-      "published": "2026-12-20T19:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/how-to-hide-your-notification-previews-on-mac/l-intro-1796918757.jpg"
-    },
-    {
-      "id": "95bd28cd61c06fae",
-      "title": "This common mistake could be eating gigabytes of your MacBook's storage",
-      "summary": "Clear up some space by checking a storage category you might've overlooked.",
-      "link": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage",
-      "published": "2026-12-20T18:45:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg"
-    },
-    {
-      "id": "02b69632335a1bff",
-      "title": "Qué diablos hacía un plato romano de hace casi 2.000 años en una tumba japonesa del siglo V",
-      "summary": "Lo que ves sobre estas líneas parece un bonito, funcional y duradero plato de Duralex (amor eterno), pero no tiene nada que ver con la mítica vajilla de la empresa francesa y sí con los romanos. Y sin embargo, no lo han encontrado en un yacimiento ubicado en la vasta extensión que un día fue el Imperio Romano.…",
-      "link": "https://www.xataka.com/magnet/que-diablos-plato-romano-hace-casi-2-000-anos-tumba-japonesa-siglo-v",
-      "published": "2026-12-20T18:31:10Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/64e7d0/platooo/1024_2000.jpeg"
     }
   ]
 }

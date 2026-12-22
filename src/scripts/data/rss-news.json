@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-22T00:42:09.709290Z",
+  "generatedAt": "2026-12-22T14:11:10.550805Z",
   "count": 12,
   "items": [
     {
-      "id": "801ab6d441897469",
-      "title": "Improve your Apple TV 4K experience by doing these simple things",
-      "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.",
-      "link": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things",
-      "published": "2026-12-22T00:30:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/improve-your-apple-tv-4k-experience-by-doing-these-simple-things/l-intro-1797346433.jpg"
-    },
-    {
-      "id": "b795e0ae2503d10e",
-      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
-      "summary": "For making plans via AI assistants, rather than actually talking to people you know.",
-      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
-      "published": "2026-12-21T23:50:55Z",
-      "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg"
-    },
-    {
-      "id": "e9e7fd44834b7016",
-      "title": "Why the difference between Ethernet cable types and categories matter",
-      "summary": "You may be surprised to find different types and categories of Ethernet cables. Understanding each means going beneath the surface of these cables.",
-      "link": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained",
-      "published": "2026-12-21T23:30:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/why-the-difference-between-ethernet-cable-types-and-categories-matter/l-intro-1797291028.jpg"
-    },
-    {
-      "id": "6800cfd24f2041da",
-      "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
-      "summary": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
-      "link": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
-      "published": "2026-12-21T23:14:35Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/apple-fixes-possible-security-flaws-in-the-latest-os-updates/l-intro-1797894469.jpg"
-    },
-    {
-      "id": "aa140ca0ac26bc4a",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "published": "2026-12-21T23:05:26Z",
-      "source": "The Verge",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "74ddbe767617f04f",
-      "title": "Samsung unveils 2027 soundbar lineup ahead of CES",
-      "summary": "Samsung's HW-Q1000J will adds \"ground-level effects\" like footsteps and impacts to the audio field.",
-      "link": "https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces",
-      "published": "2026-12-21T23:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/l-intro-1797882895.jpg"
-    },
-    {
-      "id": "8e9a121d2cb8f843",
-      "title": "Congress approves warrantless surveillance — but swears change is coming",
-      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early…",
-      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-      "published": "2026-12-21T22:37:01Z",
+      "id": "e88e12d069ac702f",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and…",
+      "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "published": "2026-12-22T14:09:36Z",
       "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "a51548b8697b2696",
-      "title": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
-      "summary": "Un buen día decidí borrar todas las conversaciones que había mantenido con Claude , el asistente de inteligencia artificial de Anthropic. Pensé que, al eliminar el historial, dejaría atrás todo aquello de lo que habíamos hablado y que nuestra próxima conversación sería como la primera. Pero cuando volví a utilizarlo,…",
-      "link": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
-      "published": "2026-12-21T22:01:11Z",
+      "id": "551223776102879e",
+      "title": "Joan Manuel Serrat, cantautor (82 años): «Mi madre trabajaba como una mula en eso que oficialmente se documenta como sus labores»",
+      "summary": "Por las tardes, mientras escuchaba las radionovelas, Ángeles Teresa confeccionaba pijamas para complementar el sueldo de su marido. Era natural de Belchite, Zaragoza, aunque vivía con su familia en el barrio barcelonés del Poble Sec. Allí creció Joan Manuel Serrat, que recuerda a su madre como una mujer alegre a la…",
+      "link": "https://www.genbeta.com/actualidad/joan-manuel-serrat-cantautor-82-anos-mi-madre-trabajaba-como-mula-eso-que-oficialmente-se-documenta-como-sus-labores",
+      "published": "2026-12-22T14:01:15Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/e1e281/joan-manuel-serrat/1024_2000.jpeg"
+    },
+    {
+      "id": "f3603a6ab4b72a27",
+      "title": "How to protect your devices before a power outage",
+      "summary": "Power surges and outages can cause costly damage to your electronics, but these simple precautions can protect your gadgets from serious harm.",
+      "link": "https://www.engadget.com/2347188/protect-your-devices-before-power-outage",
+      "published": "2026-12-22T13:45:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/how-to-protect-your-devices-before-a-power-outage/l-intro-1797363209.jpg"
+    },
+    {
+      "id": "2167129a8f636852",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that…",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published": "2026-12-22T13:27:18Z",
+      "source": "The Verge",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "b680d2ffa725ba95",
+      "title": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
+      "summary": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento. MiniMax y DeepSeek son los últimos ejemplos, según cuenta el medio South China Morning Post. Esta decisión coincide…",
+      "link": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
+      "published": "2026-12-22T13:16:27Z",
       "source": "Xataka",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/a94b17/chatbots-ia-portada/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/501c37/original/1024_2000.jpeg"
     },
     {
-      "id": "dce3c12c9b39a129",
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
-      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "published": "2026-12-21T21:42:20Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "9259c76d31a31b24",
-      "title": "Epic Games bans the use of its game code and content for AI training",
-      "summary": "But the company's still using AI to make its own stuff.",
-      "link": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training",
-      "published": "2026-12-21T21:33:20Z",
-      "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/l-intro-1797888001.jpg"
-    },
-    {
-      "id": "ac2a9e38efb318f5",
-      "title": "How the RAM crisis is destroying budget-friendly tech",
-      "summary": "The days of the cheap Android smartphone are coming to an end.",
-      "link": "https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech",
-      "published": "2026-12-21T21:00:00Z",
+      "id": "cd7c6199b6030a5a",
+      "title": "What is the meaning of TFW on your iPhone's status bar?",
+      "summary": "Wondering what that 'TFW' icon means in your phone's status bar? It has something to do with your network carrier, and it's nothing to worry about.",
+      "link": "https://www.engadget.com/2347151/iphone-status-bar-tfw-explained",
+      "published": "2026-12-22T13:15:00Z",
       "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/how-the-ram-crisis-is-destroying-budget-friendly-tech/l-intro-1797282527.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/what-is-the-meaning-of-tfw-on-your-iphones-status-bar/l-intro-1797359454.jpg"
     },
     {
-      "id": "bb9753572b722e64",
-      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars…",
-      "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-      "published": "2026-12-21T20:50:41Z",
+      "id": "b2cc23a48d7bd792",
+      "title": "Xbox is down, stopping users from signing in and playing games",
+      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox's most…",
+      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "published": "2026-12-22T13:07:33Z",
       "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "ae4f869c57909c2a",
+      "title": "Lucía (27 años) vive en un aldea casi desierta en Galicia: \"Para mí, la compra del mes ronda los 50 euros, porque entre el huerto y la recolección gasto muy poco\"",
+      "summary": "Antes de mudarse a Galicia, Lucía había tenido una tienda de artesanía en internet, había trabajado por las noches en discotecas e incluso se había ganado la vida como música callejera en Madrid. A los 27 años, según recoge El Español , su mayor gasto mensual eran los 150 euros que destinaba a sus animales. En el…",
+      "link": "https://www.genbeta.com/actualidad/lucia-27-anos-vive-aldea-casi-desierta-galicia-para-mi-compra-mes-ronda-50-euros-porque-huerto-recoleccion-gasto-muy-poco",
+      "published": "2026-12-22T13:01:16Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/02499f/lucia-galicia/1024_2000.jpeg"
+    },
+    {
+      "id": "42988aaff1397712",
+      "title": "Hasta noviembre de 2026 ha habido en España casi tantas notificaciones de brechas de datos como en los cuatro últimos años… juntos",
+      "summary": "Diciembre está siendo un mes de muchos avisos de ciberataques en España. Redsys, que procesa pagos para los bancos,  ha reconocido  uno ocurrido a finales de noviembre,  Renfe  y  GLS  han confirmado robos de datos y la DGT  ha limitado  sus servicios en internet. Las cifras oficiales muestran que el problema venía…",
+      "link": "https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos",
+      "published": "2026-12-22T13:00:00Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/695da0/brechas-de-seguridad/1024_2000.jpeg"
+    },
+    {
+      "id": "49736c2e384e4d65",
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]",
+      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "published": "2026-12-22T13:00:00Z",
+      "source": "The Verge",
+      "category": "Desarrollo",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "59690c69bf44d833",
+      "title": "Chinese companies showed us that smartphones don't have to fold to be interesting",
+      "summary": "Who cares about a phone that folds when one has a robot arm?",
+      "link": "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting",
+      "published": "2026-12-22T13:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": ""
+    },
+    {
+      "id": "b34f18bb3cad0da0",
+      "title": "Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night",
+      "summary": "Just don't toss out your regular buds, because these things aren't great for playing normal tunes.",
+      "link": "https://www.engadget.com/2353180/ozlo-sleepbuds-2-review",
+      "published": "2026-12-22T13:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/ozlo-sleepbuds-2-review-possibly-the-most-comfortable-way-to-wear-headphones-at-night/l-intro-1797884032.jpg"
     }
   ]
 }

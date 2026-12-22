@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-20T12:27:05.660676Z",
+  "generatedAt": "2026-12-22T00:42:11.558756Z",
   "count": 12,
   "items": [
+    {
+      "id": "04MpTEsSTHE",
+      "title": "Did Anthropic just kill Rust?",
+      "channelTitle": "Fireship",
+      "published": "2026-12-21T20:12:46Z",
+      "category": "Dev",
+      "thumbnailUrl": "https://i.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=04MpTEsSTHE"
+    },
     {
       "id": "nwmgJCfwkFQ",
       "title": "How to see your TikTok traffic sources in Metricool",
@@ -100,15 +109,6 @@
       "category": "Dev",
       "thumbnailUrl": "https://i.ytimg.com/vi/UiZvk0CbId4/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=UiZvk0CbId4"
-    },
-    {
-      "id": "cRoXaKbZNEc",
-      "title": "How to organize your social media content with tags",
-      "channelTitle": "Metricool",
-      "published": "2026-12-09T11:00:26Z",
-      "category": "Marketing",
-      "thumbnailUrl": "https://i.ytimg.com/vi/cRoXaKbZNEc/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=cRoXaKbZNEc"
     }
   ]
 }

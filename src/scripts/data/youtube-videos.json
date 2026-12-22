@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-22T00:42:11.558756Z",
+  "generatedAt": "2026-12-22T23:12:30.138087Z",
   "count": 12,
   "items": [
+    {
+      "id": "aPqG5OIbiJo",
+      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "channelTitle": "Fireship",
+      "published": "2026-12-22T20:12:56Z",
+      "category": "Dev",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+    },
+    {
+      "id": "99YOcaYtlNg",
+      "title": "Jugando con GPT 6.3 Astra",
+      "channelTitle": "Dot CSV Lab",
+      "published": "2026-12-22T17:15:31Z",
+      "category": "IA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/99YOcaYtlNg/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=99YOcaYtlNg"
+    },
     {
       "id": "04MpTEsSTHE",
       "title": "Did Anthropic just kill Rust?",
@@ -91,24 +109,6 @@
       "category": "Marketing",
       "thumbnailUrl": "https://i.ytimg.com/vi/TY2BL7nIZmU/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=TY2BL7nIZmU"
-    },
-    {
-      "id": "JQ9DVTD6fGw",
-      "title": "The company that guards your secrets just lost its own...",
-      "channelTitle": "Fireship",
-      "published": "2026-12-11T18:08:20Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/JQ9DVTD6fGw/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=JQ9DVTD6fGw"
-    },
-    {
-      "id": "UiZvk0CbId4",
-      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
-      "channelTitle": "Fireship",
-      "published": "2026-12-09T22:22:11Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/UiZvk0CbId4/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=UiZvk0CbId4"
     }
   ]
 }

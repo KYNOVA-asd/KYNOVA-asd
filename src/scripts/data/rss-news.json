@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-22T14:11:10.550805Z",
+  "generatedAt": "2026-12-22T23:12:29.457363Z",
   "count": 12,
   "items": [
     {
-      "id": "e88e12d069ac702f",
-      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and…",
-      "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-      "published": "2026-12-22T14:09:36Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "551223776102879e",
-      "title": "Joan Manuel Serrat, cantautor (82 años): «Mi madre trabajaba como una mula en eso que oficialmente se documenta como sus labores»",
-      "summary": "Por las tardes, mientras escuchaba las radionovelas, Ángeles Teresa confeccionaba pijamas para complementar el sueldo de su marido. Era natural de Belchite, Zaragoza, aunque vivía con su familia en el barrio barcelonés del Poble Sec. Allí creció Joan Manuel Serrat, que recuerda a su madre como una mujer alegre a la…",
-      "link": "https://www.genbeta.com/actualidad/joan-manuel-serrat-cantautor-82-anos-mi-madre-trabajaba-como-mula-eso-que-oficialmente-se-documenta-como-sus-labores",
-      "published": "2026-12-22T14:01:15Z",
-      "source": "Genbeta",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/e1e281/joan-manuel-serrat/1024_2000.jpeg"
-    },
-    {
-      "id": "f3603a6ab4b72a27",
-      "title": "How to protect your devices before a power outage",
-      "summary": "Power surges and outages can cause costly damage to your electronics, but these simple precautions can protect your gadgets from serious harm.",
-      "link": "https://www.engadget.com/2347188/protect-your-devices-before-power-outage",
-      "published": "2026-12-22T13:45:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/how-to-protect-your-devices-before-a-power-outage/l-intro-1797363209.jpg"
-    },
-    {
-      "id": "2167129a8f636852",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that…",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "published": "2026-12-22T13:27:18Z",
+      "id": "b3ec849ea60b66db",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "published": "2026-12-22T22:54:35Z",
       "source": "The Verge",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "b680d2ffa725ba95",
-      "title": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
-      "summary": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento. MiniMax y DeepSeek son los últimos ejemplos, según cuenta el medio South China Morning Post. Esta decisión coincide…",
-      "link": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
-      "published": "2026-12-22T13:16:27Z",
+      "id": "2c94aec8da0a32d6",
+      "title": "What happens to your data when two tech companies merge?",
+      "summary": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
+      "link": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data",
+      "published": "2026-12-22T21:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/what-happens-to-your-data-when-two-tech-companies-merge/l-intro-1796830782.jpg"
+    },
+    {
+      "id": "6de1be6f5aeb93b6",
+      "title": "SpaceX lo ha conseguido: Starship recupera sus dos etapas en un mismo vuelo y abre una nueva era espacial",
+      "summary": "¡Ahora sí, SpaceX ha hecho historia! El vuelo 16 de Starship ha completado con éxito sus tres puntos clave: recuperar el propulsor, desplegar los 24 satélites V3 de Starlink que llevaba a bordo y recuperar también la nave. La primera etapa, el Super Heavy, se había recuperado en varios vuelos anteriores. La segunda,…",
+      "link": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
+      "published": "2026-12-22T19:54:00Z",
       "source": "Xataka",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/501c37/original/1024_2000.jpeg"
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/929c76/exito-vuelo-16-starship/1024_2000.jpeg"
     },
     {
-      "id": "cd7c6199b6030a5a",
-      "title": "What is the meaning of TFW on your iPhone's status bar?",
-      "summary": "Wondering what that 'TFW' icon means in your phone's status bar? It has something to do with your network carrier, and it's nothing to worry about.",
-      "link": "https://www.engadget.com/2347151/iphone-status-bar-tfw-explained",
-      "published": "2026-12-22T13:15:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/what-is-the-meaning-of-tfw-on-your-iphones-status-bar/l-intro-1797359454.jpg"
+      "id": "649f4c9ce0404bf6",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "published": "2026-12-22T19:43:10Z",
+      "source": "The Verge",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "b2cc23a48d7bd792",
-      "title": "Xbox is down, stopping users from signing in and playing games",
-      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox's most…",
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble…",
       "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "published": "2026-12-22T13:07:33Z",
+      "published": "2026-12-22T19:33:44Z",
       "source": "The Verge",
       "category": "Tecnología",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "ae4f869c57909c2a",
-      "title": "Lucía (27 años) vive en un aldea casi desierta en Galicia: \"Para mí, la compra del mes ronda los 50 euros, porque entre el huerto y la recolección gasto muy poco\"",
-      "summary": "Antes de mudarse a Galicia, Lucía había tenido una tienda de artesanía en internet, había trabajado por las noches en discotecas e incluso se había ganado la vida como música callejera en Madrid. A los 27 años, según recoge El Español , su mayor gasto mensual eran los 150 euros que destinaba a sus animales. En el…",
-      "link": "https://www.genbeta.com/actualidad/lucia-27-anos-vive-aldea-casi-desierta-galicia-para-mi-compra-mes-ronda-50-euros-porque-huerto-recoleccion-gasto-muy-poco",
-      "published": "2026-12-22T13:01:16Z",
-      "source": "Genbeta",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/02499f/lucia-galicia/1024_2000.jpeg"
-    },
-    {
-      "id": "42988aaff1397712",
-      "title": "Hasta noviembre de 2026 ha habido en España casi tantas notificaciones de brechas de datos como en los cuatro últimos años… juntos",
-      "summary": "Diciembre está siendo un mes de muchos avisos de ciberataques en España. Redsys, que procesa pagos para los bancos,  ha reconocido  uno ocurrido a finales de noviembre,  Renfe  y  GLS  han confirmado robos de datos y la DGT  ha limitado  sus servicios en internet. Las cifras oficiales muestran que el problema venía…",
-      "link": "https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos",
-      "published": "2026-12-22T13:00:00Z",
+      "id": "46bce2c9a0db55c8",
+      "title": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba escondido a plena vista en el ecuador",
+      "summary": "Durante mucho tiempo hemos estado buscando agua en Marte, mirando casi siempre hacia sus polos. Sin embargo, el verdadero salvavidas para las futuras misiones tripuladas podría estar mucho más cerca del ecuador, escondido a plena vista, puesto que un reciente estudio identificó en esta zona 29 posibles glaciares…",
+      "link": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
+      "published": "2026-12-22T19:01:12Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/695da0/brechas-de-seguridad/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/66f381/crater-marte/1024_2000.jpeg"
     },
     {
-      "id": "49736c2e384e4d65",
-      "title": "The Arc browser is dead. It’s also everywhere",
-      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]",
-      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-      "published": "2026-12-22T13:00:00Z",
+      "id": "ec41997e3f292158",
+      "title": "Los jubilados cambian Santa Pola por la isla habitada más pequeña de España: en invierno viven 50 vecinos dentro de una muralla, se fundó en 1770 y su mar fue la primera reserva…",
+      "summary": "Desde el puerto de Santa Pola salen los barcos hacia esta isla. Una vez en ella, solo hay que caminar para llegar a sus diferentes calas y callejas del amurallado pueblo. Como muchos lugares de la costa mediterránea , es una buena opción para hacer una escapada en cualquier época del año, incluso en invierno.…",
+      "link": "https://www.genbeta.com/espana/jubilados-cambian-santa-pola-isla-habitada-pequena-espana-invierno-viven-50-vecinos-dentro-muralla-se-fundo-1770-su-mar-fue-primera-reserva-marina-pais",
+      "published": "2026-12-22T19:01:12Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/7b8009/tabarca-desde-el-aire/1024_2000.jpeg"
+    },
+    {
+      "id": "b81196288a2a3fb1",
+      "title": "How iOS 27's performance compares to iOS 26",
+      "summary": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
+      "link": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison",
+      "published": "2026-12-22T19:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg"
+    },
+    {
+      "id": "6ae549f07a1841b2",
+      "title": "Is the Fitbit Inspire 3 still worth buying in 2026?",
+      "summary": "You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it's still worth it depends on your fitness needs.",
+      "link": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026",
+      "published": "2026-12-22T18:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg"
+    },
+    {
+      "id": "d44d065cf4172604",
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year […]",
+      "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "published": "2026-12-22T17:49:44Z",
       "source": "The Verge",
-      "category": "Desarrollo",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "59690c69bf44d833",
-      "title": "Chinese companies showed us that smartphones don't have to fold to be interesting",
-      "summary": "Who cares about a phone that folds when one has a robot arm?",
-      "link": "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting",
-      "published": "2026-12-22T13:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": ""
+      "id": "40ea45fe38be8fd5",
+      "title": "Me aterra que la IA haya empezado a “enshitificarse”",
+      "summary": "Cuando Anthropic lanzó Claude Opus 5.5 , me flipó muy fuerte. Hacía cosas impresionantes a una velocidad relativamente alta para ser un modelo que piensa tanto, sobre todo comparado con Opus 4.8, cuya verborrea no había por dónde cogerla. No fui el único: a los pocos días, todo el mundo estaba flipando con Opus 5.5 ,…",
+      "link": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
+      "published": "2026-12-22T17:45:14Z",
+      "source": "Xataka",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://i.blogs.es/945eb2/xataka-opinion-ia-enshitificarse-robot-vacio/1024_2000.jpeg"
     },
     {
-      "id": "b34f18bb3cad0da0",
-      "title": "Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night",
-      "summary": "Just don't toss out your regular buds, because these things aren't great for playing normal tunes.",
-      "link": "https://www.engadget.com/2353180/ozlo-sleepbuds-2-review",
-      "published": "2026-12-22T13:00:00Z",
+      "id": "d5beebe9dbdd833c",
+      "title": "Thin laptops are great, but there are a few drawbacks to consider before buying",
+      "summary": "Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",
+      "link": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying",
+      "published": "2026-12-22T17:45:00Z",
       "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/ozlo-sleepbuds-2-review-possibly-the-most-comfortable-way-to-wear-headphones-at-night/l-intro-1797884032.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/thin-laptops-are-great-but-there-are-a-few-drawbacks-to-consider-before-buying/l-intro-1797339730.jpg"
     }
   ]
 }

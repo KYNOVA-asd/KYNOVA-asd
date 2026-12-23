@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-22T23:12:29.457363Z",
+  "generatedAt": "2026-12-23T13:55:44.615098Z",
   "count": 12,
   "items": [
     {
-      "id": "b3ec849ea60b66db",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "published": "2026-12-22T22:54:35Z",
-      "source": "The Verge",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "2c94aec8da0a32d6",
-      "title": "What happens to your data when two tech companies merge?",
-      "summary": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
-      "link": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data",
-      "published": "2026-12-22T21:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/what-happens-to-your-data-when-two-tech-companies-merge/l-intro-1796830782.jpg"
-    },
-    {
-      "id": "6de1be6f5aeb93b6",
-      "title": "SpaceX lo ha conseguido: Starship recupera sus dos etapas en un mismo vuelo y abre una nueva era espacial",
-      "summary": "¡Ahora sí, SpaceX ha hecho historia! El vuelo 16 de Starship ha completado con éxito sus tres puntos clave: recuperar el propulsor, desplegar los 24 satélites V3 de Starlink que llevaba a bordo y recuperar también la nave. La primera etapa, el Super Heavy, se había recuperado en varios vuelos anteriores. La segunda,…",
-      "link": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
-      "published": "2026-12-22T19:54:00Z",
+      "id": "e6c1b79f064f32b0",
+      "title": "Apple ha corregido un fallo en las copias de seguridad del iPhone. Cree que pudo usarse en un ataque \"extremadamente sofisticado\"",
+      "summary": "Diciembre está dejando una sensación de inseguridad digital difícil de ignorar. En pocas semanas, un ciberataque a  Redsys , expuso los datos de unas 500.000 tarjetas. Después, llegaron las incidencias de seguridad  en Renfe  y la DGT tuvo que  limitar sus servicios  en internet. En medio de ese clima de…",
+      "link": "https://www.xataka.com/seguridad/apple-ha-corregido-fallo-copias-seguridad-iphone-cree-que-pudo-usarse-ataque-extremadamente-sofisticado",
+      "published": "2026-12-23T13:30:37Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/929c76/exito-vuelo-16-starship/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/548914/bangyu-wang-bkmn3w0ibbq-unsplash/1024_2000.jpeg"
     },
     {
-      "id": "649f4c9ce0404bf6",
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the…",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "published": "2026-12-22T19:43:10Z",
-      "source": "The Verge",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "b2cc23a48d7bd792",
-      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-      "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble…",
-      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "published": "2026-12-22T19:33:44Z",
+      "id": "59cb0a8965e8d360",
+      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and cut corners…",
+      "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "published": "2026-12-23T13:30:00Z",
       "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "46bce2c9a0db55c8",
-      "title": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba escondido a plena vista en el ecuador",
-      "summary": "Durante mucho tiempo hemos estado buscando agua en Marte, mirando casi siempre hacia sus polos. Sin embargo, el verdadero salvavidas para las futuras misiones tripuladas podría estar mucho más cerca del ecuador, escondido a plena vista, puesto que un reciente estudio identificó en esta zona 29 posibles glaciares…",
-      "link": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
-      "published": "2026-12-22T19:01:12Z",
+      "id": "3b3878215eca7d30",
+      "title": "El milagro que nadie esperaba: cómo Clint Eastwood pasó del cine de serie B a clásicos aclamados por la crítica",
+      "summary": "Cuando se estrenó 'Harry el Sucio', Roger Ebert escribió que la posición moral de la película era fascista , y es una cantinela con la que esta excelente saga de thrillers protagonizados por Clint Eastwood ha cargado siempre. Hoy, en la semana de su muerte , nadie es capaz de negar que Eastwood es uno de los…",
+      "link": "https://www.xataka.com/cine-y-tv/milagro-que-nadie-esperaba-como-clint-eastwood-paso-cine-serie-b-a-clasicos-aclamados-critica",
+      "published": "2026-12-23T13:00:31Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/66f381/crater-marte/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/3a0c01/mv5bntq2ntkxmzeznf5bml5banbnxkftztgwnzmzmjm2mdi-._v1_/1024_2000.jpeg"
     },
     {
-      "id": "ec41997e3f292158",
-      "title": "Los jubilados cambian Santa Pola por la isla habitada más pequeña de España: en invierno viven 50 vecinos dentro de una muralla, se fundó en 1770 y su mar fue la primera reserva…",
-      "summary": "Desde el puerto de Santa Pola salen los barcos hacia esta isla. Una vez en ella, solo hay que caminar para llegar a sus diferentes calas y callejas del amurallado pueblo. Como muchos lugares de la costa mediterránea , es una buena opción para hacer una escapada en cualquier época del año, incluso en invierno.…",
-      "link": "https://www.genbeta.com/espana/jubilados-cambian-santa-pola-isla-habitada-pequena-espana-invierno-viven-50-vecinos-dentro-muralla-se-fundo-1770-su-mar-fue-primera-reserva-marina-pais",
-      "published": "2026-12-22T19:01:12Z",
+      "id": "f32f1144308a2b07",
+      "title": "Arturo Pérez-Reverte (74 años), sobre el control de los datos: \"Lo grave es que saben qué vas a hacer en el futuro, por qué vas a votar. Lo saben\"",
+      "summary": "A Arturo Pérez-Reverte le preocupa que las plataformas digitales sepan incluso en qué momento del día se pone a ver los vídeos de Jordi Wild. Durante su tercera visita a The Wild Project , en noviembre de 2025, el escritor utilizó sus propios hábitos de consumo para explicar hasta dónde cree que ha llegado el…",
+      "link": "https://www.genbeta.com/actualidad/arturo-perez-reverte-74-anos-control-datos-grave-que-saben-que-vas-a-hacer-futuro-que-vas-a-votar-saben",
+      "published": "2026-12-23T13:00:31Z",
       "source": "Genbeta",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/7b8009/tabarca-desde-el-aire/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/052b8c/arturo-perez-reverte/1024_2000.jpeg"
     },
     {
-      "id": "b81196288a2a3fb1",
-      "title": "How iOS 27's performance compares to iOS 26",
-      "summary": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
-      "link": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison",
-      "published": "2026-12-22T19:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg"
-    },
-    {
-      "id": "6ae549f07a1841b2",
-      "title": "Is the Fitbit Inspire 3 still worth buying in 2026?",
-      "summary": "You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it's still worth it depends on your fitness needs.",
-      "link": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026",
-      "published": "2026-12-22T18:00:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg"
-    },
-    {
-      "id": "d44d065cf4172604",
-      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-      "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year […]",
-      "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-      "published": "2026-12-22T17:49:44Z",
+      "id": "dd29c0e1b5bd88c9",
+      "title": "The year wearables got creepy",
+      "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses -…",
+      "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+      "published": "2026-12-23T13:00:00Z",
       "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/WEARABLES.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "40ea45fe38be8fd5",
-      "title": "Me aterra que la IA haya empezado a “enshitificarse”",
-      "summary": "Cuando Anthropic lanzó Claude Opus 5.5 , me flipó muy fuerte. Hacía cosas impresionantes a una velocidad relativamente alta para ser un modelo que piensa tanto, sobre todo comparado con Opus 4.8, cuya verborrea no había por dónde cogerla. No fui el único: a los pocos días, todo el mundo estaba flipando con Opus 5.5 ,…",
-      "link": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
-      "published": "2026-12-22T17:45:14Z",
+      "id": "6e07188ea518b7e5",
+      "title": "Andreas Hofer, arquitecto: “Tenemos las herramientas y el suelo para transformar la periferia en zonas habitables”",
+      "summary": "Andreas Hofer (Lucerna, Suiza) es arquitecto, especialista en vivienda cooperativa y director de la Exposición Internacional de Construcción de la Región de Stuttgart ( IBA´27 ). También una de las mentes europeas que lleva tiempo reflexionando sobre desarrollo urbano, vivienda y cómo transformar metrópolis…",
+      "link": "https://www.xataka.com/magnet/andreas-hofer-arquitecto-tenemos-herramientas-suelo-para-transformar-periferia-zonas-habitables",
+      "published": "2026-12-23T12:53:52Z",
       "source": "Xataka",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/945eb2/xataka-opinion-ia-enshitificarse-robot-vacio/1024_2000.jpeg"
+      "category": "Desarrollo",
+      "imageUrl": "https://i.blogs.es/d730ad/yuoinnnq/1024_2000.jpeg"
     },
     {
-      "id": "d5beebe9dbdd833c",
-      "title": "Thin laptops are great, but there are a few drawbacks to consider before buying",
-      "summary": "Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",
-      "link": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying",
-      "published": "2026-12-22T17:45:00Z",
-      "source": "Engadget",
+      "id": "74e6608c5181d998",
+      "title": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
+      "summary": "Llevamos un mes de diciembre de ciberataques que apunta a batir todos los récords (para mal). Tanto es así que, además de contaros todo lo más relevante desde Xataka, estos días hemos visto proyectos muy informativos, visuales y necesarios, como brechas.es , de Miguel Ángel Durán (@midudev), que recopila los…",
+      "link": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
+      "published": "2026-12-23T12:47:00Z",
+      "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/thin-laptops-are-great-but-there-are-a-few-drawbacks-to-consider-before-buying/l-intro-1797339730.jpg"
+      "imageUrl": "https://i.blogs.es/e8ea5e/calendario-hackviento-xataka-modificado/1024_2000.jpeg"
+    },
+    {
+      "id": "7caa49f7c8000879",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and…",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "published": "2026-12-23T12:30:00Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "556a02b1f4991156",
+      "title": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
+      "summary": "Mistral ha creado un equipo propio de investigación científica y lo ha puesto a trabajar con quienes manejan el mayor acelerador de partículas del mundo y las máquinas con las que se fabrican los chips más avanzados. Qué ha ocurrido . Mistral Discovery arranca con una docena de científicos y prevé crecer con fuerza…",
+      "link": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
+      "published": "2026-12-23T12:00:30Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/6c0c7c/solen-feyissa-5ungze6kfzo-unsplash/1024_2000.jpeg"
+    },
+    {
+      "id": "e691e0f2e606ee23",
+      "title": "Toshisuke Kanazawa (90 años), deportista japonés: “No como carne, pescado, leche ni yogur. Mis tres comidas diarias se basan en arroz integral, natto y sopa de miso”",
+      "summary": "Toshisuke Kanazawa celebró su 90 cumpleaños y al día siguiente ganó el Campeonato Japonés Máster de Culturismo en la modalidad de 85 años o más . Es su decimonoveno título nacional. Lleva 40 años utilizando el mismo tipo de alimentación. En 2024, teniendo 87 años, declaró: “Desde los 50 años, por lo general, no como…",
+      "link": "https://www.genbeta.com/protagonista/toshisuke-kanazawa-90-anos-deportista-japones-no-como-carne-pescado-leche-yogur-mis-tres-comidas-diarias-se-basan-arroz-integral-natto-sopa-miso",
+      "published": "2026-12-23T12:00:30Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/5e98a0/toshisuke-kanazawa/1024_2000.jpeg"
+    },
+    {
+      "id": "6b157c7757c3d78c",
+      "title": "No human in the loop",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is…",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "published": "2026-12-23T12:00:00Z",
+      "source": "The Verge",
+      "category": "Tecnología",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "ea2ce0c01e2b3f0b",
+      "title": "El panel OLED más grande del mundo sigue midiendo 97 pulgadas. LG promete ahora un 140% más de brillo",
+      "summary": "LG Display, la filial de LG que fabrica las pantallas que montan los televisores de la marca surcoreana y los de varias marcas más, ha anunciado que presentará en el CES 2027 su nuevo panel OLED de 97 pulgadas. La compañía  asegura  que, además de tener un tamaño impresionante, la nueva pantalla también brillará un…",
+      "link": "https://www.xataka.com/televisores/panel-oled-grande-mundo-sigue-midiendo-97-pulgadas-lg-promete-ahora-140-brillo",
+      "published": "2026-12-23T11:30:29Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/e9dffb/lg-display/1024_2000.jpeg"
     }
   ]
 }

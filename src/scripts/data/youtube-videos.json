@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-23T13:55:45.653862Z",
+  "generatedAt": "2026-12-23T23:04:00.702043Z",
   "count": 12,
   "items": [
+    {
+      "id": "ReAT37q2jks",
+      "title": "Know Your Competitors Better Than Their Own Social Media Manager with Apify",
+      "channelTitle": "Metricool",
+      "published": "2026-12-23T18:17:51Z",
+      "category": "Marketing",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ReAT37q2jks/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=ReAT37q2jks"
+    },
     {
       "id": "sxwyFRkPkAk",
       "title": "How to preview your Instagram feed in Metricool",
@@ -100,15 +109,6 @@
       "category": "IA",
       "thumbnailUrl": "https://i.ytimg.com/vi/bdr2ttnrrq8/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=bdr2ttnrrq8"
-    },
-    {
-      "id": "kQf7sUyjQ_o",
-      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
-      "channelTitle": "Fireship",
-      "published": "2026-12-14T17:44:23Z",
-      "category": "Dev",
-      "thumbnailUrl": "https://i.ytimg.com/vi/kQf7sUyjQ_o/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=kQf7sUyjQ_o"
     }
   ]
 }

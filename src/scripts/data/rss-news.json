@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-26T13:15:15.832171Z",
+  "generatedAt": "2026-12-26T21:56:19.959421Z",
   "count": 12,
   "items": [
     {
-      "id": "0d2726630b735bc9",
-      "title": "Europa ha encontrado un motivo para reconciliarse con Reino Unido: que los hijos de sus ricos estudien en Oxford más barato",
-      "summary": "El acercamiento entre Reino Unido y la Unión Europea tras años de desencuentros por el Brexit se ha encontrado con un obstáculo un tanto inesperado: el coste de cursar estudios universitarios en el país. Y es que, mientras ambos bloques han logrado avances en reuniones recientes en temas como la energía, las normas…",
-      "link": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
-      "published": "2026-12-26T13:00:37Z",
+      "id": "890f0e0916bb5f61",
+      "title": "The reason why your PlayStation 5 has so many firmware updates",
+      "summary": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.",
+      "link": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many",
+      "published": "2026-12-26T21:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/the-reason-why-your-playstation-5-has-so-many-firmware-updates/l-intro-1797872174.jpg"
+    },
+    {
+      "id": "825230e8bb9c50b6",
+      "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
+      "summary": "The price of SiriusXM has gone up since 2020, but you can still save by taking advantage of trials, snagging promotions and doing some simple negotiating.",
+      "link": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026",
+      "published": "2026-12-26T21:15:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/heres-how-much-siriusxm-cost-in-2020-vs-2026/l-intro-1797267100.jpg"
+    },
+    {
+      "id": "7d73f3a39186a1d9",
+      "title": "5 of the most valuable vintage gadgets ever sold",
+      "summary": "Some vintage tech is destined to be forgotten, but standout items can fetch many thousands of dollars from enthusiasts and collectors.",
+      "link": "https://www.engadget.com/2354316/most-valuable-vintage-gadgets",
+      "published": "2026-12-26T21:15:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/5-of-the-most-valuable-vintage-gadgets-ever-sold/l-intro-1797610780.jpg"
+    },
+    {
+      "id": "b497fa8efc37991b",
+      "title": "How Fitbits Have Changed From 2009 Vs 2026",
+      "summary": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals.",
+      "link": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026",
+      "published": "2026-12-26T21:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/how-fitbits-have-changed-from-2009-vs-2026/l-intro-1796835968.jpg"
+    },
+    {
+      "id": "b22671a1cfa3e8c7",
+      "title": "What is the most powerful handheld PC in 2026?",
+      "summary": "The most powerful handheld PC is here, but it comes with a hefty price tag. See how it compares to the PS5 Pro and whether the Steam Deck still wins.",
+      "link": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026",
+      "published": "2026-12-26T20:45:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/what-is-the-most-powerful-handheld-pc-in-2026/l-intro-1797028562.jpg"
+    },
+    {
+      "id": "f7a80c495bc7f93a",
+      "title": "The 5 coolest new iOS 27 features that came out in 2026",
+      "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
+      "link": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026",
+      "published": "2026-12-26T20:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/the-5-coolest-new-ios-27-features-that-came-out-in-2026/l-intro-1797587564.jpg"
+    },
+    {
+      "id": "4bc137bd007462d7",
+      "title": "These older iPad models are less likely to update in 2027",
+      "summary": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose.",
+      "link": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027",
+      "published": "2026-12-26T20:15:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/these-older-ipad-models-are-less-likely-to-update-in-2027/l-intro-1797621496.jpg"
+    },
+    {
+      "id": "79605244c9bf3818",
+      "title": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
+      "summary": "El 6 de junio de 1966, un grupo de investigadores del Ejército de Estados Unidos rompieron discretamente decenas de bombillas de cristal en las líneas del metro de Nueva York. Cada una de ellas contenía 175 gramos de una bacteria llamada Bacillus subtilis; es decir, 87 billones de microorganismos por bombilla. Su…",
+      "link": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
+      "published": "2026-12-26T20:00:28Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/015ab0/europa-ha-encontrado-un-motivo-para-reconciliarse-con-reino-unido-que-los-hijos-de-sus-ricos-estudien-en-oxford-mas-barato/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/400038/photo-1749250731745-c66b6ca117e9/1024_2000.jpeg"
     },
     {
-      "id": "5033ff6cca0bb966",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the…",
-      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "published": "2026-12-26T13:00:00Z",
-      "source": "The Verge",
+      "id": "0d929e5d2baaafc4",
+      "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
+      "summary": "The Read Aloud feature in Microsoft's Edge browser can make it easier to take in information, both on your computer and on your phone.",
+      "link": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud",
+      "published": "2026-12-26T20:00:00Z",
+      "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://www.engadget.com/img/gallery/microsoft-edge-has-a-built-in-feature-that-can-read-your-articles-out-loud/l-intro-1797866672.jpg"
     },
     {
-      "id": "277d405eb8be6920",
-      "title": "Olvídate de poner la calefacción a 19° para ahorrar: los expertos en climatización confirman cómo debes configurar el termostato",
-      "summary": "Si trabajas desde casa en horario de mañana y por la tarde sales de ella, podrías tener tu termostato pidiendo calor cuando esté vacía. ¿Cómo optimizar el uso de la calefacción?  A continuación te explicamos algunas recomendaciones para usarla eficientemente. Estas sugerencias vienen de Nick Barber (plataforma…",
-      "link": "https://www.genbeta.com/vivienda/olvidate-poner-calefaccion-a-19-para-ahorrar-expertos-climatizacion-confirman-como-debes-configurar-termostato",
-      "published": "2026-12-26T12:30:26Z",
-      "source": "Genbeta",
+      "id": "40c4c409dd2f41cb",
+      "title": "The risks of using old lithium-ion batteries you should know about",
+      "summary": "Batteries don't last forever.",
+      "link": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks",
+      "published": "2026-12-26T19:45:00Z",
+      "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/ee90a0/termostato/1024_2000.jpeg"
+      "imageUrl": "https://www.engadget.com/img/gallery/the-risks-of-using-old-lithium-ion-batteries-you-should-know-about/l-intro-1797701858.jpg"
     },
     {
-      "id": "2556f13ce04682c9",
-      "title": "Subirnos al nuevo Lepas L6 Súper Híbrido nos deja una cosa muy clara: sólo la Unión Europea puede frenar a la hermana de Omoda",
-      "summary": "2026 será recordado como un año clave en la expansión de Chery. El grupo chino ha puesto en la calle tantos Omoda y Jaecoo que, junto a BYD y MG, es uno de los principales causantes de que la Unión Europea haya puesto pie en pared y levantara cupos a los híbridos llegados desde el país asiático .  A esa consolidación…",
-      "link": "https://www.xataka.com/movilidad/lepas-l6-super-hibrido-opiniones-primera-toma-contacto-fotos",
-      "published": "2026-12-26T12:00:35Z",
-      "source": "Xataka",
+      "id": "cb4179de506e0345",
+      "title": "Your Roku got some nifty new features in October 2026",
+      "summary": "The update started rolling out widely this fall.",
+      "link": "https://www.engadget.com/2352662/roku-new-features-october-2026",
+      "published": "2026-12-26T19:30:00Z",
+      "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/d9bce8/img_3504/1024_2000.jpeg"
+      "imageUrl": "https://www.engadget.com/img/gallery/your-roku-got-some-nifty-new-features-in-october-2026/l-intro-1797781049.jpg"
     },
     {
-      "id": "03b2bba5100c073b",
-      "title": "Ignacio Solsona, abogado experto en pensiones: \"Para la jubilación anticipada cuenta la mili, pero no los días cotizados por cuidado de hijos\"",
-      "summary": "Imaginemos que un trabajador tiene 34 años y seis meses cotizados y quiere jubilarse dos años antes de lo que le corresponde. En principio, le faltarían seis meses de cotización para poder hacerlo. Sin embargo, si en su juventud hizo la mili durante un año, podría alcanzar el periodo mínimo exigido. Esta es una de…",
-      "link": "https://www.genbeta.com/pensiones/ignacio-solsona-abogado-experto-pensiones-para-jubilacion-anticipada-cuenta-mili-no-dias-cotizados-cuidado-hijos",
-      "published": "2026-12-26T12:00:35Z",
-      "source": "Genbeta",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/338819/ignacio-solsona/1024_2000.jpeg"
-    },
-    {
-      "id": "a1864552dfcfb50c",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC…",
-      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "published": "2026-12-26T12:00:00Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "15d98c17be8c65d5",
-      "title": "Si tu móvil es un Pixel, puede que quieras ver menos recomendaciones de Google. En pocos pasos las quitas todas",
-      "summary": "No, no nos hemos equivocado: los Pixel no tienen anuncios integrados en el SO que les pone Google, ni bloatware de terceros como ocurre con otros Android . Tampoco ves banners en sus ajustes o en apps del sistema: aquí lo que encontrarás y pueden molestar son avisos promocionales y sugerencias propias de los de…",
-      "link": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
-      "published": "2026-12-26T11:02:28Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/219a84/google-pixel-11/1024_2000.jpeg"
-    },
-    {
-      "id": "b4f7a3e521aabc29",
-      "title": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
-      "summary": "Eva Ivars, consejera delegada de la cadena de ópticas Afflelou en España y Portugal,  planteaba  desde su cuenta de LinkedIn una pregunta sobre los agentes de IA. \"¿Por qué nadie está hablando de esto? Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\", escribió la directiva. \"Estamos…",
-      "link": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
-      "published": "2026-12-26T10:00:29Z",
-      "source": "Xataka",
+      "id": "f7ffb4f3b7bd49d2",
+      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
+      "summary": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages.",
+      "link": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser",
+      "published": "2026-12-26T19:15:00Z",
+      "source": "Engadget",
       "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/bcd149/eva-ivars/1024_2000.jpeg"
-    },
-    {
-      "id": "0e0fa9ac27adeb1c",
-      "title": "Susana Olivo, ingeniera con más de 10 años de experiencia: “Las bombas de calor permiten un ahorro del 70 % frente a la calefacción tradicional”",
-      "summary": "Una alternativa al uso de una caldera de gas o de gasóleo para generar calefacción en nuestras viviendas en invierno es la aerotermia . Según comentó Susana Olivo en una entrevista cuando era responsable de producto en el área de climatización de Bosch, con este tipo de sistemas podemos ahorrar aproximadamente un 70…",
-      "link": "https://www.genbeta.com/protagonista/susana-olivo-ingeniera-10-anos-experiencia-bombas-calor-permiten-ahorro-70-frente-a-calefaccion-tradicional",
-      "published": "2026-12-26T10:00:29Z",
-      "source": "Genbeta",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/beca85/susana-olivo/1024_2000.jpeg"
-    },
-    {
-      "id": "dfbb7ea636647089",
-      "title": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
-      "summary": "Europa tiene universidades prestigiosas y grandes hallazgos (pasados y presentes) que demuestran el buen hacer de su investigación. Ahora bien, la I+D+i es una cosa y otra muy distinta que esas innovaciones se acaben convirtiendo en empresas punteras. El informe Draghi de 2024 es una losa: casi el 30% de los…",
-      "link": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
-      "published": "2026-12-26T09:00:27Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/3acf37/captura-de-pantalla-2026-12-22-a-las-8.23.00/1024_2000.jpeg"
-    },
-    {
-      "id": "689fc228fa2a0ed6",
-      "title": "La Casa Torcida de Lavenham: el hogar de 600 años que sus dueños han convertido en una atracción turística premiada",
-      "summary": "En diciembre de 2018, Alex Khalil-Martin pasó un fin de semana en Lavenham, un pueblo del condado inglés de Suffolk. Allí visitó un salón de té que le llamó particularmente la atención: tanto las ventanas como las paredes estaban torcidas. Le gustó tanto el edificio que se imaginó viviendo en él. Durante el…",
-      "link": "https://www.genbeta.com/vivienda/casa-torcida-lavenham-hogar-600-anos-que-sus-duenos-han-convertido-atraccion-turistica-premiada",
-      "published": "2026-12-26T09:00:27Z",
-      "source": "Genbeta",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/086689/casa-torcida/1024_2000.jpeg"
-    },
-    {
-      "id": "eac2bf828be34123",
-      "title": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad",
-      "summary": "Hace más o menos un año, Windows Server añadió la compatibilidad nativa con las operaciones de entrada y salida NVME. Eso es exactamente 14 años después de esta tecnología se lanzara. ¿El resultado? Se redujo el uso de CPU hasta un 47% y mejoró el rendimiento de lectura aleatoria hasta un 78%. De hecho, en ese…",
-      "link": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
-      "published": "2026-12-26T08:43:03Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/5bd5a4/nvme-drive/1024_2000.jpeg"
+      "imageUrl": "https://www.engadget.com/img/gallery/5-safari-alternatives-for-those-looking-to-ditch-apples-web-browser/l-intro-1797882552.jpg"
     }
   ]
 }

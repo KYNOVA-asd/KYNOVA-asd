@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-25T13:57:09.179505Z",
+  "generatedAt": "2026-12-27T13:27:16.705000Z",
   "count": 12,
   "items": [
+    {
+      "id": "XuiHlBM359U",
+      "title": "How to Use ChatGPT for Social Media Management",
+      "channelTitle": "Metricool",
+      "published": "2026-12-27T08:45:23Z",
+      "category": "Marketing",
+      "thumbnailUrl": "https://i.ytimg.com/vi/XuiHlBM359U/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=XuiHlBM359U"
+    },
     {
       "id": "ReAT37q2jks",
       "title": "Know Your Competitors Better Than Their Own Social Media Manager with Apify",
@@ -100,15 +109,6 @@
       "category": "Marketing",
       "thumbnailUrl": "https://i.ytimg.com/vi/0Mijuf5GwHI/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=0Mijuf5GwHI"
-    },
-    {
-      "id": "bdr2ttnrrq8",
-      "title": "¡IMPRESIONANTE SKYDIVE y GPT ASTRA 6.3! OpenAI vuelve a la carga",
-      "channelTitle": "Dot CSV Lab",
-      "published": "2026-12-15T18:37:52Z",
-      "category": "IA",
-      "thumbnailUrl": "https://i.ytimg.com/vi/bdr2ttnrrq8/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=bdr2ttnrrq8"
     }
   ]
 }

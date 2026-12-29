@@ -1,7 +1,57 @@
 {
-  "generatedAt": "2026-12-28T22:33:57.294300Z",
+  "generatedAt": "2026-12-29T07:15:37.684590Z",
   "count": 12,
   "items": [
+    {
+      "id": "687780a8267d9915",
+      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+      "summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
+      "link": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist",
+      "published": "2026-12-29T02:51:38Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg"
+    },
+    {
+      "id": "e69628c22adaa108",
+      "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+      "summary": "While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years.",
+      "link": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026",
+      "published": "2026-12-29T01:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/heres-how-much-a-cell-phone-plan-cost-in-2016-vs-2026/l-intro-1797889812.jpg"
+    },
+    {
+      "id": "56f4b62f17a121e7",
+      "title": "What actually happens when an EV runs out of battery power while you're driving?",
+      "summary": "Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.",
+      "link": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens",
+      "published": "2026-12-29T00:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/what-actually-happens-when-an-ev-runs-out-of-battery-power-while-youre-driving/l-intro-1797013897.jpg"
+    },
+    {
+      "id": "0197b1c75ffcd778",
+      "title": "What causes your phone to get hot while charging and when should you be worried?",
+      "summary": "Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.",
+      "link": "https://www.engadget.com/2354132/causes-phone-hot-while-charging",
+      "published": "2026-12-29T00:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/what-causes-your-phone-to-get-hot-while-charging-and-when-should-you-be-worried/l-intro-1797000077.jpg"
+    },
+    {
+      "id": "0efa7cc3a7e2b838",
+      "title": "What is Sleep Mode on your Fitbit and when should you use it?",
+      "summary": "Keep your screen dim when you toss and turn.",
+      "link": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit",
+      "published": "2026-12-28T23:30:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/what-is-sleep-mode-on-your-fitbit-and-when-should-you-use-it/l-intro-1797015375.jpg"
+    },
     {
       "id": "2e030e145b570323",
       "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
@@ -71,56 +121,6 @@
       "source": "Xataka",
       "category": "Tecnología",
       "imageUrl": "https://i.blogs.es/b6e979/gusano-de-arena-dune/1024_2000.jpeg"
-    },
-    {
-      "id": "9012413275abed2b",
-      "title": "The clever trick Costco and other retailers use to sell TVs",
-      "summary": "Costco's TVs look just like the ones at Walmart or Best Buy, but one small detail changes how you shop. Here's what to check before you buy.",
-      "link": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else",
-      "published": "2026-12-28T17:45:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/the-clever-trick-costco-and-other-retailers-use-to-sell-tvs/l-intro-1797285500.jpg"
-    },
-    {
-      "id": "0924ac1c22a37094",
-      "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
-      "summary": "It's as cool as it is unnecessary.",
-      "link": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate",
-      "published": "2026-12-28T17:24:27Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/l-intro-1798478495.jpg"
-    },
-    {
-      "id": "0f4cfdbe161125f0",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
-      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "published": "2026-12-28T17:16:06Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "9ea4d4f45c98eb95",
-      "title": "How to copy text from photos on your iPhone or Android",
-      "summary": "We've come a long way from having to type out text you see in a photo or video. Here's how to grab the text directly, whether you're on Android or iOS.",
-      "link": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android",
-      "published": "2026-12-28T17:15:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/how-to-copy-text-from-photos-on-your-iphone-or-android/l-intro-1797306319.jpg"
-    },
-    {
-      "id": "db0cfd762610c39c",
-      "title": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
-      "summary": "Satya Nadella, CEO de Microsoft, lleva unas semanas un tanto activo en redes y ha tenido tiempo para filosofar acerca de la IA. Hace tan solo unos días destacábamos sus palabras acerca de la proliferación de ciberataques por medio de IA , asegurando que “la barrera para lanzar ciberataques se ha desplomado”. El…",
-      "link": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
-      "published": "2026-12-28T17:00:47Z",
-      "source": "Xataka",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/5759a2/original/1024_2000.jpeg"
     }
   ]
 }

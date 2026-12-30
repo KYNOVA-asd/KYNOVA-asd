@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-29T20:01:38.906016Z",
+  "generatedAt": "2026-12-30T19:37:47.767313Z",
   "count": 12,
   "items": [
+    {
+      "id": "6UVkQfrqpro",
+      "title": "How to check your SmartLinks analytics in Metricool",
+      "channelTitle": "Metricool",
+      "published": "2026-12-30T11:00:16Z",
+      "category": "Marketing",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6UVkQfrqpro/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=6UVkQfrqpro"
+    },
     {
       "id": "XuiHlBM359U",
       "title": "How to Use ChatGPT for Social Media Management",
@@ -100,15 +109,6 @@
       "category": "Dev",
       "thumbnailUrl": "https://i.ytimg.com/vi/gDui2Yjezmo/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=gDui2Yjezmo"
-    },
-    {
-      "id": "0Mijuf5GwHI",
-      "title": "How to Create a Social Media Audit with AI (Notion + Metricool)",
-      "channelTitle": "Metricool",
-      "published": "2026-12-16T12:30:38Z",
-      "category": "Marketing",
-      "thumbnailUrl": "https://i.ytimg.com/vi/0Mijuf5GwHI/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=0Mijuf5GwHI"
     }
   ]
 }

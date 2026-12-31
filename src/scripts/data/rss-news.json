@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-31T06:34:15.201877Z",
+  "generatedAt": "2026-12-31T19:55:00.189111Z",
   "count": 12,
   "items": [
     {
-      "id": "191ab6a7681463c9",
-      "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
-      "summary": "The The Death Bets Act has been signed into law.",
-      "link": "https://www.engadget.com/2360764/trump-signs-death-bets-act",
-      "published": "2026-12-31T05:06:20Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg"
-    },
-    {
-      "id": "3c876430668def5f",
-      "title": "The TVs from CES 2027 that have been announced so far",
-      "summary": "TV makers are doubling down on Micro RGB ahead of CES 2027.",
-      "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
-      "published": "2026-12-30T23:04:48Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg"
-    },
-    {
-      "id": "e681fa02979704ae",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which…",
-      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "published": "2026-12-30T22:59:07Z",
+      "id": "b7a8ebb1a76e555e",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual…",
+      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "published": "2026-12-31T19:24:54Z",
       "source": "The Verge",
-      "category": "Desarrollo",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "6f8284b5b11d760b",
-      "title": "Why wind power isn't as practical as solar for home use",
-      "summary": "The environmental conditions need to be just right to make it worthwhile.",
-      "link": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use",
-      "published": "2026-12-30T21:00:00Z",
-      "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/why-wind-power-isnt-as-practical-as-solar-for-home-use/l-intro-1797181993.jpg"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "8db7af5db208b6c9",
-      "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
-      "summary": "For ultrawide fans, the company also has a new 57-inch model.",
-      "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces",
-      "published": "2026-12-30T20:13:55Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/l-intro-1798661539.jpg"
-    },
-    {
-      "id": "b9d7ccbe6871ccaf",
-      "title": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
-      "summary": "2026 será un año histórico para la demografía surcoreana, pero por un motivo que poco tiene que ver con tasas de fertilidad , envejecimiento ni ningún otro de los indicadores que suelen usarse para analizar el crecimiento de una población. No. La clave son las adopciones. Más concretamente, las internacionales, que…",
-      "link": "https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera",
-      "published": "2026-12-30T19:00:47Z",
+      "id": "7c6bd80492925eaf",
+      "title": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
+      "summary": "España está que da gloria en cuanto a renovables. Cada vez hay más parques solares, somos una potencia eólica por capacidad instalada, ya producimos más de la mitad de nuestra energía de forma limpia y la electrificación, aunque mejorable, sigue avanzando a paso firme. Pero ¿qué pasa en una fría tarde de enero cuando…",
+      "link": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
+      "published": "2026-12-31T19:00:49Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/d3ca9d/corea/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/7da3fe/benjamin-peck-1lsocjblm3i-unsplash/1024_2000.jpeg"
     },
     {
-      "id": "7a56a4e581405fb9",
-      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "summary": "Anthropic has yet to publicly comment on the allegations.",
-      "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok",
-      "published": "2026-12-30T18:56:55Z",
-      "source": "Engadget",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg"
-    },
-    {
-      "id": "f87a83a8f577d844",
-      "title": "Los metros y tranvías de cinco ciudades españolas van a consumir casi 950 GWh de electricidad en tres años. Ya sabemos quién se encargará de suministrarla",
-      "summary": "Para ir al trabajo, llegar a la universidad o ir a ver a nuestros amigos… Cada día, millones de personas cogemos el metro o el tranvía de nuestra ciudad para movernos por ella, sin pensar en la energía que mueve nuestro vagón. Ahora, un contrato entre varios operadores de transporte público con una compañía…",
-      "link": "https://www.xataka.com/energia/metros-tranvias-cinco-ciudades-espanolas-van-a-consumir-casi-950-gwh-electricidad-tres-anos-sabemos-quien-se-encargara-suministrarla",
-      "published": "2026-12-30T18:30:54Z",
+      "id": "2e7b570cbfcd7626",
+      "title": "La electricidad en Europa cierra 2026 en su nivel más caro desde la crisis energética",
+      "summary": "Europa ha cerrado 2026 con el precio de la electricidad en su nivel más elevado desde la crisis de 2022, según Bloomberg . Los culpables, viejos conocidos: el aumento del coste del gas, unas condiciones meteorológicas extremas en la época de verano y la pérdida de capacidad de generación de centrales convencionales…",
+      "link": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica",
+      "published": "2026-12-31T18:30:50Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/9d5fb2/pere-jurado-uz_ddc9uuf8-unsplash/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/f4d432/pexels-connorscottmcmanus-11924298/1024_2000.jpeg"
     },
     {
-      "id": "42a8b567013548b2",
-      "title": "Arthur Schopenhauer, filósofo alemán: “Los primeros cuarenta años de vida nos dan el texto; los treinta siguientes, el comentario”",
-      "summary": "Hay decisiones que, cuando transcurren algunos años, pueden ser reinterpretadas. Arthur Schopenhauer escribió que, al cabo de cierto tiempo, el análisis de nuestros propios caminos recuerda al estudio de un libro, donde disponemos del texto y luego llega el comentario. “Los primeros cuarenta años de vida nos dan el…",
-      "link": "https://www.genbeta.com/protagonista/arthur-schopenhauer-filosofo-aleman-primeros-cuarenta-anos-vida-nos-dan-texto-treinta-siguientes-comentario",
-      "published": "2026-12-30T18:30:54Z",
+      "id": "672e55a1b7f690d9",
+      "title": "Qué quería decir Zhuangzi: \"El árbol torcido vive su propia vida; el recto acaba convertido en tablas\"",
+      "summary": "Ser el mejor trabajador de la oficina no siempre tiene recompensa. A menudo ocurre lo contrario: cuanto más eficiente y dispuesto estás a ayudar, más responsabilidades te caen encima , sin que una subida en el sueldo (si la hay), lo compense. Aunque pueda parecer un problema propio de nuestra obsesión actual por la…",
+      "link": "https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas",
+      "published": "2026-12-31T18:00:53Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/6b9a0f/que-queria-decir-zhuangzi-22el-arbol-torcido-vive-su-propia-vida-el-recto-acaba-convertido-en-tablas-22/1024_2000.jpeg"
+    },
+    {
+      "id": "60bc0f3c173472e0",
+      "title": "Lola Herrera, 91 años, sobre la jubilación: “Uno, cuando se jubila, necesita tener algo que no sea ir a Benidorm a bailar”",
+      "summary": "Lola Herrera lleva gran parte de sus 91 años dedicados al mundo del arte, específicamente al teatro. En una entrevista concedida a la periodista Olga Viza durante las Charlas Generación+ de CaixaBank , Lola reflexiona sobre cómo ha impactado su profesión en su vida y da consejos sobre cómo afrontar esta salida del…",
+      "link": "https://www.genbeta.com/celebrities/lola-herrera-91-anos-jubilacion-uno-cuando-se-jubila-necesita-tener-algo-que-no-sea-ir-a-benidorm-a-bailar",
+      "published": "2026-12-31T18:00:53Z",
       "source": "Genbeta",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/cdbbd5/arthur-schopenhauer/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/57d1de/lola-herrera/1024_2000.jpeg"
     },
     {
-      "id": "222bf6488e27452e",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against…",
-      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "published": "2026-12-30T18:25:25Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "44ed1722ab4cad3f",
-      "title": "Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?",
-      "summary": "The Kindle Scribe and Onyx Boox Note are similar in some aspects, both being E Ink writing tablets, but they also differ in several key areas.",
-      "link": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison",
-      "published": "2026-12-30T17:45:00Z",
+      "id": "9b4dee889c7f7d58",
+      "title": "5 free diagnostic apps any PC owner can use",
+      "summary": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
+      "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use",
+      "published": "2026-12-31T17:45:00Z",
       "source": "Engadget",
       "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/kindle-scribe-vs-onyx-boox-note-how-do-these-writing-tablets-compare/l-intro-1798091756.jpg"
+      "imageUrl": "https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg"
     },
     {
-      "id": "de25e4f322307284",
-      "title": "Un pueblo de menos de 300 habitantes puede ingresar dos millones de euros gracias a un parque solar, pero hay letra pequeña",
-      "summary": "Las energías renovables no solo generan electricidad, sino que también pueden convertirse en una importante fuente de ingresos para los municipios donde se encuentran. Es lo que trata de demostrar Renovem-nos a través del simulador de ingresos municipales. Una herramienta útil que permite calcular cómo también los…",
-      "link": "https://www.xataka.com/energia/pueblo-300-habitantes-puede-ingresar-dos-millones-euros-gracias-a-parque-solar-hay-letra-pequena",
-      "published": "2026-12-30T17:30:49Z",
+      "id": "ffb9add15412b3c9",
+      "title": "Las ciudades pueden tener miles de pequeñas centrales eléctricas repartidas sin construir una sola nueva",
+      "summary": "Hasta ahora, en lo que a generar energía se refiere, las grandes centrales se llevan el grueso de la producción. Pero quizá el futuro de la energía urbana pase por una alternativa distribuida y sin una instalación física a ese sistema centralizado. Esto es, al menos, lo que proponen desde Tomorrow.City , una…",
+      "link": "https://www.xataka.com/energia/ciudades-pueden-tener-miles-pequenas-centrales-electricas-repartidas-construir-sola-nueva",
+      "published": "2026-12-31T17:30:52Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/fc8bd5/anastasia-saldatava-r3_nkvxd9-o-unsplash/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/00ce85/dmitrii-e-iu4xojp1nbk-unsplash/1024_2000.jpeg"
+    },
+    {
+      "id": "0a6150f804c40a0f",
+      "title": "Estos son los hitos espaciales que marcarán 2027: Artemis III, otro eclipse total, la caza de mundos como la Tierra y mucho más",
+      "summary": "Si 2026 ha sido un año lleno de hitos espaciales, 2027 no se quedará atrás. Durante el próximo año tendremos desde un nuevo eclipse solar visible desde España hasta multitud de misiones que podrían hacer historia tanto en la carrera espacial como en la investigación astronómica. Puede que también haya sorpresas, pues…",
+      "link": "https://www.xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
+      "published": "2026-12-31T17:00:54Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/d4e474/artemis-iii-starship-orion/1024_2000.jpeg"
+    },
+    {
+      "id": "401ad5c8fe04a1f1",
+      "title": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
+      "summary": "España tiene terreno, recursos renovables, conexiones y el apetito de las grandes tecnológicas. Sin embargo, también tiene una paradoja: mientras Madrid y Aragón concentran buena parte del interés inversor, son las comunidades del norte como Galicia o Asturias las que mejor reúnen las condiciones para alimentar los…",
+      "link": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+      "published": "2026-12-31T16:00:49Z",
+      "source": "Xataka",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://i.blogs.es/841d7f/49062863796_2312335dd6_k/1024_2000.jpeg"
+    },
+    {
+      "id": "c632d21748ef673d",
+      "title": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares",
+      "summary": "Un banquero norteamericano y apasionado por las matemáticas lleva desde hace más de tres décadas esperando que alguien logre demostrar el denominado problema de Beal . Y quien pueda conseguirlo puede ganarse un premio de un millón de dólares.  Según la empresa OpenAI, ahora uno de sus modelos de inteligencia…",
+      "link": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
+      "published": "2026-12-31T16:00:49Z",
+      "source": "Genbeta",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://i.blogs.es/e708c4/formula-de-beal-y-openai/1024_2000.png"
+    },
+    {
+      "id": "4200f62067036b4d",
+      "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+      "summary": "Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story.",
+      "link": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth",
+      "published": "2026-12-31T15:45:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/this-hollywood-actress-helped-pave-the-way-for-wi-fi-and-bluetooth/l-intro-1798004732.jpg"
+    },
+    {
+      "id": "4fdc89f299c5f8f5",
+      "title": "XTEINK X4 Classic, análisis: quién me iba a decir que el accesorio perfecto para leer venía pegado al móvil",
+      "summary": "De joven era tremenda devoradora de libros y después llegó internet, el móvil, las redes sociales y sí, aunque seguía leyendo, el contenido había cambiado hacia el scroll infinito y los hilos. Hace dos años un libro volvió a engancharme, me apunté a un club de lectura para descubrir nuevas obras y \"obligarme\" y aquí…",
+      "link": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones",
+      "published": "2026-12-31T15:00:48Z",
+      "source": "Xataka",
+      "category": "Marketing",
+      "imageUrl": "https://i.blogs.es/dac9fe/img_7628-2/1024_2000.jpeg"
     }
   ]
 }

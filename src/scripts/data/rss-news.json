@@ -1,7 +1,57 @@
 {
-  "generatedAt": "2026-12-30T19:37:47.281736Z",
+  "generatedAt": "2026-12-31T06:34:15.201877Z",
   "count": 12,
   "items": [
+    {
+      "id": "191ab6a7681463c9",
+      "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+      "summary": "The The Death Bets Act has been signed into law.",
+      "link": "https://www.engadget.com/2360764/trump-signs-death-bets-act",
+      "published": "2026-12-31T05:06:20Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg"
+    },
+    {
+      "id": "3c876430668def5f",
+      "title": "The TVs from CES 2027 that have been announced so far",
+      "summary": "TV makers are doubling down on Micro RGB ahead of CES 2027.",
+      "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced",
+      "published": "2026-12-30T23:04:48Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg"
+    },
+    {
+      "id": "e681fa02979704ae",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which…",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "published": "2026-12-30T22:59:07Z",
+      "source": "The Verge",
+      "category": "Desarrollo",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "6f8284b5b11d760b",
+      "title": "Why wind power isn't as practical as solar for home use",
+      "summary": "The environmental conditions need to be just right to make it worthwhile.",
+      "link": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use",
+      "published": "2026-12-30T21:00:00Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/why-wind-power-isnt-as-practical-as-solar-for-home-use/l-intro-1797181993.jpg"
+    },
+    {
+      "id": "8db7af5db208b6c9",
+      "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+      "summary": "For ultrawide fans, the company also has a new 57-inch model.",
+      "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces",
+      "published": "2026-12-30T20:13:55Z",
+      "source": "Engadget",
+      "category": "Tecnología",
+      "imageUrl": "https://www.engadget.com/img/gallery/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/l-intro-1798661539.jpg"
+    },
     {
       "id": "b9d7ccbe6871ccaf",
       "title": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
@@ -71,56 +121,6 @@
       "source": "Xataka",
       "category": "Tecnología",
       "imageUrl": "https://i.blogs.es/fc8bd5/anastasia-saldatava-r3_nkvxd9-o-unsplash/1024_2000.jpeg"
-    },
-    {
-      "id": "9c9d4238ebf3ec7b",
-      "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
-      "summary": "It's also making some changes to the platform, like a default seven-day chat retention period for teens.",
-      "link": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction",
-      "published": "2026-12-30T17:24:54Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/l-intro-1798651003.jpg"
-    },
-    {
-      "id": "ca8ece2a5a4ac9d8",
-      "title": "El consumo de vino en España se ha desplomado a niveles de la pandemia. Y eso obliga a las bodegas a reinventarse o morir",
-      "summary": "Quizás lo hayas notado en Nochebuena o quizás lo notes mañana, durante la cena de Nochevieja. En las mesas de España hay cada vez menos botellas de vino. A medida que la sociedad cambia su relación con el alcohol, una tendencia especialmente pronunciada entre los jóvenes, las bodegas se ven obligadas a replantear su…",
-      "link": "https://www.xataka.com/magnet/consumo-vino-espana-se-ha-desplomado-a-niveles-pandemia-eso-obliga-a-bodegas-reinventarse-morir",
-      "published": "2026-12-30T17:00:00Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/f7de96/daniela-muntyan-p-fjfuj6jwy-unsplash/1024_2000.jpeg"
-    },
-    {
-      "id": "8054c88b2cf0e304",
-      "title": "Si asaltas la nevera de madrugada y te saltas el desayuno, la ciencia tiene malas noticias para tu hígado",
-      "summary": "Asaltar la nevera a medianoche, picar algo frente al televisor cuando ya debería estar todo recogido o comer cualquier cosa de madrugada antes de volver a la cama son escenas bastante habituales en el día a día. Durante años, la medicina ha vinculado estos hábitos nocturnos con un peor control de la glucosa y un…",
-      "link": "https://www.xataka.com/medicina-y-salud/asaltas-nevera-madrugada-te-saltas-desayuno-ciencia-tiene-malas-noticias-para-tu-higado",
-      "published": "2026-12-30T16:00:53Z",
-      "source": "Xataka",
-      "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/9d7358/comer-nevera/1024_2000.jpeg"
-    },
-    {
-      "id": "c42959a59ef97d8f",
-      "title": "Why some of your sent emails keep going to spam",
-      "summary": "There are a few reasons why emails you send may end up in your recipients' spam folders.",
-      "link": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam",
-      "published": "2026-12-30T15:45:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/why-some-of-your-sent-emails-keep-going-to-spam/l-intro-1797587666.jpg"
-    },
-    {
-      "id": "ba7e50009db05936",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and…",
-      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "published": "2026-12-30T15:23:46Z",
-      "source": "The Verge",
-      "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100"
     }
   ]
 }

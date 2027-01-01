@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-12-31T19:55:00.189111Z",
+  "generatedAt": "2027-01-01T19:56:06.908678Z",
   "count": 12,
   "items": [
     {
-      "id": "b7a8ebb1a76e555e",
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual…",
-      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-      "published": "2026-12-31T19:24:54Z",
+      "id": "5e403de6e9ce89b3",
+      "title": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
+      "summary": "Alemania lleva mucho tiempo tratando de transformar su sistema energético. Su primera gran apuesta fue el cierre de sus centrales nucleares , que culminó en 2023. También, su apuesta sin ambages por las renovables, concretamente por la eólica y la solar, donde es líder europeo. Ahora quiere despedirse definitivamente…",
+      "link": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
+      "published": "2027-01-01T19:00:48Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/cefb3f/barbara-horn-qu9plyvocsm-unsplash/1024_2000.jpeg"
+    },
+    {
+      "id": "5caaa4ef90f4f11a",
+      "title": "Una moneda con un elefante apareció en una granja de hace 2.300 años. Remite a un rey que desencadenó una revuelta",
+      "summary": "Se ha encontrado en la localidad israelí de Ness Ziona una granja del período helenístico. En esta construcción, de hace unos 2.300 años , se ha encontrado una moneda muy antigua cuya acuñación se ha podido datar. Está relacionada con un rey seléucida gracias a una inscripción y también a la imagen de un elefante que…",
+      "link": "https://www.genbeta.com/ciencia-1/moneda-elefante-aparecio-granja-hace-2-300-anos-remite-a-rey-que-desencadeno-revuelta",
+      "published": "2027-01-01T18:30:49Z",
+      "source": "Genbeta",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/9422c0/moneda/1024_2000.jpeg"
+    },
+    {
+      "id": "36acc1d657732887",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "published": "2027-01-01T18:03:32Z",
       "source": "The Verge",
       "category": "Tecnología",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100"
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "7c6bd80492925eaf",
-      "title": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
-      "summary": "España está que da gloria en cuanto a renovables. Cada vez hay más parques solares, somos una potencia eólica por capacidad instalada, ya producimos más de la mitad de nuestra energía de forma limpia y la electrificación, aunque mejorable, sigue avanzando a paso firme. Pero ¿qué pasa en una fría tarde de enero cuando…",
-      "link": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
-      "published": "2026-12-31T19:00:49Z",
+      "id": "cdd5f614190a07e5",
+      "title": "Un psiquiatra infantil explica por qué hay que decir \"no\" a los niños: ceder para evitar rabietas genera más problemas de conducta",
+      "summary": "Decir \"no\" a un niño pequeño suele activar dos miedos opuestos en cualquier padre o madre. Por un lado está el temor a resultar demasiado autoritario y por otro, el vértigo de desatar una rabieta en mitad del pasillo de un supermercado. Sin embargo, desde el campo de la psiquiatría nos recuerdan que es importante…",
+      "link": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
+      "published": "2027-01-01T18:00:49Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/7da3fe/benjamin-peck-1lsocjblm3i-unsplash/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/802d92/criar-ninos/1024_2000.jpeg"
     },
     {
-      "id": "2e7b570cbfcd7626",
-      "title": "La electricidad en Europa cierra 2026 en su nivel más caro desde la crisis energética",
-      "summary": "Europa ha cerrado 2026 con el precio de la electricidad en su nivel más elevado desde la crisis de 2022, según Bloomberg . Los culpables, viejos conocidos: el aumento del coste del gas, unas condiciones meteorológicas extremas en la época de verano y la pérdida de capacidad de generación de centrales convencionales…",
-      "link": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica",
-      "published": "2026-12-31T18:30:50Z",
+      "id": "249bf3fed8c19cdf",
+      "title": "Los ingleses llevan 600 años utilizando un sendero. La primera regla es saber cuándo salir corriendo: equivocarse de hora puede salir muy caro",
+      "summary": "Cuando pensamos en un camino peligroso, imaginamos un desfiladero o un puente colgante en mal estado, no una llanura junto al mar. Pero eso es lo que encontramos en The Broomway, un sendero de casi diez kilómetros situado en la costa de Essex, al sureste de Inglaterra . Conecta el pueblo de Great Wakering con la isla…",
+      "link": "https://www.xataka.com/magnet/ingleses-llevan-600-anos-utilizando-sendero-primera-regla-saber-cuando-salir-corriendo-equivocarse-hora-puede-salir-muy-caro",
+      "published": "2027-01-01T17:00:47Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/f4d432/pexels-connorscottmcmanus-11924298/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/23790d/los-ingleses-llevan-600-anos-utilizando-un-sendero.-la-primera-regla-es-saber-cuando-salir-corriendo-equivocarse-de-hora-puede-salir-muy-caro/1024_2000.jpeg"
     },
     {
-      "id": "672e55a1b7f690d9",
-      "title": "Qué quería decir Zhuangzi: \"El árbol torcido vive su propia vida; el recto acaba convertido en tablas\"",
-      "summary": "Ser el mejor trabajador de la oficina no siempre tiene recompensa. A menudo ocurre lo contrario: cuanto más eficiente y dispuesto estás a ayudar, más responsabilidades te caen encima , sin que una subida en el sueldo (si la hay), lo compense. Aunque pueda parecer un problema propio de nuestra obsesión actual por la…",
-      "link": "https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas",
-      "published": "2026-12-31T18:00:53Z",
+      "id": "84992e71ae9fb144",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider.…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "published": "2027-01-01T16:56:47Z",
+      "source": "The Verge",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "3c2e048a89177d10",
+      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+      "summary": "The breach was discovered on December 15.",
+      "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident",
+      "published": "2027-01-01T16:50:29Z",
+      "source": "Engadget",
+      "category": "Inteligencia Artificial",
+      "imageUrl": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg"
+    },
+    {
+      "id": "b6ee43e14e998960",
+      "title": "China está construyendo aerogeneradores gigantes y hay algo que preocupa a los científicos: alterar el clima local",
+      "summary": "La ingeniería eólica china lleva años compitiendo por tener los aerogeneradores más grandes y potentes del planeta. Y lo está consiguiendo. Tanto es así que algunos de sus parques eólicos más vastos están dejando una consecuencia mucho menos conocida de las energías renovables y es que la concentración de estas…",
+      "link": "https://www.xataka.com/energia/china-esta-construyendo-aerogeneradores-gigantes-hay-algo-que-preocupa-a-cientificos-pueden-alterar-clima-local",
+      "published": "2027-01-01T16:02:47Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/6b9a0f/que-queria-decir-zhuangzi-22el-arbol-torcido-vive-su-propia-vida-el-recto-acaba-convertido-en-tablas-22/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/cc494f/tim-van-der-kuip-8gvj_nyycww-unsplash-1-/1024_2000.jpeg"
     },
     {
-      "id": "60bc0f3c173472e0",
-      "title": "Lola Herrera, 91 años, sobre la jubilación: “Uno, cuando se jubila, necesita tener algo que no sea ir a Benidorm a bailar”",
-      "summary": "Lola Herrera lleva gran parte de sus 91 años dedicados al mundo del arte, específicamente al teatro. En una entrevista concedida a la periodista Olga Viza durante las Charlas Generación+ de CaixaBank , Lola reflexiona sobre cómo ha impactado su profesión en su vida y da consejos sobre cómo afrontar esta salida del…",
-      "link": "https://www.genbeta.com/celebrities/lola-herrera-91-anos-jubilacion-uno-cuando-se-jubila-necesita-tener-algo-que-no-sea-ir-a-benidorm-a-bailar",
-      "published": "2026-12-31T18:00:53Z",
+      "id": "347561f29a00c758",
+      "title": "Soy usuario de iPhone y, tras dos meses con el iPhone Duo, tengo claro que me compraría el Samsung Galaxy Z Fold 8",
+      "summary": "Llevo prácticamente dos meses con dos móviles muy especiales en el bolsillo: el Samsung Galaxy Z Fold 8 y el iPhone Duo . En este tiempo no he tenido que analizar más que otro móvil y por eso mi SIM iba cambiando entre ambos cada semana con el objetivo de probar en un entorno real y fuera de la mesa de review las dos…",
+      "link": "https://www.xataka.com/analisis/soy-usuario-iphone-dos-meses-iphone-duo-tengo-claro-que-me-compraria-samsung-galaxy-z-fold-8",
+      "published": "2027-01-01T15:30:48Z",
+      "source": "Xataka",
+      "category": "Tecnología",
+      "imageUrl": "https://i.blogs.es/20c40a/img20261231163724/1024_2000.jpeg"
+    },
+    {
+      "id": "eb1fe6cd36d86472",
+      "title": "Richard Gere: “En España hay un respeto por las personas que no veo en Estados Unidos”",
+      "summary": "Richard Gere y su esposa Alejandra Silva decidieron instalarse en Madrid. Lo hicieron en noviembre del 2024. El actor había estado viajando por muchos países del mundo, pero esta fue su primera experiencia de mudanza fuera de Estados Unidos. Uno de los aspectos de este país que más llamó su atención es el sentido de…",
+      "link": "https://www.genbeta.com/celebrities/richard-gere-espana-hay-respeto-personas-que-no-veo-estados-unidos",
+      "published": "2027-01-01T15:30:48Z",
       "source": "Genbeta",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/57d1de/lola-herrera/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/6c25b2/richard-gere/1024_2000.jpeg"
     },
     {
-      "id": "9b4dee889c7f7d58",
-      "title": "5 free diagnostic apps any PC owner can use",
-      "summary": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
-      "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use",
-      "published": "2026-12-31T17:45:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg"
-    },
-    {
-      "id": "ffb9add15412b3c9",
-      "title": "Las ciudades pueden tener miles de pequeñas centrales eléctricas repartidas sin construir una sola nueva",
-      "summary": "Hasta ahora, en lo que a generar energía se refiere, las grandes centrales se llevan el grueso de la producción. Pero quizá el futuro de la energía urbana pase por una alternativa distribuida y sin una instalación física a ese sistema centralizado. Esto es, al menos, lo que proponen desde Tomorrow.City , una…",
-      "link": "https://www.xataka.com/energia/ciudades-pueden-tener-miles-pequenas-centrales-electricas-repartidas-construir-sola-nueva",
-      "published": "2026-12-31T17:30:52Z",
+      "id": "dce235ac04ad63b9",
+      "title": "La explicación por la que sigues recibiendo llamadas comerciales sin el prefijo 400",
+      "summary": "Desde el pasado 17 de octubre en España existe la obligación de identificar con el prefijo 400 las llamadas comerciales. Es algo que se ha repetido por activa y por pasiva, pero pocas veces se habla de la letra pequeña de esta medida y que precisamente es la que está haciendo que todavía se cuelen algunas llamadas…",
+      "link": "https://www.xataka.com/telecomunicaciones/explicacion-que-sigues-recibiendo-llamadas-comerciales-prefijo-400",
+      "published": "2027-01-01T15:00:55Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/00ce85/dmitrii-e-iu4xojp1nbk-unsplash/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/c28f86/prefijo-400-empresas/1024_2000.jpeg"
     },
     {
-      "id": "0a6150f804c40a0f",
-      "title": "Estos son los hitos espaciales que marcarán 2027: Artemis III, otro eclipse total, la caza de mundos como la Tierra y mucho más",
-      "summary": "Si 2026 ha sido un año lleno de hitos espaciales, 2027 no se quedará atrás. Durante el próximo año tendremos desde un nuevo eclipse solar visible desde España hasta multitud de misiones que podrían hacer historia tanto en la carrera espacial como en la investigación astronómica. Puede que también haya sorpresas, pues…",
-      "link": "https://www.xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
-      "published": "2026-12-31T17:00:54Z",
+      "id": "bc64aaae53487a3c",
+      "title": "Hay quien paga para que le saquen al perro. En China también hay gente ahora que paga para sacarle el perro a otro",
+      "summary": "Seguro que estás familiarizado con la figura del paseador de perros . Es toda una profesión y en España existen incluso plataformas que conectan a estos trabajadores con los dueños de las mascotas, permitiendo a estos últimos saber muy bien en manos de quién las dejan. Al fin y al cabo, no todo el mundo dispone del…",
+      "link": "https://www.xataka.com/magnet/hay-quien-paga-le-saquen-al-perro-china-tambien-hay-gente-paga-para-sacarle-perro-a-otro",
+      "published": "2027-01-01T14:00:55Z",
       "source": "Xataka",
       "category": "Tecnología",
-      "imageUrl": "https://i.blogs.es/d4e474/artemis-iii-starship-orion/1024_2000.jpeg"
-    },
-    {
-      "id": "401ad5c8fe04a1f1",
-      "title": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
-      "summary": "España tiene terreno, recursos renovables, conexiones y el apetito de las grandes tecnológicas. Sin embargo, también tiene una paradoja: mientras Madrid y Aragón concentran buena parte del interés inversor, son las comunidades del norte como Galicia o Asturias las que mejor reúnen las condiciones para alimentar los…",
-      "link": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
-      "published": "2026-12-31T16:00:49Z",
-      "source": "Xataka",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/841d7f/49062863796_2312335dd6_k/1024_2000.jpeg"
-    },
-    {
-      "id": "c632d21748ef673d",
-      "title": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares",
-      "summary": "Un banquero norteamericano y apasionado por las matemáticas lleva desde hace más de tres décadas esperando que alguien logre demostrar el denominado problema de Beal . Y quien pueda conseguirlo puede ganarse un premio de un millón de dólares.  Según la empresa OpenAI, ahora uno de sus modelos de inteligencia…",
-      "link": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
-      "published": "2026-12-31T16:00:49Z",
-      "source": "Genbeta",
-      "category": "Inteligencia Artificial",
-      "imageUrl": "https://i.blogs.es/e708c4/formula-de-beal-y-openai/1024_2000.png"
-    },
-    {
-      "id": "4200f62067036b4d",
-      "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
-      "summary": "Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story.",
-      "link": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth",
-      "published": "2026-12-31T15:45:00Z",
-      "source": "Engadget",
-      "category": "Tecnología",
-      "imageUrl": "https://www.engadget.com/img/gallery/this-hollywood-actress-helped-pave-the-way-for-wi-fi-and-bluetooth/l-intro-1798004732.jpg"
-    },
-    {
-      "id": "4fdc89f299c5f8f5",
-      "title": "XTEINK X4 Classic, análisis: quién me iba a decir que el accesorio perfecto para leer venía pegado al móvil",
-      "summary": "De joven era tremenda devoradora de libros y después llegó internet, el móvil, las redes sociales y sí, aunque seguía leyendo, el contenido había cambiado hacia el scroll infinito y los hilos. Hace dos años un libro volvió a engancharme, me apunté a un club de lectura para descubrir nuevas obras y \"obligarme\" y aquí…",
-      "link": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones",
-      "published": "2026-12-31T15:00:48Z",
-      "source": "Xataka",
-      "category": "Marketing",
-      "imageUrl": "https://i.blogs.es/dac9fe/img_7628-2/1024_2000.jpeg"
+      "imageUrl": "https://i.blogs.es/5e07dd/hay-quien-paga-para-que-le-saquen-al-perro.-en-china-tambien-hay-gente-ahora-que-paga-para-sacarle-el-perro-a-otro/1024_2000.jpeg"
     }
   ]
 }
